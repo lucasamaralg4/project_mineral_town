@@ -1,0 +1,539 @@
+{
+  "Menú Diario / Save": {
+    "Save: Diary": {
+      "text": "Diary",
+      "offset": "0x0E86A8",
+      "pointer": "0x0E8704"
+    },
+    "Save: Save": {
+      "text": "Save",
+      "offset": "0x0E86B0",
+      "pointer": "0x0E8708"
+    },
+    "Save: Load": {
+      "text": "Load",
+      "offset": "0x0E86B8",
+      "pointer": "0x0E870C"
+    },
+    "Save: Empty": {
+      "text": "",
+      "offset": "0x0E86C0",
+      "pointer": "0x0E8710"
+    },
+    "Save: Data 1": {
+      "text": "Data 1",
+      "offset": "0x0E86C4",
+      "pointer": "0x0E8714"
+    },
+    "Save: Data 2": {
+      "text": "Data 2",
+      "offset": "0x0E86CC",
+      "pointer": "0x0E8718"
+    },
+    "Save: Buttons": {
+      "text": "Buttons",
+      "offset": "0x0E86D4",
+      "pointer": "0x0E871C"
+    },
+    "Save: 1": {
+      "text": "1",
+      "offset": "0x0E86DC",
+      "pointer": "0x0E8720"
+    },
+    "Save: 2": {
+      "text": "2",
+      "offset": "0x0E86E0",
+      "pointer": "0x0E8724"
+    },
+    "Save: Clock": {
+      "text": "Clock",
+      "offset": "0x0E86E4",
+      "pointer": "0x0E8728"
+    },
+    "Save: On": {
+      "text": "Yes",
+      "offset": "0x0E86EC",
+      "pointer": "0x0E872C"
+    },
+    "Save: Off": {
+      "text": "No",
+      "offset": "0x0E86F0",
+      "pointer": "0x0E8730"
+    },
+    "Save: On (2)": {
+      "text": "Face",
+      "offset": "0x0E86F4",
+      "pointer": "0x0E8734"
+    },
+    "Save: Off (2)": {
+      "text": "Yes",
+      "offset": "0x0E86EC",
+      "pointer": "0x0E8738"
+    },
+    "Save: Portrait": {
+      "text": "No",
+      "offset": "0x0E86F0",
+      "pointer": "0x0E873C"
+    },
+    "Save: On (3)": {
+      "text": "Name",
+      "offset": "0x0E86FC",
+      "pointer": "0x0E8740"
+    },
+    "Save: Off (3)": {
+      "text": "Yes",
+      "offset": "0x0E86EC",
+      "pointer": "0x0E8744"
+    },
+    "Save: Extra: 17": {
+      "text": "No",
+      "offset": "0x0E86F0",
+      "pointer": "0x0E8748"
+    }
+  },
+  "Sistema / Ayuda": {
+    "Help: Slot 0": {
+      "text": "Write in diary.",
+      "offset": "0x0E877C",
+      "pointer": "0x003F30"
+    },
+    "Help: Slot 6": {
+      "text": "There is no saved data.",
+      "offset": "0x0E878C",
+      "pointer": "0x003F60"
+    },
+    "Help: Slot 7": {
+      "text": "Controls        1       2\r\nControl Pad     Walk    Run\r\nR Button        Run     Walk",
+      "offset": "0x0E87A4",
+      "pointer": "0x003F68"
+    },
+    "Help: Slot 8": {
+      "text": "Show or hide the Clock \r\nin the Map Window",
+      "offset": "0x0E87FC",
+      "pointer": "0x003F70"
+    },
+    "Help: Slot 9": {
+      "text": "Show or hide the face of \r\nthe person you're talking\r\nto in the Message Window\u0005",
+      "offset": "0x0E8828",
+      "pointer": "0x003F78"
+    },
+    "Help: Slot 13": {
+      "text": "",
+      "offset": "0x0E86C0",
+      "pointer": "0x003F98"
+    }
+  },
+  "Sistema / Naming": {
+    "Naming: Your": {
+      "text": "Your",
+      "offset": "0x0E8934",
+      "pointer": "0x004EE8"
+    },
+    "Naming: Farm's": {
+      "text": "Farm's",
+      "offset": "0x0E893C",
+      "pointer": "0x004EEC"
+    },
+    "Naming: Dog's": {
+      "text": "Dog's",
+      "offset": "0x0E8944",
+      "pointer": "0x004EF0"
+    },
+    "Naming: Name Question": {
+      "text": "",
+      "offset": "0x0E59DC",
+      "pointer": "0x004EF4"
+    },
+    "Naming: Birthday Question": {
+      "text": "",
+      "offset": "0x0E5A78",
+      "pointer": "0x004EF8"
+    },
+    "Naming UI: Name/End": {
+      "text": "Name",
+      "offset": "0x0E8BF4",
+      "pointer": "0x005F18"
+    },
+    "Label: Your Name": {
+      "text": "Your name",
+      "offset": "0x0E8958",
+      "pointer": "0x0054B8"
+    },
+    "Label: Your Birthday": {
+      "text": "Your birthday",
+      "offset": "0x0E8968",
+      "pointer": "0x0054BC"
+    },
+    "Label: Farm Name": {
+      "text": "Farm name",
+      "offset": "0x0E8978",
+      "pointer": "0x0054C0"
+    },
+    "Label: Dog Name": {
+      "text": "Dog's name",
+      "offset": "0x0E8988",
+      "pointer": "0x0054C4"
+    },
+    "Question: Is this OK?": {
+      "text": "Is this OK?",
+      "offset": "0x0E8998",
+      "pointer": "0x005904"
+    },
+    "Yes (OK)": {
+      "text": "Yes",
+      "offset": "0x0E89A4",
+      "pointer": "0x005908"
+    },
+    "No (OK)": {
+      "text": "No",
+      "offset": "0x0E89A8",
+      "pointer": "0x00590C"
+    },
+    "Question: Name correct?": {
+      "text": "Is this name correct?",
+      "offset": "0x0E8C2C",
+      "pointer": "0x007028"
+    },
+    "Yes (Correct)": {
+      "text": "Yes",
+      "offset": "0x0E8C44",
+      "pointer": "0x00702C"
+    },
+    "No (Correct)": {
+      "text": "No",
+      "offset": "0x0E8C48",
+      "pointer": "0x007030"
+    }
+  },
+  "Sistema / Tiendas": {
+    "Shop: 0": {
+      "text": "Buy Chicken",
+      "offset": "0x0FD968",
+      "pointer": "0x0FD9B4"
+    },
+    "Shop: 2": {
+      "text": "Buy Chicken",
+      "offset": "0x0FD968",
+      "pointer": "0x0FD9BC"
+    },
+    "Shop: 5": {
+      "text": "Sell Chicken",
+      "offset": "0x0FD978",
+      "pointer": "0x0FD9C8"
+    },
+    "Shop: 7": {
+      "text": "Sell Chicken",
+      "offset": "0x0FD978",
+      "pointer": "0x0FD9D0"
+    },
+    "Shop: 10": {
+      "text": "",
+      "offset": "0x0FD964",
+      "pointer": "0x0FD9DC"
+    },
+    "Shop: 12": {
+      "text": "",
+      "offset": "0x0FD964",
+      "pointer": "0x0FD9E4"
+    },
+    "Label: Tool Lev": {
+      "text": "Tool Level List",
+      "offset": "0x0FB928",
+      "pointer": "0x0683FC"
+    },
+    "Label: Shop": {
+      "text": "Shop",
+      "offset": "0x0FB93C",
+      "pointer": "0x068410"
+    },
+    "Label: Upgrade?": {
+      "text": "Upgrade?",
+      "offset": "0x0FB944",
+      "pointer": "0x068568"
+    }
+  },
+  "Sistema / Menú Pausa": {
+    "UI: Diary": {
+      "text": "Diary",
+      "offset": "0x0F19E8",
+      "pointer": "0x0F1A34"
+    },
+    "UI: Rucksack": {
+      "text": "Rucksack",
+      "offset": "0x0F19F0",
+      "pointer": "0x0F1A38"
+    },
+    "UI: World Map": {
+      "text": "World Map",
+      "offset": "0x0F19FC",
+      "pointer": "0x0F1A3C"
+    },
+    "UI: Earnings": {
+      "text": "Farm Map",
+      "offset": "0x0F1A08",
+      "pointer": "0x0F1A40"
+    },
+    "UI: Farm Degree": {
+      "text": "Earnings",
+      "offset": "0x0F1A14",
+      "pointer": "0x0F1A44"
+    },
+    "UI: Memo": {
+      "text": "Memo",
+      "offset": "0x0F1A20",
+      "pointer": "0x0F1A48"
+    },
+    "UI: Tutorial": {
+      "text": "Tutorial",
+      "offset": "0x0F1A28",
+      "pointer": "0x0F1A4C"
+    }
+  },
+  "HUD / Tiempo": {
+    "HUD: 0": {
+      "text": "Years",
+      "offset": "0x0E874C",
+      "pointer": "0x003B24"
+    },
+    "HUD: 1": {
+      "text": "",
+      "offset": "0x0E8754",
+      "pointer": "0x003B28"
+    },
+    "HUD: 2": {
+      "text": "Day",
+      "offset": "0x0E8758",
+      "pointer": "0x003B2C"
+    },
+    "HUD: 3": {
+      "text": "(",
+      "offset": "0x0E8760",
+      "pointer": "0x003B30"
+    },
+    "HUD: 4": {
+      "text": ")",
+      "offset": "0x0E8764",
+      "pointer": "0x003B34"
+    },
+    "HUD: 5": {
+      "text": "Farm",
+      "offset": "0x0E8768",
+      "pointer": "0x003B38"
+    },
+    "Season: Spring (Alt)": {
+      "text": "Spring",
+      "offset": "0x104938",
+      "pointer": "0x0E3FA8"
+    },
+    "Season: Fall (Alt)": {
+      "text": "Fall",
+      "offset": "0x104948",
+      "pointer": "0x0E3FDC"
+    },
+    "Season: Winter (Alt)": {
+      "text": "Winter",
+      "offset": "0x104950",
+      "pointer": "0x0E4010"
+    }
+  },
+  "Sistema / Ayuda Controles": {
+    "Help Text: 0": {
+      "text": "There is no saved data.",
+      "offset": "0x0E878C",
+      "pointer": "0x003F60"
+    },
+    "Help Text: 1": {
+      "text": "Controls        1       2\r\nControl Pad     Walk    Run\r\nR Button        Run     Walk",
+      "offset": "0x0E87A4",
+      "pointer": "0x003F68"
+    },
+    "Help Text: 2": {
+      "text": "Show or hide the Clock \r\nin the Map Window",
+      "offset": "0x0E87FC",
+      "pointer": "0x003F70"
+    },
+    "Help Text: 3": {
+      "text": "Show or hide the face of \r\nthe person you're talking\r\nto in the Message Window\u0005",
+      "offset": "0x0E8828",
+      "pointer": "0x003F78"
+    }
+  },
+  "Diario / Save": {
+    "Load Failed": {
+      "text": "Load failed.\r\nThe saved data may\r\nbe corrupted.\u0005",
+      "offset": "0x0E88D8",
+      "pointer": "0x0041D8"
+    }
+  },
+  "Sistema / Alertas Save": {
+    "Save Failed": {
+      "text": "Save failed.\u0005",
+      "offset": "0x0E88C8",
+      "pointer": "0x00409C"
+    },
+    "Load?": {
+      "text": "Load?",
+      "offset": "0x0E890C",
+      "pointer": "0x004834"
+    },
+    "Overwrite?": {
+      "text": "Overwrite?",
+      "offset": "0x0E8914",
+      "pointer": "0x004894"
+    },
+    "No Data Message": {
+      "text": "There is no saved data.",
+      "offset": "0x0E878C",
+      "pointer": "0x004860"
+    }
+  },
+  "Sistema / Resumen Granja": {
+    "Label: Property": {
+      "text": "Property",
+      "offset": "0x0FB824",
+      "pointer": "0x0600A8"
+    },
+    "Label: G (Gold)": {
+      "text": "G",
+      "offset": "0x0FB834",
+      "pointer": "0x060878"
+    },
+    "Label: Healthy": {
+      "text": "Healthy",
+      "offset": "0x0FB838",
+      "pointer": "0x062FB0"
+    },
+    "Label: Unhappy": {
+      "text": "Unhappy",
+      "offset": "0x0FB844",
+      "pointer": "0x06313C"
+    },
+    "Season: Spring": {
+      "text": "Spring",
+      "offset": "0x0FB85C",
+      "pointer": "0x063388"
+    },
+    "Season: Summer": {
+      "text": "Summer",
+      "offset": "0x0FB864",
+      "pointer": "0x0634A4"
+    },
+    "Season: Fall": {
+      "text": "Fall",
+      "offset": "0x0FB86C",
+      "pointer": "0x0635C0"
+    },
+    "Season: Winter": {
+      "text": "Winter",
+      "offset": "0x0FB874",
+      "pointer": "0x0636DC"
+    },
+    "Label: yr": {
+      "text": "yr",
+      "offset": "0x0FB87C",
+      "pointer": "0x0637F4"
+    },
+    "Header: Chickens": {
+      "text": "List of Chickens",
+      "offset": "0x0FB880",
+      "pointer": "0x064384"
+    },
+    "Header: Cattle": {
+      "text": "List of Cattle",
+      "offset": "0x0FB894",
+      "pointer": "0x064458"
+    },
+    "Header: Sheep": {
+      "text": "List of Sheep",
+      "offset": "0x0FB8A4",
+      "pointer": "0x064568"
+    },
+    "Header: Sprites": {
+      "text": "Harvest Sprites",
+      "offset": "0x0FB8B4",
+      "pointer": "0x0646BC"
+    },
+    "Label: D (Days)": {
+      "text": "D",
+      "offset": "0x0FB8C8",
+      "pointer": "0x0646CC"
+    },
+    "Label: left": {
+      "text": "left",
+      "offset": "0x0FB8CC",
+      "pointer": "0x064824"
+    },
+    "Label: work": {
+      "text": "work",
+      "offset": "0x0FB8D4",
+      "pointer": "0x064948"
+    },
+    "Label: N/A": {
+      "text": "N/A",
+      "offset": "0x0FB8E0",
+      "pointer": "0x064A6C"
+    }
+  },
+  "Sistema / Reporte Ganancias": {
+    "Title: Earnings Report": {
+      "text": "Earnings Report",
+      "offset": "0x0FB8F0",
+      "pointer": "0x066578"
+    },
+    "Label: D (Days)": {
+      "text": "D",
+      "offset": "0x0FB8C8",
+      "pointer": "0x06658C"
+    },
+    "Label: G (Gold)": {
+      "text": "G",
+      "offset": "0x0FB834",
+      "pointer": "0x066774"
+    },
+    "Symbol: +": {
+      "text": "+",
+      "offset": "0x0FB904",
+      "pointer": "0x0668A4"
+    },
+    "Symbol: -": {
+      "text": "-",
+      "offset": "0x0FB908",
+      "pointer": "0x0669DC"
+    },
+    "Season: Spring": {
+      "text": "Spring",
+      "offset": "0x0FB85C",
+      "pointer": "0x066B0C"
+    },
+    "Season: Summer": {
+      "text": "Summer",
+      "offset": "0x0FB864",
+      "pointer": "0x066C28"
+    },
+    "Season: Fall": {
+      "text": "Fall",
+      "offset": "0x0FB86C",
+      "pointer": "0x066D48"
+    },
+    "Season: Winter": {
+      "text": "Winter",
+      "offset": "0x0FB874",
+      "pointer": "0x066E68"
+    },
+    "Label: Year": {
+      "text": "Year",
+      "offset": "0x0FB90C",
+      "pointer": "0x066F9C"
+    },
+    "Label: Income": {
+      "text": "Income",
+      "offset": "0x0FB914",
+      "pointer": "0x0670D8"
+    },
+    "Label: Expenses": {
+      "text": "Expenses",
+      "offset": "0x0FB91C",
+      "pointer": "0x067210"
+    }
+  }
+}

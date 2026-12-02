@@ -1,0 +1,91 @@
+{
+  "id": "ellen",
+  "name": "Ellen",
+  "category": "villager",
+  "role": "Grandmother / Elli's Elder",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 1,
+  "total_frames": 5,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1942,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1942,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1942,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1942,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 1943,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 1944,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 1945,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 1946,
+        "duration": 12
+      }
+    ]
+  }
+}

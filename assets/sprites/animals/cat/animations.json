@@ -1,0 +1,295 @@
+{
+  "id": "cat",
+  "name": "Cat",
+  "category": "pet",
+  "role": "",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 2,
+  "total_frames": 16,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 884,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 885,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 886,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 887,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 888,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 889,
+        "duration": 18
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 885,
+        "duration": 18
+      },
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 890,
+        "duration": 18
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 885,
+        "duration": 18
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 891,
+        "duration": 18
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 886,
+        "duration": 18
+      },
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 892,
+        "duration": 18
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 886,
+        "duration": 18
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 893,
+        "duration": 18
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 887,
+        "duration": 18
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 894,
+        "duration": 18
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 887,
+        "duration": 18
+      }
+    ],
+    "sit_down": [
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 895,
+        "duration": 18
+      },
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 888,
+        "duration": 18
+      },
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 12,
+        "f_id": 896,
+        "duration": 18
+      },
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 888,
+        "duration": 18
+      }
+    ],
+    "sit_up": [
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 897,
+        "duration": 30
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 898,
+        "duration": 18
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 899,
+        "duration": 18
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 898,
+        "duration": 18
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 899,
+        "duration": 18
+      }
+    ],
+    "sit_left": [
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 897,
+        "duration": 30
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 898,
+        "duration": 18
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 899,
+        "duration": 18
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 898,
+        "duration": 18
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 899,
+        "duration": 18
+      }
+    ],
+    "sit_right": [
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 897,
+        "duration": 30
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 898,
+        "duration": 18
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 899,
+        "duration": 18
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 898,
+        "duration": 18
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 899,
+        "duration": 18
+      }
+    ]
+  }
+}

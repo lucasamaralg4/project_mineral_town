@@ -1,0 +1,1901 @@
+{
+  "metadata": {
+    "title": "Harvest Moon: Friends of Mineral Town - Authentic Audio Database",
+    "rom": "HMFoMT.gba",
+    "extracted_tracks_bgm": 37,
+    "extracted_sfx": 107,
+    "format": "WAV 44100Hz 16-bit Stereo",
+    "engine": "Sappy / M4A Sound Engine (Game Boy Advance)"
+  },
+  "bgm": {
+    "1": {
+      "id": 1,
+      "filename": "bgm_01_spring_farm.wav",
+      "title": "Spring Farm",
+      "category": "season",
+      "desc": "Spring season farm theme"
+    },
+    "2": {
+      "id": 2,
+      "filename": "bgm_02_summer_farm.wav",
+      "title": "Summer Farm",
+      "category": "season",
+      "desc": "Summer season farm theme"
+    },
+    "3": {
+      "id": 3,
+      "filename": "bgm_03_autumn_farm.wav",
+      "title": "Autumn Farm",
+      "category": "season",
+      "desc": "Autumn/Fall season farm theme"
+    },
+    "4": {
+      "id": 4,
+      "filename": "bgm_04_winter_farm.wav",
+      "title": "Winter Farm",
+      "category": "season",
+      "desc": "Winter season farm theme"
+    },
+    "5": {
+      "id": 5,
+      "filename": "bgm_05_sadness_funeral.wav",
+      "title": "Sadness",
+      "category": "event",
+      "desc": "Funeral / Animal Death / Sad event theme"
+    },
+    "6": {
+      "id": 6,
+      "filename": "bgm_06_wedding.wav",
+      "title": "Wedding",
+      "category": "event",
+      "desc": "Wedding ceremony theme"
+    },
+    "7": {
+      "id": 7,
+      "filename": "bgm_07_festivity.wav",
+      "title": "Festival 1",
+      "category": "festival",
+      "desc": "General town festival theme (New Year, Spring Thanksgiving, Cooking)"
+    },
+    "8": {
+      "id": 8,
+      "filename": "bgm_08_music_festival.wav",
+      "title": "Music Festival",
+      "category": "festival",
+      "desc": "Autumn Music Festival church gathering theme"
+    },
+    "9": {
+      "id": 9,
+      "filename": "bgm_09_animal_festival.wav",
+      "title": "Animal Festival",
+      "category": "festival",
+      "desc": "Cow / Sheep / Chicken / Horse race festival theme"
+    },
+    "10": {
+      "id": 10,
+      "filename": "bgm_10_rain_ambience.wav",
+      "title": "Rain Ambience",
+      "category": "ambient",
+      "desc": "Rainy weather ambient music"
+    },
+    "11": {
+      "id": 11,
+      "filename": "bgm_11_storm_ambience.wav",
+      "title": "Storm Ambience",
+      "category": "ambient",
+      "desc": "Typhoon / Blizzard stormy weather ambient music"
+    },
+    "12": {
+      "id": 12,
+      "filename": "bgm_12_beach_ambience.wav",
+      "title": "Beach Ambience",
+      "category": "ambient",
+      "desc": "Mineral Beach seaside ambient music"
+    },
+    "13": {
+      "id": 13,
+      "filename": "bgm_13_mineral_town.wav",
+      "title": "Mineral Town",
+      "category": "town",
+      "desc": "Mineral Town main streets and buildings theme"
+    },
+    "14": {
+      "id": 14,
+      "filename": "bgm_14_night_ambience.wav",
+      "title": "Night Ambience",
+      "category": "ambient",
+      "desc": "Nighttime serene ambient music"
+    },
+    "15": {
+      "id": 15,
+      "filename": "bgm_15_church_organ.wav",
+      "title": "Church Organ",
+      "category": "event",
+      "desc": "Church interior solemn hymn / organ music"
+    },
+    "16": {
+      "id": 16,
+      "filename": "bgm_16_rival_event.wav",
+      "title": "Rival Event",
+      "category": "event",
+      "desc": "Rival heart event / confrontation theme"
+    },
+    "17": {
+      "id": 17,
+      "filename": "bgm_17_love_event.wav",
+      "title": "Love Event",
+      "category": "event",
+      "desc": "Bachelorette heart event / romance theme"
+    },
+    "18": {
+      "id": 18,
+      "filename": "bgm_18_record_01_spring_sfc.wav",
+      "title": "Record 1: Spring Song (SFC)",
+      "category": "record",
+      "desc": "Harvest Moon SNES/SFC Spring Farm theme"
+    },
+    "19": {
+      "id": 19,
+      "filename": "bgm_19_record_02_town_spirit_sfc.wav",
+      "title": "Record 2: Town Spirit (SFC)",
+      "category": "record",
+      "desc": "Harvest Moon SNES/SFC Event / Town theme"
+    },
+    "20": {
+      "id": 20,
+      "filename": "bgm_20_record_03_flower_bud_fall_n64.wav",
+      "title": "Record 3: Flower Bud Fall (N64)",
+      "category": "record",
+      "desc": "Harvest Moon 64 Autumn theme"
+    },
+    "21": {
+      "id": 21,
+      "filename": "bgm_21_record_04_64_memories_n64.wav",
+      "title": "Record 4: 64 Memories (N64)",
+      "category": "record",
+      "desc": "Harvest Moon 64 Opening theme"
+    },
+    "22": {
+      "id": 22,
+      "filename": "bgm_22_record_05_marine_jazz_btn.wav",
+      "title": "Record 5: Marine Jazz (BTN)",
+      "category": "record",
+      "desc": "Harvest Moon Back to Nature for Girl Opening theme"
+    },
+    "23": {
+      "id": 23,
+      "filename": "bgm_23_record_06_butterfly_btn.wav",
+      "title": "Record 6: Butterfly (BTN)",
+      "category": "record",
+      "desc": "Harvest Moon Back to Nature for Girl Love theme"
+    },
+    "24": {
+      "id": 24,
+      "filename": "bgm_24_record_07_summer_memories_sth.wav",
+      "title": "Record 7: Summer Memories (STH)",
+      "category": "record",
+      "desc": "Harvest Moon Save the Homeland Summer theme"
+    },
+    "25": {
+      "id": 25,
+      "filename": "bgm_25_record_08_autumn_joy_sth.wav",
+      "title": "Record 8: Autumn Joy (STH)",
+      "category": "record",
+      "desc": "Harvest Moon Save the Homeland Autumn Forest theme"
+    },
+    "26": {
+      "id": 26,
+      "filename": "bgm_26_record_09_quiet_winter_awl.wav",
+      "title": "Record 9: Quiet Winter (AWL)",
+      "category": "record",
+      "desc": "Harvest Moon A Wonderful Life Fall/Winter theme"
+    },
+    "27": {
+      "id": 27,
+      "filename": "bgm_27_record_10_griffin_blue_awl.wav",
+      "title": "Record 10: Griffin Blue (AWL)",
+      "category": "record",
+      "desc": "Harvest Moon A Wonderful Life Blue Bar night theme"
+    },
+    "28": {
+      "id": 28,
+      "filename": "bgm_28_jingle_new_day.wav",
+      "title": "Jingle: New Day",
+      "category": "jingle",
+      "desc": "Waking up / start of a new morning jingle"
+    },
+    "29": {
+      "id": 29,
+      "filename": "bgm_29_jingle_item_found.wav",
+      "title": "Jingle: Item Found",
+      "category": "jingle",
+      "desc": "Item discovered / dug up in mine jingle"
+    },
+    "30": {
+      "id": 30,
+      "filename": "bgm_30_jingle_fanfare_short.wav",
+      "title": "Jingle: Fanfare Short",
+      "category": "jingle",
+      "desc": "Short celebration fanfare"
+    },
+    "31": {
+      "id": 31,
+      "filename": "bgm_31_jingle_event_clear.wav",
+      "title": "Jingle: Event Clear",
+      "category": "jingle",
+      "desc": "Event successfully completed jingle"
+    },
+    "32": {
+      "id": 32,
+      "filename": "bgm_32_jingle_fanfare_grand.wav",
+      "title": "Jingle: Grand Fanfare",
+      "category": "jingle",
+      "desc": "Grand celebration / Festival win fanfare"
+    },
+    "33": {
+      "id": 33,
+      "filename": "bgm_33_minigame_horse_race.wav",
+      "title": "Minigame: Horse Race",
+      "category": "minigame",
+      "desc": "Local horse race betting and sprint theme"
+    },
+    "34": {
+      "id": 34,
+      "filename": "bgm_34_harvest_sprites.wav",
+      "title": "Harvest Sprites",
+      "category": "event",
+      "desc": "Harvest Sprite hut and tea party theme"
+    },
+    "35": {
+      "id": 35,
+      "filename": "bgm_35_title_screen.wav",
+      "title": "Title Screen",
+      "category": "system",
+      "desc": "Title screen and main menu theme"
+    },
+    "36": {
+      "id": 36,
+      "filename": "bgm_36_credits.wav",
+      "title": "Credits",
+      "category": "system",
+      "desc": "Staff roll / ending credits theme"
+    },
+    "37": {
+      "id": 37,
+      "filename": "bgm_37_childhood_prologue.wav",
+      "title": "Childhood Prologue",
+      "category": "event",
+      "desc": "Intro story and grandfather farm prologue theme"
+    }
+  },
+  "sfx": {
+    "101": {
+      "id": 101,
+      "name": "eat_bite",
+      "subfolder": "player",
+      "desc": "Player taking a bite / munching food",
+      "aliases": [
+        "eat",
+        "eat_bite",
+        "bite",
+        "munch"
+      ]
+    },
+    "102": {
+      "id": 102,
+      "name": "eat_swallow",
+      "subfolder": "player",
+      "desc": "Player chewing and swallowing food",
+      "aliases": [
+        "eat_swallow",
+        "swallow",
+        "chew"
+      ]
+    },
+    "103": {
+      "id": 103,
+      "name": "drink",
+      "subfolder": "player",
+      "desc": "Player drinking potion, milk, or beverage",
+      "aliases": [
+        "drink",
+        "potion",
+        "gulp"
+      ]
+    },
+    "104": {
+      "id": 104,
+      "name": "tired_pant",
+      "subfolder": "player",
+      "desc": "Player out of stamina / panting sigh",
+      "aliases": [
+        "tired",
+        "pant",
+        "fatigue"
+      ]
+    },
+    "105": {
+      "id": 105,
+      "name": "sweat_drop",
+      "subfolder": "player",
+      "desc": "Sweat drop / surprise reaction",
+      "aliases": [
+        "sweat",
+        "embarrassed"
+      ]
+    },
+    "106": {
+      "id": 106,
+      "name": "item_drop",
+      "subfolder": "player",
+      "desc": "Putting down or dropping an item",
+      "aliases": [
+        "drop",
+        "put_down",
+        "place_item"
+      ]
+    },
+    "107": {
+      "id": 107,
+      "name": "item_pickup",
+      "subfolder": "player",
+      "desc": "Picking up or harvesting a crop/item",
+      "aliases": [
+        "pickup",
+        "harvest",
+        "pick_crop"
+      ]
+    },
+    "108": {
+      "id": 108,
+      "name": "item_throw",
+      "subfolder": "player",
+      "desc": "Throwing an item",
+      "aliases": [
+        "throw",
+        "trash",
+        "throw_item"
+      ]
+    },
+    "109": {
+      "id": 109,
+      "name": "water_splash",
+      "subfolder": "player",
+      "desc": "Item splashing into water / waterfall",
+      "aliases": [
+        "splash",
+        "water_drop"
+      ]
+    },
+    "110": {
+      "id": 110,
+      "name": "jump",
+      "subfolder": "player",
+      "desc": "Jumping over a fence or into hot spring",
+      "aliases": [
+        "jump",
+        "hop",
+        "hot_spring"
+      ]
+    },
+    "165": {
+      "id": 165,
+      "name": "whistle",
+      "subfolder": "player",
+      "desc": "Whistling for dog / horse",
+      "aliases": [
+        "whistle",
+        "call_pet"
+      ]
+    },
+    "166": {
+      "id": 166,
+      "name": "menu_tap",
+      "subfolder": "ui",
+      "desc": "Wooden tap / UI menu confirmation blip",
+      "aliases": [
+        "menu_tap",
+        "wood_tap"
+      ]
+    },
+    "169": {
+      "id": 169,
+      "name": "dog_action",
+      "subfolder": "animals",
+      "desc": "Dog frisbee / running action sound",
+      "aliases": [
+        "dog_action",
+        "dog_frisbee"
+      ]
+    },
+    "190": {
+      "id": 190,
+      "name": "faint",
+      "subfolder": "player",
+      "desc": "Passing out / collapsing from exhaustion",
+      "aliases": [
+        "faint",
+        "collapse",
+        "blackout"
+      ]
+    },
+    "191": {
+      "id": 191,
+      "name": "wake_up",
+      "subfolder": "player",
+      "desc": "Waking up in hospital / new day",
+      "aliases": [
+        "wake_up",
+        "clinic"
+      ]
+    },
+    "111": {
+      "id": 111,
+      "name": "sickle_lv1",
+      "subfolder": "tools",
+      "desc": "Sickle Level 1 (Iron) cutting weeds",
+      "aliases": [
+        "sickle",
+        "sickle_cut",
+        "sickle_iron"
+      ]
+    },
+    "112": {
+      "id": 112,
+      "name": "sickle_lv2",
+      "subfolder": "tools",
+      "desc": "Sickle Level 2 (Copper)",
+      "aliases": [
+        "sickle_copper"
+      ]
+    },
+    "113": {
+      "id": 113,
+      "name": "sickle_lv3",
+      "subfolder": "tools",
+      "desc": "Sickle Level 3 (Silver)",
+      "aliases": [
+        "sickle_silver"
+      ]
+    },
+    "114": {
+      "id": 114,
+      "name": "sickle_lv4",
+      "subfolder": "tools",
+      "desc": "Sickle Level 4 (Gold)",
+      "aliases": [
+        "sickle_gold"
+      ]
+    },
+    "115": {
+      "id": 115,
+      "name": "sickle_lv5",
+      "subfolder": "tools",
+      "desc": "Sickle Level 5 (Mystrile)",
+      "aliases": [
+        "sickle_mystrile"
+      ]
+    },
+    "116": {
+      "id": 116,
+      "name": "sickle_lv6",
+      "subfolder": "tools",
+      "desc": "Sickle Level 6 (Cursed/Blessed)",
+      "aliases": [
+        "sickle_blessed"
+      ]
+    },
+    "117": {
+      "id": 117,
+      "name": "sickle_lv7",
+      "subfolder": "tools",
+      "desc": "Sickle Level 7 (Mythic)",
+      "aliases": [
+        "sickle_mythic"
+      ]
+    },
+    "118": {
+      "id": 118,
+      "name": "hammer_lv1",
+      "subfolder": "tools",
+      "desc": "Hammer Level 1 (Iron) smashing stones",
+      "aliases": [
+        "hammer",
+        "hammer_smash",
+        "smash",
+        "hammer_iron"
+      ]
+    },
+    "119": {
+      "id": 119,
+      "name": "hammer_lv2",
+      "subfolder": "tools",
+      "desc": "Hammer Level 2 (Copper)",
+      "aliases": [
+        "hammer_copper"
+      ]
+    },
+    "120": {
+      "id": 120,
+      "name": "hammer_lv3",
+      "subfolder": "tools",
+      "desc": "Hammer Level 3 (Silver)",
+      "aliases": [
+        "hammer_silver"
+      ]
+    },
+    "121": {
+      "id": 121,
+      "name": "hammer_lv4",
+      "subfolder": "tools",
+      "desc": "Hammer Level 4 (Gold)",
+      "aliases": [
+        "hammer_gold"
+      ]
+    },
+    "122": {
+      "id": 122,
+      "name": "hammer_lv5",
+      "subfolder": "tools",
+      "desc": "Hammer Level 5 (Mystrile)",
+      "aliases": [
+        "hammer_mystrile"
+      ]
+    },
+    "123": {
+      "id": 123,
+      "name": "hammer_lv6",
+      "subfolder": "tools",
+      "desc": "Hammer Level 6 (Cursed/Blessed)",
+      "aliases": [
+        "hammer_blessed"
+      ]
+    },
+    "124": {
+      "id": 124,
+      "name": "hammer_lv7",
+      "subfolder": "tools",
+      "desc": "Hammer Level 7 (Mythic)",
+      "aliases": [
+        "hammer_mythic"
+      ]
+    },
+    "125": {
+      "id": 125,
+      "name": "water_can_lv1",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 1 (Iron) pouring water",
+      "aliases": [
+        "water",
+        "water_pour",
+        "water_iron"
+      ]
+    },
+    "126": {
+      "id": 126,
+      "name": "water_can_lv2",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 2 (Copper)",
+      "aliases": [
+        "water_copper"
+      ]
+    },
+    "127": {
+      "id": 127,
+      "name": "water_can_lv3",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 3 (Silver)",
+      "aliases": [
+        "water_silver"
+      ]
+    },
+    "128": {
+      "id": 128,
+      "name": "water_can_lv4",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 4 (Gold)",
+      "aliases": [
+        "water_gold"
+      ]
+    },
+    "129": {
+      "id": 129,
+      "name": "water_can_lv5",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 5 (Mystrile)",
+      "aliases": [
+        "water_mystrile"
+      ]
+    },
+    "130": {
+      "id": 130,
+      "name": "water_can_lv6",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 6 (Cursed/Blessed)",
+      "aliases": [
+        "water_blessed"
+      ]
+    },
+    "131": {
+      "id": 131,
+      "name": "water_can_lv7",
+      "subfolder": "tools",
+      "desc": "Watering Can Level 7 (Mythic)",
+      "aliases": [
+        "water_mythic"
+      ]
+    },
+    "132": {
+      "id": 132,
+      "name": "hoe_lv1",
+      "subfolder": "tools",
+      "desc": "Hoe Level 1 (Iron) tilling soil",
+      "aliases": [
+        "hoe",
+        "hoe_till",
+        "till",
+        "hoe_iron"
+      ]
+    },
+    "133": {
+      "id": 133,
+      "name": "hoe_lv2",
+      "subfolder": "tools",
+      "desc": "Hoe Level 2 (Copper)",
+      "aliases": [
+        "hoe_copper"
+      ]
+    },
+    "134": {
+      "id": 134,
+      "name": "hoe_lv3",
+      "subfolder": "tools",
+      "desc": "Hoe Level 3 (Silver)",
+      "aliases": [
+        "hoe_silver"
+      ]
+    },
+    "135": {
+      "id": 135,
+      "name": "hoe_lv4",
+      "subfolder": "tools",
+      "desc": "Hoe Level 4 (Gold)",
+      "aliases": [
+        "hoe_gold"
+      ]
+    },
+    "136": {
+      "id": 136,
+      "name": "hoe_lv5",
+      "subfolder": "tools",
+      "desc": "Hoe Level 5 (Mystrile)",
+      "aliases": [
+        "hoe_mystrile"
+      ]
+    },
+    "137": {
+      "id": 137,
+      "name": "hoe_lv6",
+      "subfolder": "tools",
+      "desc": "Hoe Level 6 (Cursed/Blessed)",
+      "aliases": [
+        "hoe_blessed"
+      ]
+    },
+    "138": {
+      "id": 138,
+      "name": "hoe_lv7",
+      "subfolder": "tools",
+      "desc": "Hoe Level 7 (Mythic)",
+      "aliases": [
+        "hoe_mythic"
+      ]
+    },
+    "139": {
+      "id": 139,
+      "name": "axe_lv1",
+      "subfolder": "tools",
+      "desc": "Axe Level 1 (Iron) chopping branches",
+      "aliases": [
+        "axe",
+        "axe_chop",
+        "chop",
+        "axe_iron"
+      ]
+    },
+    "140": {
+      "id": 140,
+      "name": "axe_lv2",
+      "subfolder": "tools",
+      "desc": "Axe Level 2 (Copper)",
+      "aliases": [
+        "axe_copper"
+      ]
+    },
+    "141": {
+      "id": 141,
+      "name": "axe_lv3",
+      "subfolder": "tools",
+      "desc": "Axe Level 3 (Silver)",
+      "aliases": [
+        "axe_silver"
+      ]
+    },
+    "142": {
+      "id": 142,
+      "name": "axe_lv4",
+      "subfolder": "tools",
+      "desc": "Axe Level 4 (Gold)",
+      "aliases": [
+        "axe_gold"
+      ]
+    },
+    "143": {
+      "id": 143,
+      "name": "axe_lv5",
+      "subfolder": "tools",
+      "desc": "Axe Level 5 (Mystrile)",
+      "aliases": [
+        "axe_mystrile"
+      ]
+    },
+    "144": {
+      "id": 144,
+      "name": "axe_lv6",
+      "subfolder": "tools",
+      "desc": "Axe Level 6 (Cursed/Blessed)",
+      "aliases": [
+        "axe_blessed"
+      ]
+    },
+    "145": {
+      "id": 145,
+      "name": "axe_lv7",
+      "subfolder": "tools",
+      "desc": "Axe Level 7 (Mythic)",
+      "aliases": [
+        "axe_mythic"
+      ]
+    },
+    "146": {
+      "id": 146,
+      "name": "milker",
+      "subfolder": "tools",
+      "desc": "Milker milking cow",
+      "aliases": [
+        "milker",
+        "milk"
+      ]
+    },
+    "147": {
+      "id": 147,
+      "name": "clippers",
+      "subfolder": "tools",
+      "desc": "Clippers shearing sheep",
+      "aliases": [
+        "clippers",
+        "shear",
+        "shears"
+      ]
+    },
+    "148": {
+      "id": 148,
+      "name": "brush",
+      "subfolder": "tools",
+      "desc": "Brushing animal coat",
+      "aliases": [
+        "brush",
+        "groom"
+      ]
+    },
+    "149": {
+      "id": 149,
+      "name": "fishing_lv1",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 1 (Iron) cast / bite / reel",
+      "aliases": [
+        "fishing",
+        "fishing_cast",
+        "rod_iron"
+      ]
+    },
+    "150": {
+      "id": 150,
+      "name": "fishing_lv2",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 2 (Copper)",
+      "aliases": [
+        "rod_copper"
+      ]
+    },
+    "151": {
+      "id": 151,
+      "name": "fishing_lv3",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 3 (Silver)",
+      "aliases": [
+        "rod_silver"
+      ]
+    },
+    "152": {
+      "id": 152,
+      "name": "fishing_lv4",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 4 (Gold)",
+      "aliases": [
+        "rod_gold"
+      ]
+    },
+    "153": {
+      "id": 153,
+      "name": "fishing_lv5",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 5 (Mystrile)",
+      "aliases": [
+        "rod_mystrile"
+      ]
+    },
+    "154": {
+      "id": 154,
+      "name": "fishing_lv6",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 6 (Cursed/Blessed)",
+      "aliases": [
+        "rod_blessed"
+      ]
+    },
+    "155": {
+      "id": 155,
+      "name": "fishing_lv7",
+      "subfolder": "tools",
+      "desc": "Fishing Rod Level 7 (Mythic)",
+      "aliases": [
+        "rod_mythic"
+      ]
+    },
+    "205": {
+      "id": 205,
+      "name": "tool_equip",
+      "subfolder": "tools",
+      "desc": "Equipping tool or holding item overhead",
+      "aliases": [
+        "equip",
+        "tool_equip",
+        "hold_item"
+      ]
+    },
+    "156": {
+      "id": 156,
+      "name": "chicken_cluck",
+      "subfolder": "animals",
+      "desc": "Chicken clucking",
+      "aliases": [
+        "chicken",
+        "cluck"
+      ]
+    },
+    "157": {
+      "id": 157,
+      "name": "cow_moo",
+      "subfolder": "animals",
+      "desc": "Cow mooing",
+      "aliases": [
+        "cow",
+        "moo"
+      ]
+    },
+    "158": {
+      "id": 158,
+      "name": "sheep_baa",
+      "subfolder": "animals",
+      "desc": "Sheep bleating / baa",
+      "aliases": [
+        "sheep",
+        "baa"
+      ]
+    },
+    "159": {
+      "id": 159,
+      "name": "dog_bark",
+      "subfolder": "animals",
+      "desc": "Adult dog barking",
+      "aliases": [
+        "dog",
+        "dog_bark",
+        "bark"
+      ]
+    },
+    "160": {
+      "id": 160,
+      "name": "puppy_bark",
+      "subfolder": "animals",
+      "desc": "Puppy yipping / barking",
+      "aliases": [
+        "puppy",
+        "yip"
+      ]
+    },
+    "161": {
+      "id": 161,
+      "name": "horse_gallop",
+      "subfolder": "animals",
+      "desc": "Horse galloping hoofbeats",
+      "aliases": [
+        "horse_gallop",
+        "gallop",
+        "hooves"
+      ]
+    },
+    "162": {
+      "id": 162,
+      "name": "horse_neigh",
+      "subfolder": "animals",
+      "desc": "Horse whinny / neigh",
+      "aliases": [
+        "horse",
+        "horse_neigh",
+        "neigh"
+      ]
+    },
+    "163": {
+      "id": 163,
+      "name": "cat_meow",
+      "subfolder": "animals",
+      "desc": "Cat meowing",
+      "aliases": [
+        "cat",
+        "meow"
+      ]
+    },
+    "164": {
+      "id": 164,
+      "name": "bird_chirp",
+      "subfolder": "animals",
+      "desc": "Wild bird singing / chirping",
+      "aliases": [
+        "bird",
+        "chirp",
+        "chick"
+      ]
+    },
+    "167": {
+      "id": 167,
+      "name": "door_knock",
+      "subfolder": "world",
+      "desc": "Knocking on house front door",
+      "aliases": [
+        "knock",
+        "door_knock"
+      ]
+    },
+    "168": {
+      "id": 168,
+      "name": "heart_beat",
+      "subfolder": "world",
+      "desc": "Heartbeat / romantic tension thump",
+      "aliases": [
+        "heartbeat",
+        "heart"
+      ]
+    },
+    "170": {
+      "id": 170,
+      "name": "gate_open",
+      "subfolder": "world",
+      "desc": "Opening wooden gate / fence latch",
+      "aliases": [
+        "gate",
+        "fence_open"
+      ]
+    },
+    "171": {
+      "id": 171,
+      "name": "door_open",
+      "subfolder": "world",
+      "desc": "Opening house front door",
+      "aliases": [
+        "door_open"
+      ]
+    },
+    "172": {
+      "id": 172,
+      "name": "door_close",
+      "subfolder": "world",
+      "desc": "Closing house front door",
+      "aliases": [
+        "door_close"
+      ]
+    },
+    "173": {
+      "id": 173,
+      "name": "earthquake",
+      "subfolder": "world",
+      "desc": "Earthquake / ground rumble",
+      "aliases": [
+        "earthquake",
+        "rumble"
+      ]
+    },
+    "174": {
+      "id": 174,
+      "name": "heavy_thud",
+      "subfolder": "world",
+      "desc": "Heavy boulder smash / hard landing thud",
+      "aliases": [
+        "thud",
+        "smash_heavy"
+      ]
+    },
+    "178": {
+      "id": 178,
+      "name": "thunder",
+      "subfolder": "world",
+      "desc": "Thunder crack / lightning boom",
+      "aliases": [
+        "thunder",
+        "lightning"
+      ]
+    },
+    "180": {
+      "id": 180,
+      "name": "church_bell",
+      "subfolder": "world",
+      "desc": "Mineral Town church bell 6:00 toll",
+      "aliases": [
+        "church_bell",
+        "bell_toll"
+      ]
+    },
+    "181": {
+      "id": 181,
+      "name": "bell_chime",
+      "subfolder": "world",
+      "desc": "Hand bell ringing chime",
+      "aliases": [
+        "bell",
+        "bell_chime"
+      ]
+    },
+    "184": {
+      "id": 184,
+      "name": "chest_open",
+      "subfolder": "world",
+      "desc": "Treasure chest opened",
+      "aliases": [
+        "chest",
+        "chest_open"
+      ]
+    },
+    "185": {
+      "id": 185,
+      "name": "secret_chime",
+      "subfolder": "world",
+      "desc": "Secret discovered / puzzle chime",
+      "aliases": [
+        "secret",
+        "puzzle_solve"
+      ]
+    },
+    "186": {
+      "id": 186,
+      "name": "mine_fall",
+      "subfolder": "world",
+      "desc": "Falling through pitfall in mine",
+      "aliases": [
+        "fall",
+        "pitfall"
+      ]
+    },
+    "187": {
+      "id": 187,
+      "name": "goddess_appear",
+      "subfolder": "world",
+      "desc": "Harvest Goddess appearing from spring",
+      "aliases": [
+        "goddess",
+        "goddess_chime"
+      ]
+    },
+    "188": {
+      "id": 188,
+      "name": "blue_feather",
+      "subfolder": "world",
+      "desc": "Marriage proposal / Blue Feather accepted",
+      "aliases": [
+        "propose",
+        "blue_feather"
+      ]
+    },
+    "189": {
+      "id": 189,
+      "name": "money_earned",
+      "subfolder": "world",
+      "desc": "Gold / money / shipping cash register sound",
+      "aliases": [
+        "money",
+        "gold",
+        "cash",
+        "shipping",
+        "shipping_bin",
+        "ka_ching"
+      ]
+    },
+    "192": {
+      "id": 192,
+      "name": "wake_up_alt",
+      "subfolder": "player",
+      "desc": "Alternate wakeup / clinic response chime",
+      "aliases": [
+        "wake_up_alt"
+      ]
+    },
+    "193": {
+      "id": 193,
+      "name": "game_over",
+      "subfolder": "world",
+      "desc": "Game over sequence chime",
+      "aliases": [
+        "game_over"
+      ]
+    },
+    "204": {
+      "id": 204,
+      "name": "clock_tick",
+      "subfolder": "world",
+      "desc": "Clock tick / save diary prompt",
+      "aliases": [
+        "clock",
+        "clock_tick",
+        "diary"
+      ]
+    },
+    "206": {
+      "id": 206,
+      "name": "rain_loop",
+      "subfolder": "world",
+      "desc": "Continuous rainfall sound effect",
+      "aliases": [
+        "rain",
+        "rain_loop"
+      ]
+    },
+    "207": {
+      "id": 207,
+      "name": "storm_loop",
+      "subfolder": "world",
+      "desc": "Blizzard / storm wind sound effect",
+      "aliases": [
+        "storm",
+        "storm_wind"
+      ]
+    },
+    "197": {
+      "id": 197,
+      "name": "cursor",
+      "subfolder": "ui",
+      "desc": "Cursor moving in menu",
+      "aliases": [
+        "cursor",
+        "menu_move"
+      ]
+    },
+    "198": {
+      "id": 198,
+      "name": "select",
+      "subfolder": "ui",
+      "desc": "Confirm / Select option",
+      "aliases": [
+        "select",
+        "confirm",
+        "ok"
+      ]
+    },
+    "199": {
+      "id": 199,
+      "name": "cancel",
+      "subfolder": "ui",
+      "desc": "Cancel / Close menu / Back",
+      "aliases": [
+        "cancel",
+        "back"
+      ]
+    },
+    "200": {
+      "id": 200,
+      "name": "window_open",
+      "subfolder": "ui",
+      "desc": "Menu window opens",
+      "aliases": [
+        "window_open",
+        "menu_open"
+      ]
+    },
+    "201": {
+      "id": 201,
+      "name": "window_close",
+      "subfolder": "ui",
+      "desc": "Menu window closes",
+      "aliases": [
+        "window_close",
+        "menu_close"
+      ]
+    },
+    "202": {
+      "id": 202,
+      "name": "tab_switch",
+      "subfolder": "ui",
+      "desc": "Switching bag/rucksack tab",
+      "aliases": [
+        "tab",
+        "tab_switch"
+      ]
+    },
+    "203": {
+      "id": 203,
+      "name": "error_buzzer",
+      "subfolder": "ui",
+      "desc": "Invalid action / error buzzer",
+      "aliases": [
+        "error",
+        "buzzer",
+        "invalid"
+      ]
+    },
+    "208": {
+      "id": 208,
+      "name": "dialogue_letter_male",
+      "subfolder": "ui",
+      "desc": "Dialogue typing blip (male / standard)",
+      "aliases": [
+        "text",
+        "text_blip",
+        "text_male"
+      ]
+    },
+    "209": {
+      "id": 209,
+      "name": "dialogue_letter_female",
+      "subfolder": "ui",
+      "desc": "Dialogue typing blip (female / high pitch)",
+      "aliases": [
+        "text_female",
+        "text_high"
+      ]
+    },
+    "210": {
+      "id": 210,
+      "name": "dialogue_exclamation",
+      "subfolder": "ui",
+      "desc": "Exclamation mark '!' / emote pop",
+      "aliases": [
+        "surprise",
+        "exclamation",
+        "alert"
+      ]
+    },
+    "175": {
+      "id": 175,
+      "name": "flute_melody",
+      "subfolder": "fanfares",
+      "desc": "Harvest Festival ocarina / flute song",
+      "aliases": [
+        "flute",
+        "ocarina"
+      ]
+    },
+    "176": {
+      "id": 176,
+      "name": "harp_fanfare",
+      "subfolder": "fanfares",
+      "desc": "Angelic harp strumming",
+      "aliases": [
+        "harp"
+      ]
+    },
+    "177": {
+      "id": 177,
+      "name": "organ_chord",
+      "subfolder": "fanfares",
+      "desc": "Solemn organ chord",
+      "aliases": [
+        "organ"
+      ]
+    },
+    "179": {
+      "id": 179,
+      "name": "trumpet_fanfare",
+      "subfolder": "fanfares",
+      "desc": "Festival ceremony trumpet fanfare",
+      "aliases": [
+        "trumpet"
+      ]
+    },
+    "182": {
+      "id": 182,
+      "name": "power_berry",
+      "subfolder": "fanfares",
+      "desc": "Power Berry eaten fanfare",
+      "aliases": [
+        "power_berry",
+        "fanfare_item"
+      ]
+    },
+    "183": {
+      "id": 183,
+      "name": "level_up",
+      "subfolder": "fanfares",
+      "desc": "Tool level up / skill mastery fanfare",
+      "aliases": [
+        "level_up",
+        "fanfare_level_up"
+      ]
+    },
+    "64": {
+      "id": 64,
+      "name": "eat_bite",
+      "subfolder": "player",
+      "desc": "Player taking a bite / munching food (Tone 64)",
+      "aliases": [
+        "eat",
+        "eat_bite",
+        "bite",
+        "munch"
+      ]
+    },
+    "65": {
+      "id": 65,
+      "name": "eat_swallow",
+      "subfolder": "player",
+      "desc": "Player chewing and swallowing food (Tone 65)",
+      "aliases": [
+        "eat_swallow",
+        "swallow",
+        "chew"
+      ]
+    },
+    "66": {
+      "id": 66,
+      "name": "drink",
+      "subfolder": "player",
+      "desc": "Player drinking potion or milk (Tone 66)",
+      "aliases": [
+        "drink",
+        "potion"
+      ]
+    },
+    "68": {
+      "id": 68,
+      "name": "jump",
+      "subfolder": "player",
+      "desc": "Player jumping / hopping fence (Tone 68)",
+      "aliases": [
+        "jump",
+        "hop",
+        "fence_jump"
+      ]
+    },
+    "69": {
+      "id": 69,
+      "name": "item_drop",
+      "subfolder": "player",
+      "desc": "Player placing or dropping item on ground (Tone 69)",
+      "aliases": [
+        "drop",
+        "item_drop"
+      ]
+    },
+    "70": {
+      "id": 70,
+      "name": "item_pickup",
+      "subfolder": "player",
+      "desc": "Player harvesting crop or picking up item (Tone 70)",
+      "aliases": [
+        "pickup",
+        "item_pickup",
+        "harvest"
+      ]
+    },
+    "71": {
+      "id": 71,
+      "name": "item_throw",
+      "subfolder": "player",
+      "desc": "Player throwing item into bin / air (Tone 71)",
+      "aliases": [
+        "throw",
+        "item_throw",
+        "trash"
+      ]
+    },
+    "73": {
+      "id": 73,
+      "name": "hot_spring",
+      "subfolder": "player",
+      "desc": "Player entering hot spring / bath immersion (Tone 73)",
+      "aliases": [
+        "hot_spring",
+        "bath"
+      ]
+    },
+    "77": {
+      "id": 77,
+      "name": "water_splash",
+      "subfolder": "player",
+      "desc": "Item splash into river / waterfall (Tone 77)",
+      "aliases": [
+        "splash",
+        "water_splash"
+      ]
+    },
+    "84": {
+      "id": 84,
+      "name": "faint",
+      "subfolder": "player",
+      "desc": "Player blackout / collapse from exhaustion (Tone 84)",
+      "aliases": [
+        "faint",
+        "collapse",
+        "blackout"
+      ]
+    },
+    "92": {
+      "id": 92,
+      "name": "whistle",
+      "subfolder": "player",
+      "desc": "Player whistling for dog (Tone 92)",
+      "aliases": [
+        "whistle",
+        "whistle_dog"
+      ]
+    },
+    "95": {
+      "id": 95,
+      "name": "whistle_horse",
+      "subfolder": "player",
+      "desc": "Player whistling for horse (Tone 95)",
+      "aliases": [
+        "whistle_horse"
+      ]
+    },
+    "97": {
+      "id": 97,
+      "name": "sweat_drop",
+      "subfolder": "player",
+      "desc": "Player emote pop / sweat drop reaction / sigh (Tone 97)",
+      "aliases": [
+        "sweat",
+        "sweat_drop",
+        "tired",
+        "pant"
+      ]
+    },
+    "10": {
+      "id": 10,
+      "name": "wake_up",
+      "subfolder": "player",
+      "desc": "Waking up in hospital / new day (Tone 10)",
+      "aliases": [
+        "wake_up",
+        "clinic"
+      ]
+    },
+    "11": {
+      "id": 11,
+      "name": "wake_up_alt",
+      "subfolder": "player",
+      "desc": "Clinic wakeup response chime (Tone 11)",
+      "aliases": [
+        "wake_up_alt"
+      ]
+    }
+  },
+  "sfx_aliases": {
+    "eat": "sfx/player/eat_bite.wav",
+    "eat_bite": "sfx/player/eat_bite.wav",
+    "bite": "sfx/player/eat_bite.wav",
+    "munch": "sfx/player/eat_bite.wav",
+    "sfx_101": "sfx/player/eat_bite.wav",
+    "eat_swallow": "sfx/player/eat_swallow.wav",
+    "swallow": "sfx/player/eat_swallow.wav",
+    "chew": "sfx/player/eat_swallow.wav",
+    "sfx_102": "sfx/player/eat_swallow.wav",
+    "drink": "sfx/player/drink.wav",
+    "potion": "sfx/player/drink.wav",
+    "gulp": "sfx/player/drink.wav",
+    "sfx_103": "sfx/player/drink.wav",
+    "tired": "sfx/player/tired_pant.wav",
+    "pant": "sfx/player/tired_pant.wav",
+    "fatigue": "sfx/player/tired_pant.wav",
+    "sfx_104": "sfx/player/tired_pant.wav",
+    "sweat": "sfx/player/sweat_drop.wav",
+    "embarrassed": "sfx/player/sweat_drop.wav",
+    "sfx_105": "sfx/player/sweat_drop.wav",
+    "drop": "sfx/player/item_drop.wav",
+    "put_down": "sfx/player/item_drop.wav",
+    "place_item": "sfx/player/item_drop.wav",
+    "sfx_106": "sfx/player/item_drop.wav",
+    "pickup": "sfx/player/item_pickup.wav",
+    "harvest": "sfx/player/item_pickup.wav",
+    "pick_crop": "sfx/player/item_pickup.wav",
+    "sfx_107": "sfx/player/item_pickup.wav",
+    "throw": "sfx/player/item_throw.wav",
+    "trash": "sfx/player/item_throw.wav",
+    "throw_item": "sfx/player/item_throw.wav",
+    "sfx_108": "sfx/player/item_throw.wav",
+    "splash": "sfx/player/water_splash.wav",
+    "water_drop": "sfx/player/water_splash.wav",
+    "sfx_109": "sfx/player/water_splash.wav",
+    "jump": "sfx/player/jump.wav",
+    "hop": "sfx/player/jump.wav",
+    "hot_spring": "sfx/player/hot_spring.wav",
+    "sfx_110": "sfx/player/jump.wav",
+    "whistle": "sfx/player/whistle.wav",
+    "call_pet": "sfx/player/whistle.wav",
+    "sfx_165": "sfx/player/whistle.wav",
+    "sfx_166": "sfx/ui/menu_tap.wav",
+    "sfx_169": "sfx/animals/dog_action.wav",
+    "faint": "sfx/player/faint.wav",
+    "collapse": "sfx/player/faint.wav",
+    "blackout": "sfx/player/faint.wav",
+    "sfx_190": "sfx/player/faint.wav",
+    "wake_up": "sfx/player/wake_up.wav",
+    "clinic": "sfx/player/wake_up.wav",
+    "sfx_191": "sfx/player/wake_up.wav",
+    "sickle": "sfx/tools/sickle_lv1.wav",
+    "sickle_cut": "sfx/tools/sickle_lv1.wav",
+    "sickle_iron": "sfx/tools/sickle_lv1.wav",
+    "sfx_111": "sfx/tools/sickle_lv1.wav",
+    "sickle_copper": "sfx/tools/sickle_lv2.wav",
+    "sfx_112": "sfx/tools/sickle_lv2.wav",
+    "sickle_silver": "sfx/tools/sickle_lv3.wav",
+    "sfx_113": "sfx/tools/sickle_lv3.wav",
+    "sickle_gold": "sfx/tools/sickle_lv4.wav",
+    "sfx_114": "sfx/tools/sickle_lv4.wav",
+    "sickle_mystrile": "sfx/tools/sickle_lv5.wav",
+    "sfx_115": "sfx/tools/sickle_lv5.wav",
+    "sickle_blessed": "sfx/tools/sickle_lv6.wav",
+    "sfx_116": "sfx/tools/sickle_lv6.wav",
+    "sickle_mythic": "sfx/tools/sickle_lv7.wav",
+    "sfx_117": "sfx/tools/sickle_lv7.wav",
+    "hammer": "sfx/tools/hammer_lv1.wav",
+    "hammer_smash": "sfx/tools/hammer_lv1.wav",
+    "smash": "sfx/tools/hammer_lv1.wav",
+    "hammer_iron": "sfx/tools/hammer_lv1.wav",
+    "sfx_118": "sfx/tools/hammer_lv1.wav",
+    "hammer_copper": "sfx/tools/hammer_lv2.wav",
+    "sfx_119": "sfx/tools/hammer_lv2.wav",
+    "hammer_silver": "sfx/tools/hammer_lv3.wav",
+    "sfx_120": "sfx/tools/hammer_lv3.wav",
+    "hammer_gold": "sfx/tools/hammer_lv4.wav",
+    "sfx_121": "sfx/tools/hammer_lv4.wav",
+    "hammer_mystrile": "sfx/tools/hammer_lv5.wav",
+    "sfx_122": "sfx/tools/hammer_lv5.wav",
+    "hammer_blessed": "sfx/tools/hammer_lv6.wav",
+    "sfx_123": "sfx/tools/hammer_lv6.wav",
+    "hammer_mythic": "sfx/tools/hammer_lv7.wav",
+    "sfx_124": "sfx/tools/hammer_lv7.wav",
+    "water": "sfx/tools/water_can_lv1.wav",
+    "water_pour": "sfx/tools/water_can_lv1.wav",
+    "water_iron": "sfx/tools/water_can_lv1.wav",
+    "sfx_125": "sfx/tools/water_can_lv1.wav",
+    "water_copper": "sfx/tools/water_can_lv2.wav",
+    "sfx_126": "sfx/tools/water_can_lv2.wav",
+    "water_silver": "sfx/tools/water_can_lv3.wav",
+    "sfx_127": "sfx/tools/water_can_lv3.wav",
+    "water_gold": "sfx/tools/water_can_lv4.wav",
+    "sfx_128": "sfx/tools/water_can_lv4.wav",
+    "water_mystrile": "sfx/tools/water_can_lv5.wav",
+    "sfx_129": "sfx/tools/water_can_lv5.wav",
+    "water_blessed": "sfx/tools/water_can_lv6.wav",
+    "sfx_130": "sfx/tools/water_can_lv6.wav",
+    "water_mythic": "sfx/tools/water_can_lv7.wav",
+    "sfx_131": "sfx/tools/water_can_lv7.wav",
+    "hoe": "sfx/tools/hoe_lv1.wav",
+    "hoe_till": "sfx/tools/hoe_lv1.wav",
+    "till": "sfx/tools/hoe_lv1.wav",
+    "hoe_iron": "sfx/tools/hoe_lv1.wav",
+    "sfx_132": "sfx/tools/hoe_lv1.wav",
+    "hoe_copper": "sfx/tools/hoe_lv2.wav",
+    "sfx_133": "sfx/tools/hoe_lv2.wav",
+    "hoe_silver": "sfx/tools/hoe_lv3.wav",
+    "sfx_134": "sfx/tools/hoe_lv3.wav",
+    "hoe_gold": "sfx/tools/hoe_lv4.wav",
+    "sfx_135": "sfx/tools/hoe_lv4.wav",
+    "hoe_mystrile": "sfx/tools/hoe_lv5.wav",
+    "sfx_136": "sfx/tools/hoe_lv5.wav",
+    "hoe_blessed": "sfx/tools/hoe_lv6.wav",
+    "sfx_137": "sfx/tools/hoe_lv6.wav",
+    "hoe_mythic": "sfx/tools/hoe_lv7.wav",
+    "sfx_138": "sfx/tools/hoe_lv7.wav",
+    "axe": "sfx/tools/axe_lv1.wav",
+    "axe_chop": "sfx/tools/axe_lv1.wav",
+    "chop": "sfx/tools/axe_lv1.wav",
+    "axe_iron": "sfx/tools/axe_lv1.wav",
+    "sfx_139": "sfx/tools/axe_lv1.wav",
+    "axe_copper": "sfx/tools/axe_lv2.wav",
+    "sfx_140": "sfx/tools/axe_lv2.wav",
+    "axe_silver": "sfx/tools/axe_lv3.wav",
+    "sfx_141": "sfx/tools/axe_lv3.wav",
+    "axe_gold": "sfx/tools/axe_lv4.wav",
+    "sfx_142": "sfx/tools/axe_lv4.wav",
+    "axe_mystrile": "sfx/tools/axe_lv5.wav",
+    "sfx_143": "sfx/tools/axe_lv5.wav",
+    "axe_blessed": "sfx/tools/axe_lv6.wav",
+    "sfx_144": "sfx/tools/axe_lv6.wav",
+    "axe_mythic": "sfx/tools/axe_lv7.wav",
+    "sfx_145": "sfx/tools/axe_lv7.wav",
+    "milker": "sfx/tools/milker.wav",
+    "milk": "sfx/tools/milker.wav",
+    "sfx_146": "sfx/tools/milker.wav",
+    "clippers": "sfx/tools/clippers.wav",
+    "shear": "sfx/tools/clippers.wav",
+    "shears": "sfx/tools/clippers.wav",
+    "sfx_147": "sfx/tools/clippers.wav",
+    "brush": "sfx/tools/brush.wav",
+    "groom": "sfx/tools/brush.wav",
+    "sfx_148": "sfx/tools/brush.wav",
+    "fishing": "sfx/tools/fishing_lv1.wav",
+    "fishing_cast": "sfx/tools/fishing_lv1.wav",
+    "rod_iron": "sfx/tools/fishing_lv1.wav",
+    "sfx_149": "sfx/tools/fishing_lv1.wav",
+    "rod_copper": "sfx/tools/fishing_lv2.wav",
+    "sfx_150": "sfx/tools/fishing_lv2.wav",
+    "rod_silver": "sfx/tools/fishing_lv3.wav",
+    "sfx_151": "sfx/tools/fishing_lv3.wav",
+    "rod_gold": "sfx/tools/fishing_lv4.wav",
+    "sfx_152": "sfx/tools/fishing_lv4.wav",
+    "rod_mystrile": "sfx/tools/fishing_lv5.wav",
+    "sfx_153": "sfx/tools/fishing_lv5.wav",
+    "rod_blessed": "sfx/tools/fishing_lv6.wav",
+    "sfx_154": "sfx/tools/fishing_lv6.wav",
+    "rod_mythic": "sfx/tools/fishing_lv7.wav",
+    "sfx_155": "sfx/tools/fishing_lv7.wav",
+    "equip": "sfx/tools/tool_equip.wav",
+    "tool_equip": "sfx/tools/tool_equip.wav",
+    "hold_item": "sfx/tools/tool_equip.wav",
+    "sfx_205": "sfx/tools/tool_equip.wav",
+    "chicken": "sfx/animals/chicken_cluck.wav",
+    "cluck": "sfx/animals/chicken_cluck.wav",
+    "sfx_156": "sfx/animals/chicken_cluck.wav",
+    "cow": "sfx/animals/cow_moo.wav",
+    "moo": "sfx/animals/cow_moo.wav",
+    "sfx_157": "sfx/animals/cow_moo.wav",
+    "sheep": "sfx/animals/sheep_baa.wav",
+    "baa": "sfx/animals/sheep_baa.wav",
+    "sfx_158": "sfx/animals/sheep_baa.wav",
+    "dog": "sfx/animals/dog_bark.wav",
+    "dog_bark": "sfx/animals/dog_bark.wav",
+    "bark": "sfx/animals/dog_bark.wav",
+    "sfx_159": "sfx/animals/dog_bark.wav",
+    "puppy": "sfx/animals/puppy_bark.wav",
+    "yip": "sfx/animals/puppy_bark.wav",
+    "sfx_160": "sfx/animals/puppy_bark.wav",
+    "horse_gallop": "sfx/animals/horse_gallop.wav",
+    "gallop": "sfx/animals/horse_gallop.wav",
+    "hooves": "sfx/animals/horse_gallop.wav",
+    "sfx_161": "sfx/animals/horse_gallop.wav",
+    "horse": "sfx/animals/horse_neigh.wav",
+    "horse_neigh": "sfx/animals/horse_neigh.wav",
+    "neigh": "sfx/animals/horse_neigh.wav",
+    "sfx_162": "sfx/animals/horse_neigh.wav",
+    "cat": "sfx/animals/cat_meow.wav",
+    "meow": "sfx/animals/cat_meow.wav",
+    "sfx_163": "sfx/animals/cat_meow.wav",
+    "bird": "sfx/animals/bird_chirp.wav",
+    "chirp": "sfx/animals/bird_chirp.wav",
+    "chick": "sfx/animals/bird_chirp.wav",
+    "sfx_164": "sfx/animals/bird_chirp.wav",
+    "knock": "sfx/world/door_knock.wav",
+    "door_knock": "sfx/world/door_knock.wav",
+    "sfx_167": "sfx/world/door_knock.wav",
+    "heartbeat": "sfx/world/heart_beat.wav",
+    "heart": "sfx/world/heart_beat.wav",
+    "sfx_168": "sfx/world/heart_beat.wav",
+    "gate": "sfx/world/gate_open.wav",
+    "fence_open": "sfx/world/gate_open.wav",
+    "sfx_170": "sfx/world/gate_open.wav",
+    "door_open": "sfx/world/door_open.wav",
+    "sfx_171": "sfx/world/door_open.wav",
+    "door_close": "sfx/world/door_close.wav",
+    "sfx_172": "sfx/world/door_close.wav",
+    "earthquake": "sfx/world/earthquake.wav",
+    "rumble": "sfx/world/earthquake.wav",
+    "sfx_173": "sfx/world/earthquake.wav",
+    "thud": "sfx/world/heavy_thud.wav",
+    "smash_heavy": "sfx/world/heavy_thud.wav",
+    "sfx_174": "sfx/world/heavy_thud.wav",
+    "thunder": "sfx/world/thunder.wav",
+    "lightning": "sfx/world/thunder.wav",
+    "sfx_178": "sfx/world/thunder.wav",
+    "church_bell": "sfx/world/church_bell.wav",
+    "bell_toll": "sfx/world/church_bell.wav",
+    "sfx_180": "sfx/world/church_bell.wav",
+    "bell": "sfx/world/bell_chime.wav",
+    "bell_chime": "sfx/world/bell_chime.wav",
+    "sfx_181": "sfx/world/bell_chime.wav",
+    "chest": "sfx/world/chest_open.wav",
+    "chest_open": "sfx/world/chest_open.wav",
+    "sfx_184": "sfx/world/chest_open.wav",
+    "secret": "sfx/world/secret_chime.wav",
+    "puzzle_solve": "sfx/world/secret_chime.wav",
+    "sfx_185": "sfx/world/secret_chime.wav",
+    "fall": "sfx/world/mine_fall.wav",
+    "pitfall": "sfx/world/mine_fall.wav",
+    "sfx_186": "sfx/world/mine_fall.wav",
+    "goddess": "sfx/world/goddess_appear.wav",
+    "goddess_chime": "sfx/world/goddess_appear.wav",
+    "sfx_187": "sfx/world/goddess_appear.wav",
+    "propose": "sfx/world/blue_feather.wav",
+    "blue_feather": "sfx/world/blue_feather.wav",
+    "sfx_188": "sfx/world/blue_feather.wav",
+    "money": "sfx/world/money_earned.wav",
+    "gold": "sfx/world/money_earned.wav",
+    "cash": "sfx/world/money_earned.wav",
+    "shipping": "sfx/world/money_earned.wav",
+    "shipping_bin": "sfx/world/money_earned.wav",
+    "ka_ching": "sfx/world/money_earned.wav",
+    "sfx_189": "sfx/world/money_earned.wav",
+    "wake_up_alt": "sfx/player/wake_up_alt.wav",
+    "sfx_192": "sfx/player/wake_up_alt.wav",
+    "game_over": "sfx/world/game_over.wav",
+    "sfx_193": "sfx/world/game_over.wav",
+    "clock": "sfx/world/clock_tick.wav",
+    "clock_tick": "sfx/world/clock_tick.wav",
+    "diary": "sfx/world/clock_tick.wav",
+    "sfx_204": "sfx/world/clock_tick.wav",
+    "rain": "sfx/world/rain_loop.wav",
+    "rain_loop": "sfx/world/rain_loop.wav",
+    "sfx_206": "sfx/world/rain_loop.wav",
+    "storm": "sfx/world/storm_loop.wav",
+    "storm_wind": "sfx/world/storm_loop.wav",
+    "sfx_207": "sfx/world/storm_loop.wav",
+    "cursor": "sfx/ui/cursor.wav",
+    "menu_move": "sfx/ui/cursor.wav",
+    "sfx_197": "sfx/ui/cursor.wav",
+    "select": "sfx/ui/select.wav",
+    "confirm": "sfx/ui/select.wav",
+    "ok": "sfx/ui/select.wav",
+    "sfx_198": "sfx/ui/select.wav",
+    "cancel": "sfx/ui/cancel.wav",
+    "back": "sfx/ui/cancel.wav",
+    "sfx_199": "sfx/ui/cancel.wav",
+    "window_open": "sfx/ui/window_open.wav",
+    "menu_open": "sfx/ui/window_open.wav",
+    "sfx_200": "sfx/ui/window_open.wav",
+    "window_close": "sfx/ui/window_close.wav",
+    "menu_close": "sfx/ui/window_close.wav",
+    "sfx_201": "sfx/ui/window_close.wav",
+    "tab": "sfx/ui/tab_switch.wav",
+    "tab_switch": "sfx/ui/tab_switch.wav",
+    "sfx_202": "sfx/ui/tab_switch.wav",
+    "error": "sfx/ui/error_buzzer.wav",
+    "buzzer": "sfx/ui/error_buzzer.wav",
+    "invalid": "sfx/ui/error_buzzer.wav",
+    "sfx_203": "sfx/ui/error_buzzer.wav",
+    "text": "sfx/ui/dialogue_letter_male.wav",
+    "text_blip": "sfx/ui/dialogue_letter_male.wav",
+    "text_male": "sfx/ui/dialogue_letter_male.wav",
+    "sfx_208": "sfx/ui/dialogue_letter_male.wav",
+    "text_female": "sfx/ui/dialogue_letter_female.wav",
+    "text_high": "sfx/ui/dialogue_letter_female.wav",
+    "sfx_209": "sfx/ui/dialogue_letter_female.wav",
+    "surprise": "sfx/ui/dialogue_exclamation.wav",
+    "exclamation": "sfx/ui/dialogue_exclamation.wav",
+    "alert": "sfx/ui/dialogue_exclamation.wav",
+    "sfx_210": "sfx/ui/dialogue_exclamation.wav",
+    "flute": "sfx/fanfares/flute_melody.wav",
+    "ocarina": "sfx/fanfares/flute_melody.wav",
+    "sfx_175": "sfx/fanfares/flute_melody.wav",
+    "harp": "sfx/fanfares/harp_fanfare.wav",
+    "sfx_176": "sfx/fanfares/harp_fanfare.wav",
+    "organ": "sfx/fanfares/organ_chord.wav",
+    "sfx_177": "sfx/fanfares/organ_chord.wav",
+    "trumpet": "sfx/fanfares/trumpet_fanfare.wav",
+    "sfx_179": "sfx/fanfares/trumpet_fanfare.wav",
+    "power_berry": "sfx/fanfares/power_berry.wav",
+    "fanfare_item": "sfx/fanfares/power_berry.wav",
+    "sfx_182": "sfx/fanfares/power_berry.wav",
+    "level_up": "sfx/fanfares/level_up.wav",
+    "fanfare_level_up": "sfx/fanfares/level_up.wav",
+    "sfx_183": "sfx/fanfares/level_up.wav",
+    "dog_action": "sfx/animals/dog_action.wav",
+    "dog_frisbee": "sfx/animals/dog_action.wav",
+    "menu_tap": "sfx/ui/menu_tap.wav",
+    "wood_tap": "sfx/ui/menu_tap.wav",
+    "fence_jump": "sfx/player/jump.wav",
+    "sweat_drop": "sfx/player/sweat_drop.wav",
+    "item_pickup": "sfx/player/item_pickup.wav",
+    "item_drop": "sfx/player/item_drop.wav",
+    "item_throw": "sfx/player/item_throw.wav",
+    "water_splash": "sfx/player/water_splash.wav",
+    "bath": "sfx/player/hot_spring.wav",
+    "whistle_dog": "sfx/player/whistle.wav",
+    "whistle_horse": "sfx/player/whistle_horse.wav",
+    "swing": "sfx/tools/sickle_lv1.wav",
+    "door": "sfx/world/door_open.wav"
+  },
+  "bgm_aliases": {
+    "spring_farm": "bgm/bgm_01_spring_farm.wav",
+    "bgm_1": "bgm/bgm_01_spring_farm.wav",
+    "bgm_01": "bgm/bgm_01_spring_farm.wav",
+    "summer_farm": "bgm/bgm_02_summer_farm.wav",
+    "bgm_2": "bgm/bgm_02_summer_farm.wav",
+    "bgm_02": "bgm/bgm_02_summer_farm.wav",
+    "autumn_farm": "bgm/bgm_03_autumn_farm.wav",
+    "bgm_3": "bgm/bgm_03_autumn_farm.wav",
+    "bgm_03": "bgm/bgm_03_autumn_farm.wav",
+    "winter_farm": "bgm/bgm_04_winter_farm.wav",
+    "bgm_4": "bgm/bgm_04_winter_farm.wav",
+    "bgm_04": "bgm/bgm_04_winter_farm.wav",
+    "sadness": "bgm/bgm_05_sadness_funeral.wav",
+    "bgm_5": "bgm/bgm_05_sadness_funeral.wav",
+    "bgm_05": "bgm/bgm_05_sadness_funeral.wav",
+    "wedding": "bgm/bgm_06_wedding.wav",
+    "bgm_6": "bgm/bgm_06_wedding.wav",
+    "bgm_06": "bgm/bgm_06_wedding.wav",
+    "festival_1": "bgm/bgm_07_festivity.wav",
+    "bgm_7": "bgm/bgm_07_festivity.wav",
+    "bgm_07": "bgm/bgm_07_festivity.wav",
+    "music_festival": "bgm/bgm_08_music_festival.wav",
+    "bgm_8": "bgm/bgm_08_music_festival.wav",
+    "bgm_08": "bgm/bgm_08_music_festival.wav",
+    "animal_festival": "bgm/bgm_09_animal_festival.wav",
+    "bgm_9": "bgm/bgm_09_animal_festival.wav",
+    "bgm_09": "bgm/bgm_09_animal_festival.wav",
+    "rain_ambience": "bgm/bgm_10_rain_ambience.wav",
+    "bgm_10": "bgm/bgm_10_rain_ambience.wav",
+    "storm_ambience": "bgm/bgm_11_storm_ambience.wav",
+    "bgm_11": "bgm/bgm_11_storm_ambience.wav",
+    "beach_ambience": "bgm/bgm_12_beach_ambience.wav",
+    "bgm_12": "bgm/bgm_12_beach_ambience.wav",
+    "mineral_town": "bgm/bgm_13_mineral_town.wav",
+    "bgm_13": "bgm/bgm_13_mineral_town.wav",
+    "night_ambience": "bgm/bgm_14_night_ambience.wav",
+    "bgm_14": "bgm/bgm_14_night_ambience.wav",
+    "church_organ": "bgm/bgm_15_church_organ.wav",
+    "bgm_15": "bgm/bgm_15_church_organ.wav",
+    "rival_event": "bgm/bgm_16_rival_event.wav",
+    "bgm_16": "bgm/bgm_16_rival_event.wav",
+    "love_event": "bgm/bgm_17_love_event.wav",
+    "bgm_17": "bgm/bgm_17_love_event.wav",
+    "record_1_spring_song_(sfc)": "bgm/bgm_18_record_01_spring_sfc.wav",
+    "bgm_18": "bgm/bgm_18_record_01_spring_sfc.wav",
+    "record_2_town_spirit_(sfc)": "bgm/bgm_19_record_02_town_spirit_sfc.wav",
+    "bgm_19": "bgm/bgm_19_record_02_town_spirit_sfc.wav",
+    "record_3_flower_bud_fall_(n64)": "bgm/bgm_20_record_03_flower_bud_fall_n64.wav",
+    "bgm_20": "bgm/bgm_20_record_03_flower_bud_fall_n64.wav",
+    "record_4_64_memories_(n64)": "bgm/bgm_21_record_04_64_memories_n64.wav",
+    "bgm_21": "bgm/bgm_21_record_04_64_memories_n64.wav",
+    "record_5_marine_jazz_(btn)": "bgm/bgm_22_record_05_marine_jazz_btn.wav",
+    "bgm_22": "bgm/bgm_22_record_05_marine_jazz_btn.wav",
+    "record_6_butterfly_(btn)": "bgm/bgm_23_record_06_butterfly_btn.wav",
+    "bgm_23": "bgm/bgm_23_record_06_butterfly_btn.wav",
+    "record_7_summer_memories_(sth)": "bgm/bgm_24_record_07_summer_memories_sth.wav",
+    "bgm_24": "bgm/bgm_24_record_07_summer_memories_sth.wav",
+    "record_8_autumn_joy_(sth)": "bgm/bgm_25_record_08_autumn_joy_sth.wav",
+    "bgm_25": "bgm/bgm_25_record_08_autumn_joy_sth.wav",
+    "record_9_quiet_winter_(awl)": "bgm/bgm_26_record_09_quiet_winter_awl.wav",
+    "bgm_26": "bgm/bgm_26_record_09_quiet_winter_awl.wav",
+    "record_10_griffin_blue_(awl)": "bgm/bgm_27_record_10_griffin_blue_awl.wav",
+    "bgm_27": "bgm/bgm_27_record_10_griffin_blue_awl.wav",
+    "jingle_new_day": "bgm/bgm_28_jingle_new_day.wav",
+    "bgm_28": "bgm/bgm_28_jingle_new_day.wav",
+    "jingle_item_found": "bgm/bgm_29_jingle_item_found.wav",
+    "bgm_29": "bgm/bgm_29_jingle_item_found.wav",
+    "jingle_fanfare_short": "bgm/bgm_30_jingle_fanfare_short.wav",
+    "bgm_30": "bgm/bgm_30_jingle_fanfare_short.wav",
+    "jingle_event_clear": "bgm/bgm_31_jingle_event_clear.wav",
+    "bgm_31": "bgm/bgm_31_jingle_event_clear.wav",
+    "jingle_grand_fanfare": "bgm/bgm_32_jingle_fanfare_grand.wav",
+    "bgm_32": "bgm/bgm_32_jingle_fanfare_grand.wav",
+    "minigame_horse_race": "bgm/bgm_33_minigame_horse_race.wav",
+    "bgm_33": "bgm/bgm_33_minigame_horse_race.wav",
+    "harvest_sprites": "bgm/bgm_34_harvest_sprites.wav",
+    "bgm_34": "bgm/bgm_34_harvest_sprites.wav",
+    "title_screen": "bgm/bgm_35_title_screen.wav",
+    "bgm_35": "bgm/bgm_35_title_screen.wav",
+    "credits": "bgm/bgm_36_credits.wav",
+    "bgm_36": "bgm/bgm_36_credits.wav",
+    "childhood_prologue": "bgm/bgm_37_childhood_prologue.wav",
+    "bgm_37": "bgm/bgm_37_childhood_prologue.wav"
+  }
+}

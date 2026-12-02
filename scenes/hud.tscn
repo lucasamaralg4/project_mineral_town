@@ -1,0 +1,164 @@
+[gd_scene load_steps=7 format=3 uid="uid://c6y7u8i9o0p1a"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_hud"]
+[ext_resource type="Texture2D" path="res://assets/ui/hud_clock.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://scenes/inventory_menu.tscn" id="3_inv"]
+[ext_resource type="Texture2D" path="res://assets/ui/hud/weather/weather_sunny.png" id="4_weather"]
+[ext_resource type="Texture2D" path="res://assets/ui/hud/weather/weather_clock_frame.png" id="5_frame"]
+[ext_resource type="FontFile" uid="uid://dmumihqd7uqrl" path="res://assets/fonts/lanapixel.ttf" id="6_font"]
+
+[node name="HUD" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="ClockContainer" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -112.0
+offset_top = -32.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="ClockBG" type="TextureRect" parent="ClockContainer"]
+layout_mode = 0
+offset_right = 112.0
+offset_bottom = 32.0
+texture = ExtResource("2_bg")
+
+[node name="SeasonLabel" type="Label" parent="ClockContainer"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 2.0
+offset_right = 24.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.18, 0.48, 0.18, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.4)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 11
+text = "SP"
+vertical_alignment = 1
+
+[node name="DateLabel" type="Label" parent="ClockContainer"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 2.0
+offset_right = 68.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.4)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 11
+text = "  2 Mon"
+vertical_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="ClockContainer"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 16.0
+offset_right = 68.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_colors/font_shadow_color = Color(1, 1, 1, 0.4)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 11
+text = "AM  6:00"
+vertical_alignment = 1
+
+[node name="WeatherIcon" type="TextureRect" parent="ClockContainer"]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 8.0
+offset_right = 86.0
+offset_bottom = 24.0
+texture = ExtResource("4_weather")
+
+[node name="ToolIcon" type="TextureRect" parent="ClockContainer"]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 8.0
+offset_right = 108.0
+offset_bottom = 24.0
+
+[node name="ToolFrame" type="TextureRect" parent="ClockContainer"]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 8.0
+offset_right = 108.0
+offset_bottom = 24.0
+texture = ExtResource("5_frame")
+
+[node name="StatusBox" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -72.0
+offset_top = 2.0
+offset_right = -4.0
+offset_bottom = 30.0
+grow_horizontal = 0
+
+[node name="GoldLabel" type="Label" parent="StatusBox"]
+layout_mode = 0
+offset_right = 68.0
+offset_bottom = 14.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.75)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 11
+text = "500G"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="StaminaBox" type="Control" parent="StatusBox"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 16.0
+offset_right = 68.0
+offset_bottom = 25.0
+
+[node name="StaminaBG" type="ColorRect" parent="StatusBox/StaminaBox"]
+layout_mode = 0
+offset_right = 48.0
+offset_bottom = 9.0
+color = Color(0.08, 0.08, 0.11, 0.78)
+
+[node name="StaminaFill" type="ColorRect" parent="StatusBox/StaminaBox"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 47.0
+offset_bottom = 4.0
+color = Color(0.33, 0.78, 0.30, 1)
+
+[node name="FatigueFill" type="ColorRect" parent="StatusBox/StaminaBox"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 5.0
+offset_right = 1.0
+offset_bottom = 8.0
+color = Color(0.86, 0.28, 0.18, 1)
+
+[node name="InventoryMenu" parent="." instance=ExtResource("3_inv")]
+visible = false
+
+[node name="FadeOverlay" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)

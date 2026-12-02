@@ -1,0 +1,32 @@
+=== INICIANDO TESTE DO SISTEMA DE DIA E NOITE (FoMT GODOT) ===
+
+[1] Verificando nós do DayNightManager...
+    DayNightManager ativo e conectado com sucesso.
+
+[2] Testando Manhã (06:00 AM)...
+    Cor 06:00: (0.9575, 0.93, 0.895, 1.0) | Período: Sunrise
+    Salvo screenshot_daynight_morning_06h.png
+
+[3] Testando Meio-Dia (12:00 PM)...
+    Cor 12:00: (1.0, 1.0, 1.0, 1.0) | Período: Day
+    Salvo screenshot_daynight_midday_12h.png
+
+[4] Testando Pôr do Sol (18:30 PM)...
+    Cor 18:30: (1.0, 0.72, 0.5, 1.0) | Período: Sunset
+    Salvo screenshot_daynight_sunset_18h30.png
+
+[5] Testando Noite Autêntica GBA FoMT 0x6A32 (20:30 PM)...
+    Cor 20:30: (0.4375, 0.465, 0.7375, 1.0) | Período: Night
+    Salvo screenshot_daynight_night_20h30.png
+
+[6] Testando Madrugada Profunda (00:00 Midnight)...
+    Cor 00:00: (0.4, 0.42, 0.7, 1.0) | Período: Deep Night
+    Salvo screenshot_daynight_midnight_00h.png
+
+[7] Testando Interior (Farm House às 22:00 - is_interior = true)...
+    is_interior: true | Cor interior: (1.0, 1.0, 1.0, 1.0)
+    Salvo screenshot_daynight_house_interior.png
+
+=======================================================
+>>> TESTE DE DIA E NOITE CONCLUÍDO COM 100% DE SUCESSO! <<<
+=======================================================

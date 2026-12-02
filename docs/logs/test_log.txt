@@ -1,0 +1,30 @@
+=== INICIANDO TESTE DO SISTEMA DE COLHEITA E INVENTÁRIO HM FoMT ===
+[1] Ouro inicial: 500 G | Mochila: 8 slots
+    Salvo screenshot_hud_authentic.png!
+[1.5] Colisão da DogHouse: true (Pete bloqueado no telhado!)
+[2] Colhendo Turnip maduro...
+[3] Held item: Turnip | Ouro: 500 G (não deu dinheiro direto!)
+    HeldItemSprite visible: true
+    HeldItemSprite position: (0.0, -14.0) (altura correta rente às mãos!)
+    Salvo screenshot_harvest_holding.png!
+[4] Guardando na mochila (stow)...
+    Held item pós-guardar: {  }
+    Mochila slot 0: { "id": "turnip_seeds", "name": "Turnip Seeds", "type": "seed", "icon_id": 458.0, "price": 0.0, "desc": "Turnip Seeds\nPlant in Spring.", "amount": 2 }
+[5] Abrindo tela de inventário autêntica FoMT...
+    Inventory visible: true | Time frozen: true
+    Player velocity com inventário aberto: (0.0, 0.0) (imóvel!) | Moveu: false
+[6] Movendo Turnip do slot da mochila para as mãos pelo menu...
+    Salvo screenshot_inventory_menu.png!
+    Item agora nas mãos: Turnip
+    Inventory fechado! input_suppress_timer do Player: 0.250000 (> 0 suprime bleed-through de X/B!)
+[7] Pete despachando no Shipping Bin...
+    Ouro após enviar (ainda não pago — cai no dia seguinte): 500 G | Pendente: 60 G
+    Mãos agora vazias: true
+    Dormiu -> SP 3 (Tue) 06:00 | Recebeu +60 G | Ouro agora: 560 G | Maduras: 47
+    Salvo screenshot_shipped_bin.png!
+[8] Testando arremesso/descarte de pedra com botão de ação em campo aberto...
+    Pete pegou pedra: Stones | Altura final: (0.0, -14.0)
+    Salvo screenshot_threw_item_midair.png (projétil em pleno vôo parabólico à frente do Pete)!
+    Salvo screenshot_threw_item.png (aterrissado no chão)!
+    Pedra jogada fora com sucesso! Mãos vazias: true
+=== TESTES CONCLUÍDOS COM 100% DE SUCESSO! ===

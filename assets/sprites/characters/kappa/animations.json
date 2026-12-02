@@ -1,0 +1,119 @@
+{
+  "id": "kappa",
+  "name": "Kappa",
+  "category": "special",
+  "role": "Lake Spirit",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 2,
+  "total_frames": 9,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2399,
+        "duration": 24
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2411,
+        "duration": 24
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2412,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2413,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2414,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2415,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2412,
+        "duration": 24
+      },
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2416,
+        "duration": 24
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2417,
+        "duration": 24
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2413,
+        "duration": 24
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 2418,
+        "duration": 24
+      },
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2414,
+        "duration": 24
+      }
+    ]
+  }
+}

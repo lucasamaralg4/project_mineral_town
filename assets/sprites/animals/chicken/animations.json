@@ -1,0 +1,559 @@
+{
+  "id": "chicken",
+  "name": "Chicken",
+  "category": "livestock",
+  "role": "",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 16,
+  "vframes": 4,
+  "total_frames": 52,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2103,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2148,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2149,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2150,
+        "duration": 12
+      },
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2151,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2152,
+        "duration": 12
+      },
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2153,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2154,
+        "duration": 12
+      },
+      {
+        "col": 8,
+        "row": 0,
+        "frame": 8,
+        "f_id": 2155,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 9,
+        "row": 0,
+        "frame": 9,
+        "f_id": 2156,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2148,
+        "duration": 12
+      },
+      {
+        "col": 10,
+        "row": 0,
+        "frame": 10,
+        "f_id": 2157,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2148,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 11,
+        "row": 0,
+        "frame": 11,
+        "f_id": 2158,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2150,
+        "duration": 12
+      },
+      {
+        "col": 12,
+        "row": 0,
+        "frame": 12,
+        "f_id": 2159,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2150,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 13,
+        "row": 0,
+        "frame": 13,
+        "f_id": 2160,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2152,
+        "duration": 12
+      },
+      {
+        "col": 14,
+        "row": 0,
+        "frame": 14,
+        "f_id": 2161,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2152,
+        "duration": 12
+      }
+    ],
+    "eat_down": [
+      {
+        "col": 15,
+        "row": 0,
+        "frame": 15,
+        "f_id": 2162,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2154,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 16,
+        "f_id": 2163,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2154,
+        "duration": 12
+      }
+    ],
+    "eat_up": [
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 17,
+        "f_id": 2164,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 18,
+        "f_id": 2165,
+        "duration": 12
+      }
+    ],
+    "eat_left": [
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 19,
+        "f_id": 2166,
+        "duration": 24
+      }
+    ],
+    "eat_right": [
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 20,
+        "f_id": 2167,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 21,
+        "f_id": 2168,
+        "duration": 12
+      }
+    ],
+    "excited_down": [
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 22,
+        "f_id": 2169,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 23,
+        "f_id": 2170,
+        "duration": 12
+      }
+    ],
+    "excited_up": [
+      {
+        "col": 8,
+        "row": 1,
+        "frame": 24,
+        "f_id": 2171,
+        "duration": 8
+      },
+      {
+        "col": 9,
+        "row": 1,
+        "frame": 25,
+        "f_id": 2172,
+        "duration": 8
+      }
+    ],
+    "excited_left": [
+      {
+        "col": 10,
+        "row": 1,
+        "frame": 26,
+        "f_id": 2173,
+        "duration": 8
+      },
+      {
+        "col": 11,
+        "row": 1,
+        "frame": 27,
+        "f_id": 2174,
+        "duration": 8
+      }
+    ],
+    "excited_right": [
+      {
+        "col": 12,
+        "row": 1,
+        "frame": 28,
+        "f_id": 2175,
+        "duration": 8
+      },
+      {
+        "col": 13,
+        "row": 1,
+        "frame": 29,
+        "f_id": 2176,
+        "duration": 8
+      }
+    ],
+    "sleep_down": [
+      {
+        "col": 14,
+        "row": 1,
+        "frame": 30,
+        "f_id": 2177,
+        "duration": 8
+      },
+      {
+        "col": 15,
+        "row": 1,
+        "frame": 31,
+        "f_id": 2178,
+        "duration": 8
+      }
+    ],
+    "sleep_up": [
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 32,
+        "f_id": 2179,
+        "duration": 12
+      }
+    ],
+    "sleep_left": [
+      {
+        "col": 1,
+        "row": 2,
+        "frame": 33,
+        "f_id": 2180,
+        "duration": 12
+      }
+    ],
+    "sleep_right": [
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 34,
+        "f_id": 2181,
+        "duration": 12
+      }
+    ],
+    "chick_idle_down": [
+      {
+        "col": 3,
+        "row": 2,
+        "frame": 35,
+        "f_id": 2183,
+        "duration": 6
+      },
+      {
+        "col": 4,
+        "row": 2,
+        "frame": 36,
+        "f_id": 2184,
+        "duration": 6
+      }
+    ],
+    "chick_idle_up": [
+      {
+        "col": 5,
+        "row": 2,
+        "frame": 37,
+        "f_id": 2185,
+        "duration": 6
+      },
+      {
+        "col": 6,
+        "row": 2,
+        "frame": 38,
+        "f_id": 2186,
+        "duration": 6
+      }
+    ],
+    "chick_idle_left": [
+      {
+        "col": 7,
+        "row": 2,
+        "frame": 39,
+        "f_id": 2187,
+        "duration": 6
+      },
+      {
+        "col": 8,
+        "row": 2,
+        "frame": 40,
+        "f_id": 2188,
+        "duration": 6
+      }
+    ],
+    "chick_idle_right": [
+      {
+        "col": 9,
+        "row": 2,
+        "frame": 41,
+        "f_id": 2189,
+        "duration": 6
+      },
+      {
+        "col": 10,
+        "row": 2,
+        "frame": 42,
+        "f_id": 2190,
+        "duration": 6
+      }
+    ],
+    "chick_walk_down": [
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 34,
+        "f_id": 2181,
+        "duration": 12
+      }
+    ],
+    "chick_walk_up": [
+      {
+        "col": 11,
+        "row": 2,
+        "frame": 43,
+        "f_id": 2191,
+        "duration": 12
+      }
+    ],
+    "chick_walk_left": [
+      {
+        "col": 12,
+        "row": 2,
+        "frame": 44,
+        "f_id": 2192,
+        "duration": 12
+      }
+    ],
+    "chick_walk_right": [
+      {
+        "col": 13,
+        "row": 2,
+        "frame": 45,
+        "f_id": 2193,
+        "duration": 12
+      }
+    ],
+    "chick_sit_down": [
+      {
+        "col": 14,
+        "row": 2,
+        "frame": 46,
+        "f_id": 2194,
+        "duration": 12
+      }
+    ],
+    "chick_sit_up": [
+      {
+        "col": 15,
+        "row": 2,
+        "frame": 47,
+        "f_id": 2195,
+        "duration": 12
+      },
+      {
+        "col": 11,
+        "row": 2,
+        "frame": 43,
+        "f_id": 2191,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 3,
+        "frame": 48,
+        "f_id": 2196,
+        "duration": 12
+      },
+      {
+        "col": 11,
+        "row": 2,
+        "frame": 43,
+        "f_id": 2191,
+        "duration": 12
+      }
+    ],
+    "chick_sit_left": [
+      {
+        "col": 1,
+        "row": 3,
+        "frame": 49,
+        "f_id": 2201,
+        "duration": 12
+      },
+      {
+        "col": 12,
+        "row": 2,
+        "frame": 44,
+        "f_id": 2192,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 3,
+        "frame": 50,
+        "f_id": 2202,
+        "duration": 12
+      },
+      {
+        "col": 12,
+        "row": 2,
+        "frame": 44,
+        "f_id": 2192,
+        "duration": 12
+      }
+    ],
+    "chick_sit_right": [
+      {
+        "col": 3,
+        "row": 3,
+        "frame": 51,
+        "f_id": 2198,
+        "duration": 12
+      },
+      {
+        "col": 13,
+        "row": 2,
+        "frame": 45,
+        "f_id": 2193,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 3,
+        "frame": 51,
+        "f_id": 2198,
+        "duration": 12
+      },
+      {
+        "col": 13,
+        "row": 2,
+        "frame": 45,
+        "f_id": 2193,
+        "duration": 12
+      }
+    ]
+  }
+}

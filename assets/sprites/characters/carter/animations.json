@@ -1,0 +1,289 @@
+{
+  "id": "carter",
+  "name": "Carter",
+  "category": "villager",
+  "role": "Church Pastor",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 3,
+  "total_frames": 23,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2660,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2661,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2662,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2663,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2664,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2660,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2665,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2660,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2666,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2661,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2667,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2661,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 2668,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2662,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 2669,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2662,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 2670,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2663,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 2671,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2663,
+        "duration": 12
+      }
+    ],
+    "action_1_down": [
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 12,
+        "f_id": 2672,
+        "duration": 12
+      }
+    ],
+    "action_1_up": [
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 2673,
+        "duration": 12
+      }
+    ],
+    "action_1_left": [
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 2674,
+        "duration": 12
+      }
+    ],
+    "action_1_right": [
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 2675,
+        "duration": 12
+      }
+    ],
+    "action_2_down": [
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 2676,
+        "duration": 12
+      }
+    ],
+    "action_2_up": [
+      {
+        "col": 1,
+        "row": 2,
+        "frame": 17,
+        "f_id": 2677,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 18,
+        "f_id": 2681,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 2673,
+        "duration": 12
+      }
+    ],
+    "action_2_left": [
+      {
+        "col": 3,
+        "row": 2,
+        "frame": 19,
+        "f_id": 2678,
+        "duration": 12
+      },
+      {
+        "col": 4,
+        "row": 2,
+        "frame": 20,
+        "f_id": 2682,
+        "duration": 12
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 2674,
+        "duration": 12
+      }
+    ],
+    "action_2_right": [
+      {
+        "col": 5,
+        "row": 2,
+        "frame": 21,
+        "f_id": 2679,
+        "duration": 12
+      },
+      {
+        "col": 6,
+        "row": 2,
+        "frame": 22,
+        "f_id": 2683,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 2675,
+        "duration": 12
+      }
+    ]
+  }
+}

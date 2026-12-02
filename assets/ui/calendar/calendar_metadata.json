@@ -1,0 +1,30 @@
+{
+  "sunny": {
+    "id": 0,
+    "name": "sunny",
+    "file": "calendar_sunny.png",
+    "width": 32,
+    "height": 32
+  },
+  "rainy": {
+    "id": 1,
+    "name": "rainy",
+    "file": "calendar_rainy.png",
+    "width": 32,
+    "height": 32
+  },
+  "snowy": {
+    "id": 2,
+    "name": "snowy",
+    "file": "calendar_snowy.png",
+    "width": 32,
+    "height": 32
+  },
+  "storm": {
+    "id": 3,
+    "name": "storm",
+    "file": "calendar_storm.png",
+    "width": 32,
+    "height": 32
+  }
+}

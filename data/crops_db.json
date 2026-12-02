@@ -1,0 +1,245 @@
+{
+  "_meta": {
+    "version": 1,
+    "game": "Harvest Moon: Friends of Mineral Town (GBA, US)",
+    "notes": "Datas de crescimento e intervalos de rebrota extraidos da tabela oficial de culturas do GBA. Valores marcados com source='reference' devem ser conferidos contra a tabela de culturas da ROM (0x0810EBB8+) numa segunda passada.",
+    "source": "reference",
+    "with_after_unwatered_days": 4
+  },
+  "crops": {
+    "turnip": {
+      "name": "Turnip",
+      "season": "Spring",
+      "seed": "turnip_seeds",
+      "harvest": "turnip",
+      "days_to_grow": 4,
+      "regrow_days": 0,
+      "stages": 2,
+      "seed_price": 120,
+      "shippable": true
+    },
+    "potato": {
+      "name": "Potato",
+      "season": "Spring",
+      "seed": "potato_seeds",
+      "harvest": "potato",
+      "days_to_grow": 7,
+      "regrow_days": 0,
+      "stages": 2,
+      "seed_price": 150,
+      "shippable": true
+    },
+    "cucumber": {
+      "name": "Cucumber",
+      "season": "Spring",
+      "seed": "cucumber_seeds",
+      "harvest": "cucumber",
+      "days_to_grow": 9,
+      "regrow_days": 5,
+      "stages": 3,
+      "seed_price": 200,
+      "shippable": true
+    },
+    "strawberry": {
+      "name": "Strawberry",
+      "season": "Spring",
+      "seed": "strawberry_seeds",
+      "harvest": "strawberry",
+      "days_to_grow": 8,
+      "regrow_days": 2,
+      "stages": 3,
+      "seed_price": 150,
+      "shippable": true
+    },
+    "cabbage": {
+      "name": "Cabbage",
+      "season": "Spring",
+      "seed": "cabbage_seeds",
+      "harvest": "cabbage",
+      "days_to_grow": 14,
+      "regrow_days": 0,
+      "stages": 3,
+      "seed_price": 500,
+      "shippable": true
+    },
+    "toy_flower": {
+      "name": "Toy Flower",
+      "season": "Spring",
+      "seed": "toy_flower_seeds",
+      "harvest": "toy_flower",
+      "days_to_grow": 12,
+      "regrow_days": 0,
+      "stages": 4,
+      "seed_price": 300,
+      "shippable": false
+    },
+    "pasture_grass": {
+      "name": "Grass",
+      "season": "Spring",
+      "seed": "grass_seeds",
+      "harvest": null,
+      "harvest_tool": "Sickle",
+      "days_to_grow": 11,
+      "regrow_days": 11,
+      "stages": 3,
+      "seed_price": 500,
+      "shippable": false
+    },
+    "onion": {
+      "name": "Onion",
+      "season": "Summer",
+      "seed": "onion_seeds",
+      "harvest": "onion",
+      "days_to_grow": 7,
+      "regrow_days": 0,
+      "stages": 2,
+      "seed_price": 150,
+      "shippable": true
+    },
+    "tomato": {
+      "name": "Tomato",
+      "season": "Summer",
+      "seed": "tomato_seeds",
+      "harvest": "tomato",
+      "days_to_grow": 9,
+      "regrow_days": 3,
+      "stages": 4,
+      "seed_price": 200,
+      "shippable": true
+    },
+    "corn": {
+      "name": "Corn",
+      "season": "Summer",
+      "seed": "corn_seeds",
+      "harvest": "corn",
+      "days_to_grow": 14,
+      "regrow_days": 3,
+      "stages": 4,
+      "seed_price": 300,
+      "shippable": true
+    },
+    "pumpkin": {
+      "name": "Pumpkin",
+      "season": "Summer",
+      "seed": "pumpkin_seeds",
+      "harvest": "pumpkin",
+      "days_to_grow": 14,
+      "regrow_days": 0,
+      "stages": 3,
+      "seed_price": 500,
+      "shippable": true
+    },
+    "pineapple": {
+      "name": "Pineapple",
+      "season": "Summer",
+      "seed": "pineapple_seeds",
+      "harvest": "pineapple",
+      "days_to_grow": 20,
+      "regrow_days": 5,
+      "stages": 4,
+      "seed_price": 1000,
+      "shippable": true
+    },
+    "moondrop_flower": {
+      "name": "Moondrop Flower",
+      "season": "Summer",
+      "seed": "moon_drop_seeds",
+      "harvest": "moondrop_flower",
+      "days_to_grow": 6,
+      "regrow_days": 0,
+      "stages": 3,
+      "seed_price": 300,
+      "shippable": false
+    },
+    "pink_cat_flower": {
+      "name": "Pink Cat Flower",
+      "season": "Summer",
+      "seed": "pink_cat_seeds",
+      "harvest": "pink_cat_flower",
+      "days_to_grow": 6,
+      "regrow_days": 0,
+      "stages": 4,
+      "seed_price": 200,
+      "shippable": false
+    },
+    "eggplant": {
+      "name": "Eggplant",
+      "season": "Fall",
+      "seed": "eggplant_seeds",
+      "harvest": "eggplant",
+      "days_to_grow": 9,
+      "regrow_days": 3,
+      "stages": 3,
+      "seed_price": 120,
+      "shippable": true
+    },
+    "carrot": {
+      "name": "Carrot",
+      "season": "Fall",
+      "seed": "carrot_seeds",
+      "harvest": "carrot",
+      "days_to_grow": 7,
+      "regrow_days": 0,
+      "stages": 2,
+      "seed_price": 300,
+      "shippable": true
+    },
+    "sweet_potato": {
+      "name": "Sweet Potato",
+      "season": "Fall",
+      "seed": "sweet_potato_seeds",
+      "harvest": "sweet_potato",
+      "days_to_grow": 5,
+      "regrow_days": 2,
+      "stages": 2,
+      "seed_price": 300,
+      "shippable": true
+    },
+    "spinach": {
+      "name": "Spinach",
+      "season": "Fall",
+      "seed": "spinach_seeds",
+      "harvest": "spinach",
+      "days_to_grow": 5,
+      "regrow_days": 0,
+      "stages": 2,
+      "seed_price": 200,
+      "shippable": true
+    },
+    "green_pepper": {
+      "name": "Green Pepper",
+      "season": "Fall",
+      "seed": "green_pepper_seeds",
+      "harvest": "green_pepper",
+      "days_to_grow": 7,
+      "regrow_days": 2,
+      "stages": 4,
+      "seed_price": 150,
+      "shippable": true
+    },
+    "blue_magic_grass": {
+      "name": "Blue Magic Grass",
+      "season": "Fall",
+      "seed": "magic_seeds",
+      "harvest": "blue_magic_grass",
+      "days_to_grow": 10,
+      "regrow_days": 0,
+      "stages": 4,
+      "seed_price": 600,
+      "shippable": false,
+      "magic_red_variant": "red_magic_grass",
+      "magic_red_chance": 0.0625
+    },
+    "red_magic_grass": {
+      "name": "Red Magic Grass",
+      "season": "Fall",
+      "seed": null,
+      "harvest": "red_magic_grass",
+      "days_to_grow": 10,
+      "regrow_days": 0,
+      "stages": 4,
+      "seed_price": 600,
+      "shippable": true
+    }
+  }
+}

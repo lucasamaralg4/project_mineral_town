@@ -1,0 +1,175 @@
+{
+  "id": "sasha",
+  "name": "Sasha",
+  "category": "villager",
+  "role": "Jeff's Wife / Karen's Mother",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 2,
+  "total_frames": 12,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1999,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2000,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2001,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2002,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2003,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1999,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2004,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1999,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2005,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2000,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2006,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2000,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 2007,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2001,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 2008,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2001,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 2009,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2002,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 2010,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2002,
+        "duration": 12
+      }
+    ]
+  }
+}

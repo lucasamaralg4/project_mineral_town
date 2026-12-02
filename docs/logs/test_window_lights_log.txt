@@ -1,0 +1,19 @@
+=== TESTE DO SISTEMA DE ILUMINAÇÃO DE JANELAS (HM FoMT GODOT) ===
+
+[1] Validando curva matemática de intensidade das janelas...
+    Intensidade às 12:00: 0.00 (esperado: 0.00)
+    Intensidade às 18:15: 0.50 (esperado: 0.50)
+    Intensidade às 20:30: 1.00 (esperado: 1.00)
+
+[2] Testando iluminação da janela da FarmHouse...
+    Salvo screenshot_farmhouse_day.png
+    Salvo screenshot_farmhouse_sunset.png
+    Salvo screenshot_farmhouse_night.png
+
+[3] Testando iluminação da janela do Barn...
+    Salvo screenshot_barn_day.png
+    Salvo screenshot_barn_night.png
+
+=======================================================
+>>> TESTE DE JANELAS ILUMINADAS CONCLUÍDO COM SUCESSO! <<<
+=======================================================

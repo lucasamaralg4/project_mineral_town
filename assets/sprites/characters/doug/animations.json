@@ -1,0 +1,239 @@
+{
+  "id": "doug",
+  "name": "Doug",
+  "category": "villager",
+  "role": "Innkeeper",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 2,
+  "total_frames": 16,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2336,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2337,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2338,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2339,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2340,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2336,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2341,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2336,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2342,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2337,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2343,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2337,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 2344,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2338,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 2345,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2338,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 2346,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2339,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 2347,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2339,
+        "duration": 12
+      }
+    ],
+    "action_1_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2336,
+        "duration": 24
+      },
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 12,
+        "f_id": 2348,
+        "duration": 24
+      }
+    ],
+    "action_1_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2337,
+        "duration": 24
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 2349,
+        "duration": 24
+      }
+    ],
+    "action_1_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2338,
+        "duration": 24
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 2350,
+        "duration": 24
+      }
+    ],
+    "action_1_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2339,
+        "duration": 24
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 2351,
+        "duration": 24
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "chicken": {
+    "id": "chicken",
+    "name": "Chicken",
+    "category": "livestock",
+    "total_frames": 52,
+    "total_anims": 32,
+    "portraits": [],
+    "hframes": 16,
+    "vframes": 4
+  },
+  "cow": {
+    "id": "cow",
+    "name": "Cow",
+    "category": "livestock",
+    "total_frames": 149,
+    "total_anims": 41,
+    "portraits": [],
+    "hframes": 16,
+    "vframes": 10
+  },
+  "sheep": {
+    "id": "sheep",
+    "name": "Sheep",
+    "category": "livestock",
+    "total_frames": 128,
+    "total_anims": 32,
+    "portraits": [],
+    "hframes": 16,
+    "vframes": 8
+  },
+  "horse": {
+    "id": "horse",
+    "name": "Horse",
+    "category": "livestock",
+    "total_frames": 75,
+    "total_anims": 20,
+    "portraits": [],
+    "hframes": 16,
+    "vframes": 5
+  },
+  "dog": {
+    "id": "dog",
+    "name": "Dog",
+    "category": "pet",
+    "total_frames": 99,
+    "total_anims": 28,
+    "portraits": [],
+    "hframes": 16,
+    "vframes": 7
+  },
+  "cat": {
+    "id": "cat",
+    "name": "Cat",
+    "category": "pet",
+    "total_frames": 16,
+    "total_anims": 12,
+    "portraits": [],
+    "hframes": 8,
+    "vframes": 2
+  }
+}

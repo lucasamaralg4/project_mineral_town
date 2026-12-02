@@ -1,0 +1,122 @@
+[gd_scene load_steps=16 format=3 uid="uid://c1f2a3r4m5h6o"]
+
+[ext_resource type="Script" path="res://scripts/farm_house.gd" id="1_house"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/farm_house_clean.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://scenes/tv_dialog.tscn" id="4_tv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_north"]
+size = Vector2(240, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_west"]
+size = Vector2(16, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_east"]
+size = Vector2(16, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_south_l"]
+size = Vector2(96, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_south_r"]
+size = Vector2(96, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_table"]
+size = Vector2(40, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bed"]
+size = Vector2(32, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_chest"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cabinet"]
+size = Vector2(32, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_door"]
+size = Vector2(32, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tv"]
+size = Vector2(32, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bed_trigger"]
+size = Vector2(32, 24)
+
+[node name="FarmHouse" type="Node2D"]
+script = ExtResource("1_house")
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_bg")
+centered = false
+
+[node name="TVScreenWall" type="Sprite2D" parent="."]
+position = Vector2(136, 41)
+visible = false
+
+[node name="Walls" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 0
+
+[node name="NorthWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(120, 32)
+shape = SubResource("RectangleShape2D_north")
+
+[node name="WestWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(8, 112)
+shape = SubResource("RectangleShape2D_west")
+
+[node name="EastWall" type="CollisionShape2D" parent="Walls"]
+position = Vector2(232, 112)
+shape = SubResource("RectangleShape2D_east")
+
+[node name="SouthWallL" type="CollisionShape2D" parent="Walls"]
+position = Vector2(48, 172)
+shape = SubResource("RectangleShape2D_south_l")
+
+[node name="SouthWallR" type="CollisionShape2D" parent="Walls"]
+position = Vector2(192, 172)
+shape = SubResource("RectangleShape2D_south_r")
+
+[node name="Table" type="CollisionShape2D" parent="Walls"]
+position = Vector2(120, 120)
+shape = SubResource("RectangleShape2D_table")
+
+[node name="Bed" type="CollisionShape2D" parent="Walls"]
+position = Vector2(216, 68)
+shape = SubResource("RectangleShape2D_bed")
+
+[node name="Chest" type="CollisionShape2D" parent="Walls"]
+position = Vector2(216, 160)
+shape = SubResource("RectangleShape2D_chest")
+
+[node name="Cabinet" type="CollisionShape2D" parent="Walls"]
+position = Vector2(24, 160)
+shape = SubResource("RectangleShape2D_cabinet")
+
+[node name="DoorTrigger" type="Area2D" parent="."]
+position = Vector2(120, 184)
+collision_layer = 0
+collision_mask = 1
+
+[node name="DoorShape" type="CollisionShape2D" parent="DoorTrigger"]
+shape = SubResource("RectangleShape2D_door")
+
+[node name="TVTrigger" type="Area2D" parent="."]
+position = Vector2(136, 72)
+collision_layer = 0
+collision_mask = 1
+
+[node name="TVShape" type="CollisionShape2D" parent="TVTrigger"]
+shape = SubResource("RectangleShape2D_tv")
+
+[node name="BedTrigger" type="Area2D" parent="."]
+position = Vector2(216, 100)
+collision_layer = 0
+collision_mask = 1
+
+[node name="BedShape" type="CollisionShape2D" parent="BedTrigger"]
+shape = SubResource("RectangleShape2D_bed_trigger")
+
+[node name="TVDialog" parent="." instance=ExtResource("4_tv")]
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+position = Vector2(120, 140)

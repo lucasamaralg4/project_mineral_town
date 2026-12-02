@@ -1,0 +1,175 @@
+{
+  "id": "harris",
+  "name": "Harris",
+  "category": "villager",
+  "role": "Town Police Officer",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 2,
+  "total_frames": 12,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2648,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2649,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2650,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2651,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2652,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2648,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2653,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2648,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2654,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2649,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2655,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2649,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 2657,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2650,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 2656,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2650,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 2658,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2651,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 2659,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2651,
+        "duration": 12
+      }
+    ]
+  }
+}

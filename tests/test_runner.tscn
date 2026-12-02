@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://b1c2d3e4f5g6a"]
+
+[ext_resource type="PackedScene" uid="uid://df7k8l9m0n1p2" path="res://scenes/farm_field.tscn" id="1_farm"]
+[ext_resource type="Script" path="res://tests/test_verification.gd" id="2_test"]
+
+[node name="TestRunner" type="Node2D"]
+script = ExtResource("2_test")
+
+[node name="FarmField" parent="." instance=ExtResource("1_farm")]

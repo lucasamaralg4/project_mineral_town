@@ -1,0 +1,384 @@
+{
+  "turnip": {
+    "display_name": "Turnip",
+    "season": "Spring",
+    "stages_count": 2,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/turnip_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/turnip_stage_1_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/turnip_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/turnip_stage_1.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/turnip_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/turnip_stage_withered.png",
+    "harvest_icon": "turnip"
+  },
+  "potato": {
+    "display_name": "Potato",
+    "season": "Spring",
+    "stages_count": 2,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/potato_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/potato_stage_1_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/potato_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/potato_stage_1.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/potato_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/potato_stage_withered.png",
+    "harvest_icon": "potato"
+  },
+  "cucumber": {
+    "display_name": "Cucumber",
+    "season": "Spring",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/cucumber_stage_withered.png",
+    "harvest_icon": "cucumber"
+  },
+  "strawberry": {
+    "display_name": "Strawberry",
+    "season": "Spring",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/strawberry_stage_withered.png",
+    "harvest_icon": "strawberry"
+  },
+  "cabbage": {
+    "display_name": "Cabbage",
+    "season": "Spring",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/cabbage_stage_withered.png",
+    "harvest_icon": "cabbage"
+  },
+  "toy_flower": {
+    "display_name": "Toy Flower",
+    "season": "Spring",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/toy_flower_stage_withered.png",
+    "harvest_icon": "toy_flower"
+  },
+  "tomato": {
+    "display_name": "Tomato",
+    "season": "Summer",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/tomato_stage_withered.png",
+    "harvest_icon": "tomato"
+  },
+  "corn": {
+    "display_name": "Corn",
+    "season": "Summer",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/corn_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/corn_stage_withered.png",
+    "harvest_icon": "corn"
+  },
+  "onion": {
+    "display_name": "Onion",
+    "season": "Summer",
+    "stages_count": 2,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/onion_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/onion_stage_1_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/onion_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/onion_stage_1.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/onion_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/onion_stage_withered.png",
+    "harvest_icon": "onion"
+  },
+  "pumpkin": {
+    "display_name": "Pumpkin",
+    "season": "Summer",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/pumpkin_stage_withered.png",
+    "harvest_icon": "pumpkin"
+  },
+  "pineapple": {
+    "display_name": "Pineapple",
+    "season": "Summer",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/pineapple_stage_withered.png",
+    "harvest_icon": "pineapple"
+  },
+  "moondrop_flower": {
+    "display_name": "Moon Drop Flower",
+    "season": "Summer",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/moondrop_flower_stage_withered.png",
+    "harvest_icon": "moondrop_flower"
+  },
+  "pink_cat_flower": {
+    "display_name": "Pink Cat Flower",
+    "season": "Summer",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/pink_cat_flower_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "pink_cat_flower"
+  },
+  "eggplant": {
+    "display_name": "Eggplant",
+    "season": "Fall",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/eggplant_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "eggplant"
+  },
+  "carrot": {
+    "display_name": "Carrot",
+    "season": "Fall",
+    "stages_count": 2,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/carrot_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/carrot_stage_1_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/carrot_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/carrot_stage_1.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/carrot_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "carrot"
+  },
+  "sweet_potato": {
+    "display_name": "Sweet Potato",
+    "season": "Fall",
+    "stages_count": 2,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/sweet_potato_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/sweet_potato_stage_1_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/sweet_potato_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/sweet_potato_stage_1.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/sweet_potato_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "sweet_potato"
+  },
+  "spinach": {
+    "display_name": "Spinach",
+    "season": "Fall",
+    "stages_count": 2,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/spinach_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/spinach_stage_1_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/spinach_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/spinach_stage_1.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/spinach_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "spinach"
+  },
+  "green_pepper": {
+    "display_name": "Green Pepper",
+    "season": "Fall",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/green_pepper_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "green_pepper"
+  },
+  "blue_magic_grass": {
+    "display_name": "Blue Magic Grass",
+    "season": "Fall",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/blue_magic_grass_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "blue_magic_grass"
+  },
+  "red_magic_grass": {
+    "display_name": "Red Magic Grass",
+    "season": "Fall",
+    "stages_count": 4,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_2_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_3_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_2.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_stage_3.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/red_magic_grass_growth_strip.png",
+    "withered_file": null,
+    "harvest_icon": "red_magic_grass"
+  },
+  "pasture_grass": {
+    "display_name": "Pasture Grass",
+    "season": "Spring",
+    "stages_count": 3,
+    "stage_files_24h": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_0_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_1_24h.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_2_24h.png"
+    ],
+    "stage_files_16": [
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_0.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_1.png",
+      "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_2.png"
+    ],
+    "growth_strip": "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_growth_strip.png",
+    "withered_file": "HMFoMT_Godot/assets/tilesets/crops/growing/pasture_grass_stage_withered.png",
+    "harvest_icon": null
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "black": {
+    "level": 0,
+    "name": "black",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 0,
+        "duration": 8,
+        "file": "heart_black_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 1,
+        "duration": 8,
+        "file": "heart_black_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 2,
+        "duration": 8,
+        "file": "heart_black_f2.png"
+      }
+    ],
+    "strip_file": "heart_black_strip.png"
+  },
+  "purple": {
+    "level": 1,
+    "name": "purple",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 3,
+        "duration": 8,
+        "file": "heart_purple_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 4,
+        "duration": 8,
+        "file": "heart_purple_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 5,
+        "duration": 8,
+        "file": "heart_purple_f2.png"
+      }
+    ],
+    "strip_file": "heart_purple_strip.png"
+  },
+  "blue": {
+    "level": 2,
+    "name": "blue",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 6,
+        "duration": 8,
+        "file": "heart_blue_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 7,
+        "duration": 8,
+        "file": "heart_blue_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 8,
+        "duration": 8,
+        "file": "heart_blue_f2.png"
+      }
+    ],
+    "strip_file": "heart_blue_strip.png"
+  },
+  "green": {
+    "level": 3,
+    "name": "green",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 9,
+        "duration": 8,
+        "file": "heart_green_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 10,
+        "duration": 8,
+        "file": "heart_green_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 11,
+        "duration": 8,
+        "file": "heart_green_f2.png"
+      }
+    ],
+    "strip_file": "heart_green_strip.png"
+  },
+  "yellow": {
+    "level": 4,
+    "name": "yellow",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 12,
+        "duration": 8,
+        "file": "heart_yellow_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 13,
+        "duration": 8,
+        "file": "heart_yellow_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 14,
+        "duration": 8,
+        "file": "heart_yellow_f2.png"
+      }
+    ],
+    "strip_file": "heart_yellow_strip.png"
+  },
+  "orange": {
+    "level": 5,
+    "name": "orange",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 15,
+        "duration": 8,
+        "file": "heart_orange_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 16,
+        "duration": 8,
+        "file": "heart_orange_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 17,
+        "duration": 8,
+        "file": "heart_orange_f2.png"
+      }
+    ],
+    "strip_file": "heart_orange_strip.png"
+  },
+  "red": {
+    "level": 6,
+    "name": "red",
+    "frame_width": 24,
+    "frame_height": 24,
+    "frame_count": 3,
+    "frames": [
+      {
+        "step": 0,
+        "fid": 18,
+        "duration": 8,
+        "file": "heart_red_f0.png"
+      },
+      {
+        "step": 1,
+        "fid": 19,
+        "duration": 8,
+        "file": "heart_red_f1.png"
+      },
+      {
+        "step": 2,
+        "fid": 20,
+        "duration": 8,
+        "file": "heart_red_f2.png"
+      }
+    ],
+    "strip_file": "heart_red_strip.png"
+  }
+}

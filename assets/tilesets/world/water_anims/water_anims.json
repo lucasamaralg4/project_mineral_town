@@ -1,0 +1,265 @@
+{
+  "0": [
+    {
+      "x": 0,
+      "y": 368,
+      "w": 1024,
+      "h": 336,
+      "duration_ticks": 16,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_00_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_00_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_00_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_00_a0_f3.png"
+      ]
+    },
+    {
+      "x": 40,
+      "y": 456,
+      "w": 32,
+      "h": 56,
+      "duration_ticks": 8,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_00_a1_f0.png",
+        "res://assets/tilesets/world/water_anims/map_00_a1_f1.png",
+        "res://assets/tilesets/world/water_anims/map_00_a1_f2.png",
+        "res://assets/tilesets/world/water_anims/map_00_a1_f3.png"
+      ]
+    }
+  ],
+  "1": [
+    {
+      "x": 0,
+      "y": 368,
+      "w": 1024,
+      "h": 336,
+      "duration_ticks": 16,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_01_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_01_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_01_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_01_a0_f3.png"
+      ]
+    },
+    {
+      "x": 40,
+      "y": 456,
+      "w": 32,
+      "h": 56,
+      "duration_ticks": 8,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_01_a1_f0.png",
+        "res://assets/tilesets/world/water_anims/map_01_a1_f1.png",
+        "res://assets/tilesets/world/water_anims/map_01_a1_f2.png",
+        "res://assets/tilesets/world/water_anims/map_01_a1_f3.png"
+      ]
+    }
+  ],
+  "6": [
+    {
+      "x": 256,
+      "y": 456,
+      "w": 1128,
+      "h": 56,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_06_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_06_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_06_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_06_a0_f3.png"
+      ]
+    },
+    {
+      "x": 352,
+      "y": 424,
+      "w": 56,
+      "h": 64,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_06_a1_f0.png",
+        "res://assets/tilesets/world/water_anims/map_06_a1_f1.png",
+        "res://assets/tilesets/world/water_anims/map_06_a1_f2.png",
+        "res://assets/tilesets/world/water_anims/map_06_a1_f3.png"
+      ]
+    }
+  ],
+  "7": [
+    {
+      "x": 256,
+      "y": 456,
+      "w": 1128,
+      "h": 56,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_07_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_07_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_07_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_07_a0_f3.png"
+      ]
+    },
+    {
+      "x": 352,
+      "y": 424,
+      "w": 56,
+      "h": 64,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_07_a1_f0.png",
+        "res://assets/tilesets/world/water_anims/map_07_a1_f1.png",
+        "res://assets/tilesets/world/water_anims/map_07_a1_f2.png",
+        "res://assets/tilesets/world/water_anims/map_07_a1_f3.png"
+      ]
+    }
+  ],
+  "8": [
+    {
+      "x": 184,
+      "y": 0,
+      "w": 328,
+      "h": 592,
+      "duration_ticks": 30,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_08_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_08_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_08_a0_f2.png"
+      ]
+    }
+  ],
+  "9": [
+    {
+      "x": 184,
+      "y": 0,
+      "w": 328,
+      "h": 592,
+      "duration_ticks": 30,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_09_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_09_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_09_a0_f2.png"
+      ]
+    }
+  ],
+  "14": [
+    {
+      "x": 272,
+      "y": 264,
+      "w": 928,
+      "h": 280,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_14_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_14_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_14_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_14_a0_f3.png"
+      ]
+    },
+    {
+      "x": 968,
+      "y": 296,
+      "w": 48,
+      "h": 80,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_14_a1_f0.png",
+        "res://assets/tilesets/world/water_anims/map_14_a1_f1.png",
+        "res://assets/tilesets/world/water_anims/map_14_a1_f2.png"
+      ]
+    },
+    {
+      "x": 880,
+      "y": 456,
+      "w": 56,
+      "h": 32,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_14_a2_f0.png",
+        "res://assets/tilesets/world/water_anims/map_14_a2_f1.png",
+        "res://assets/tilesets/world/water_anims/map_14_a2_f2.png"
+      ]
+    }
+  ],
+  "15": [
+    {
+      "x": 512,
+      "y": 264,
+      "w": 688,
+      "h": 144,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_15_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_15_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_15_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_15_a0_f3.png"
+      ]
+    },
+    {
+      "x": 968,
+      "y": 296,
+      "w": 48,
+      "h": 80,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_15_a1_f0.png",
+        "res://assets/tilesets/world/water_anims/map_15_a1_f1.png",
+        "res://assets/tilesets/world/water_anims/map_15_a1_f2.png"
+      ]
+    },
+    {
+      "x": 880,
+      "y": 456,
+      "w": 56,
+      "h": 32,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_15_a2_f0.png",
+        "res://assets/tilesets/world/water_anims/map_15_a2_f1.png",
+        "res://assets/tilesets/world/water_anims/map_15_a2_f2.png"
+      ]
+    }
+  ],
+  "31": [
+    {
+      "x": 8,
+      "y": 48,
+      "w": 352,
+      "h": 72,
+      "duration_ticks": 7,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_31_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_31_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_31_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_31_a0_f3.png"
+      ]
+    }
+  ],
+  "60": [
+    {
+      "x": 8,
+      "y": 0,
+      "w": 224,
+      "h": 88,
+      "duration_ticks": 10,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_60_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_60_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_60_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_60_a0_f3.png"
+      ]
+    }
+  ],
+  "62": [
+    {
+      "x": 200,
+      "y": 0,
+      "w": 40,
+      "h": 160,
+      "duration_ticks": 16,
+      "frames": [
+        "res://assets/tilesets/world/water_anims/map_62_a0_f0.png",
+        "res://assets/tilesets/world/water_anims/map_62_a0_f1.png",
+        "res://assets/tilesets/world/water_anims/map_62_a0_f2.png",
+        "res://assets/tilesets/world/water_anims/map_62_a0_f3.png"
+      ]
+    }
+  ]
+}

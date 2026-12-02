@@ -1,0 +1,390 @@
+{
+  "id": "kai",
+  "name": "Kai",
+  "category": "villager",
+  "role": "Bachelor / Seaside Lodge",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 4,
+  "total_frames": 28,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2690,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2691,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2692,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2693,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2694,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2690,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2695,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2690,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2696,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2691,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2697,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2691,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 2698,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2692,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 2699,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2692,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 2700,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2693,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 2701,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2693,
+        "duration": 12
+      }
+    ],
+    "action_1_down": [
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 12,
+        "f_id": 2702,
+        "duration": 12
+      }
+    ],
+    "action_1_up": [
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 2703,
+        "duration": 12
+      }
+    ],
+    "action_1_left": [
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 2704,
+        "duration": 12
+      }
+    ],
+    "action_1_right": [
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 2705,
+        "duration": 12
+      }
+    ],
+    "action_2_down": [
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 2706,
+        "duration": 12
+      }
+    ],
+    "action_2_up": [
+      {
+        "col": 1,
+        "row": 2,
+        "frame": 17,
+        "f_id": 2707,
+        "duration": 12
+      }
+    ],
+    "action_2_left": [
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 18,
+        "f_id": 2708,
+        "duration": 12
+      }
+    ],
+    "action_2_right": [
+      {
+        "col": 3,
+        "row": 2,
+        "frame": 19,
+        "f_id": 2709,
+        "duration": 12
+      }
+    ],
+    "action_3_down": [
+      {
+        "col": 4,
+        "row": 2,
+        "frame": 20,
+        "f_id": 2710,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 2706,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 2,
+        "frame": 21,
+        "f_id": 2711,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 2706,
+        "duration": 12
+      }
+    ],
+    "action_3_up": [
+      {
+        "col": 4,
+        "row": 2,
+        "frame": 20,
+        "f_id": 2710,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 2706,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 2,
+        "frame": 21,
+        "f_id": 2711,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 2706,
+        "duration": 12
+      }
+    ],
+    "action_3_left": [
+      {
+        "col": 6,
+        "row": 2,
+        "frame": 22,
+        "f_id": 2712,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 18,
+        "f_id": 2708,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 2,
+        "frame": 23,
+        "f_id": 2713,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 18,
+        "f_id": 2708,
+        "duration": 12
+      }
+    ],
+    "action_3_right": [
+      {
+        "col": 0,
+        "row": 3,
+        "frame": 24,
+        "f_id": 2714,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 2,
+        "frame": 19,
+        "f_id": 2709,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 3,
+        "frame": 25,
+        "f_id": 2715,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 2,
+        "frame": 19,
+        "f_id": 2709,
+        "duration": 12
+      }
+    ],
+    "action_4_extra": [
+      {
+        "col": 3,
+        "row": 2,
+        "frame": 19,
+        "f_id": 2709,
+        "duration": 30
+      },
+      {
+        "col": 2,
+        "row": 3,
+        "frame": 26,
+        "f_id": 2716,
+        "duration": 30
+      },
+      {
+        "col": 3,
+        "row": 3,
+        "frame": 27,
+        "f_id": 2717,
+        "duration": 30
+      }
+    ]
+  }
+}

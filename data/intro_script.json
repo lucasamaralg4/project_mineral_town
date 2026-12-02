@@ -1,0 +1,286 @@
+{
+  "prologue": [
+    {
+      "speaker": "Mother",
+      "text": "What about it, {player}?\nAren't you glad you came \non the trip?",
+      "pair": -1
+    },
+    {
+      "speaker": "Father",
+      "text": "I'm glad for the vacation,\ntoo.  Hey, want to go \nfishing in the river?",
+      "pair": -1
+    },
+    {
+      "speaker": "Mother",
+      "text": "{player}?",
+      "pair": -1
+    },
+    {
+      "speaker": "Mother",
+      "text": "Oh, dear! I can't find \n{player}!",
+      "pair": -1
+    },
+    {
+      "speaker": "Father",
+      "text": "What...?",
+      "pair": -1
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Hey, young man. \nWhy are you crying?\nDid you get lost?",
+      "pair": 0
+    },
+    {
+      "speaker": "Old Man",
+      "text": "What's this? Is that your\nphone number on your bag?",
+      "pair": 0
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Let's call your parents.",
+      "pair": 0
+    },
+    {
+      "speaker": "Mother",
+      "text": "Thank you so much for \nhelping us find our son!",
+      "pair": -1
+    },
+    {
+      "speaker": "Father",
+      "text": "We live in the city, but we\nwanted to show our son the\ncountry on this trip.",
+      "pair": -1
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Is that so?",
+      "pair": -1
+    },
+    {
+      "speaker": "Old Man",
+      "text": "In that case, why not come\nspend a few days \non my farm?",
+      "pair": -1
+    },
+    {
+      "speaker": "Father",
+      "text": "You really mean it?",
+      "pair": -1
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Sure! I live alone, so you\nwouldn't bother anybody.\nI'd love the company.",
+      "pair": -1
+    },
+    {
+      "speaker": "Mother",
+      "text": "Isn't this great, \n{player}?",
+      "pair": -1
+    },
+    {
+      "speaker": "Mother",
+      "text": "Now you'll have a whole\nfarm to play on!",
+      "pair": -1
+    },
+    {
+      "pair": 1,
+      "duration": 3.0
+    },
+    {
+      "pair": 2,
+      "duration": 3.0
+    },
+    {
+      "pair": 3,
+      "duration": 3.0
+    },
+    {
+      "pair": 4,
+      "duration": 3.0
+    },
+    {
+      "pair": 5,
+      "duration": 3.0
+    },
+    {
+      "pair": 6,
+      "duration": 3.0
+    },
+    {
+      "speaker": "???",
+      "text": "y...",
+      "pair": -1
+    },
+    {
+      "speaker": "???",
+      "text": "ey...",
+      "pair": -1
+    },
+    {
+      "speaker": "???",
+      "text": "Hey.",
+      "pair": -1
+    },
+    {
+      "speaker": "Girl",
+      "text": "You were so quiet that\nI thought you were dead!",
+      "pair": 7
+    },
+    {
+      "speaker": "Girl",
+      "text": "This is perfect. I was \nlooking for someone to\nplay together.",
+      "pair": 7
+    },
+    {
+      "speaker": "Girl",
+      "text": "I guess you'll do.",
+      "pair": 7
+    },
+    {
+      "speaker": "Girl",
+      "text": "It's no fun if you just sit\nthere and say nothing!",
+      "pair": 7
+    },
+    {
+      "speaker": "Girl",
+      "text": "Why don't you tell me about\nyourself?",
+      "pair": 7
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Did you have fun?",
+      "pair": 8
+    },
+    {
+      "speaker": "Old Man",
+      "text": "I sure had fun with you.\nI don't have any grandkids \nof my own, you know...",
+      "pair": 8
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Well, you have to go now.\nFarewell!...",
+      "pair": 8
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Is there any chance of you\nwriting an old man a letter\nonce in a while...?",
+      "pair": 8
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Really? \nHere's my address, then.",
+      "pair": 8
+    },
+    {
+      "speaker": "Girl",
+      "text": "You're leaving already?",
+      "pair": 9
+    },
+    {
+      "speaker": "Girl",
+      "text": "If you go, I'll be bored\nand lonely again...",
+      "pair": 9
+    },
+    {
+      "speaker": "Girl",
+      "text": "You HAVE to come back, OK?",
+      "pair": 9
+    },
+    {
+      "speaker": "Old Man",
+      "text": "Looks like you've made \na friend! Just one more \nreason to return, I guess.",
+      "pair": 9
+    },
+    {
+      "speaker": "Old Man",
+      "text": "I'll be waiting for \nyour letter...",
+      "pair": -1
+    }
+  ],
+  "arrival": [
+    {
+      "speaker": "Mayor Thomas",
+      "text": "Hey! The owner of this farm\ndied a while back.",
+      "emotion": "angry"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "You can't just come\nwaltzing in here!",
+      "emotion": "angry"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "What? You knew him?",
+      "emotion": "neutral"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "And you didn't know that\nhe had died...?",
+      "emotion": "neutral"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "He died about...",
+      "emotion": "afraid"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "Oh, 6 months ago, I reckon.\nWhen I was cleaning out his\nplace I found his will.",
+      "emotion": "afraid"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "In it, he said \"I'm leaving\nmy farm to {player}.\"",
+      "emotion": "afraid"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "So, until whoever that is\nshows up, I'm taking care\nof the farm.",
+      "emotion": "afraid"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "What? You say\nyou're {player}?",
+      "emotion": "neutral"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "Will you tell me how you\nmet the old man...?",
+      "emotion": "neutral"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "You were writing letters to\neach other, eh?",
+      "emotion": "afraid",
+      "bgm": "sadness"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "And when he stopped writing\nback, you came to check on\nhim, did you?",
+      "emotion": "afraid"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "Since he left you the farm,\nit's yours if you want it.",
+      "emotion": "neutral"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "Well, what do you think?",
+      "emotion": "neutral"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "Great! From here on out\nthis place is yours!",
+      "emotion": "happy"
+    },
+    {
+      "speaker": "Mayor Thomas",
+      "text": "It won't be easy, but if\nyou try hard you can do a\njob to make him proud.",
+      "emotion": "happy"
+    },
+    {
+      "speaker": "",
+      "text": "Then, the next day...",
+      "blackout": true
+    }
+  ]
+}

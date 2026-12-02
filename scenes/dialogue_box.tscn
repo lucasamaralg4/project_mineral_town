@@ -1,0 +1,63 @@
+[gd_scene load_steps=6 format=3 uid="uid://d1al0gbox00001"]
+
+[ext_resource type="Script" path="res://scripts/dialogue_box.gd" id="1_dialogue"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/dialogue_box_clean.png" id="2_box"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/nameplate_box.png" id="3_name"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/cursor_hand_f0.png" id="4_arrow"]
+[ext_resource type="FontFile" path="res://assets/fonts/PixelOperator.ttf" id="5_font"]
+
+[node name="DialogueBox" type="CanvasLayer"]
+layer = 17
+script = ExtResource("1_dialogue")
+
+[node name="NamePlate" type="NinePatchRect" parent="."]
+offset_left = 134.0
+offset_top = 68.0
+offset_right = 234.0
+offset_bottom = 88.0
+texture = ExtResource("3_name")
+patch_margin_left = 6
+patch_margin_top = 4
+patch_margin_right = 6
+patch_margin_bottom = 4
+
+[node name="NameLabel" type="Label" parent="NamePlate"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 94.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_fonts/font = ExtResource("5_font")
+theme_override_font_sizes/font_size = 16
+text = "Popuri"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Box" type="TextureRect" parent="."]
+offset_left = 6.0
+offset_top = 86.0
+offset_right = 234.0
+offset_bottom = 154.0
+texture = ExtResource("2_box")
+
+[node name="MessageLabel" type="Label" parent="Box"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 6.0
+offset_right = 212.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("5_font")
+theme_override_font_sizes/font_size = 16
+text = "Good luck on the farm!"
+autowrap_mode = 2
+
+[node name="Arrow" type="TextureRect" parent="Box"]
+layout_mode = 0
+offset_left = 208.0
+offset_top = 52.0
+offset_right = 228.0
+offset_bottom = 68.0
+texture = ExtResource("4_arrow")

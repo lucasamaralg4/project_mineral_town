@@ -1,0 +1,2231 @@
+{
+  "rom_source": {
+    "table_offset": "0x1043bc",
+    "season_ranges_offset": "0x107450",
+    "slot_count": 116
+  },
+  "season_ranges": {
+    "Spring": [
+      0,
+      26
+    ],
+    "Summer": [
+      26,
+      58
+    ],
+    "Fall": [
+      58,
+      94
+    ],
+    "Winter": [
+      94,
+      96
+    ],
+    "Always": [
+      96,
+      116
+    ]
+  },
+  "honey_spot": {
+    "item_id": "honey",
+    "map_id": 0,
+    "x": 136,
+    "y": 360,
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ]
+  },
+  "slots": [
+    {
+      "slot_id": 0,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 232,
+      "y": 136
+    },
+    {
+      "slot_id": 1,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 248,
+      "y": 168
+    },
+    {
+      "slot_id": 2,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 248,
+      "y": 200
+    },
+    {
+      "slot_id": 3,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 264,
+      "y": 232
+    },
+    {
+      "slot_id": 4,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 280,
+      "y": 216
+    },
+    {
+      "slot_id": 5,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 736,
+      "y": 336
+    },
+    {
+      "slot_id": 6,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 720,
+      "y": 352
+    },
+    {
+      "slot_id": 7,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 736,
+      "y": 384
+    },
+    {
+      "slot_id": 8,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 464,
+      "y": 96
+    },
+    {
+      "slot_id": 9,
+      "season": "Spring",
+      "kind": 14,
+      "item_id": "moon_drop_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 384,
+      "y": 240
+    },
+    {
+      "slot_id": 10,
+      "season": "Spring",
+      "kind": 17,
+      "item_id": "toy_flower",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 304,
+      "y": 232
+    },
+    {
+      "slot_id": 11,
+      "season": "Spring",
+      "kind": 17,
+      "item_id": "toy_flower",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 336,
+      "y": 248
+    },
+    {
+      "slot_id": 12,
+      "season": "Spring",
+      "kind": 17,
+      "item_id": "toy_flower",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 368,
+      "y": 232
+    },
+    {
+      "slot_id": 13,
+      "season": "Spring",
+      "kind": 17,
+      "item_id": "toy_flower",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 728,
+      "y": 304
+    },
+    {
+      "slot_id": 14,
+      "season": "Spring",
+      "kind": 17,
+      "item_id": "toy_flower",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 736,
+      "y": 408
+    },
+    {
+      "slot_id": 15,
+      "season": "Spring",
+      "kind": 17,
+      "item_id": "toy_flower",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 704,
+      "y": 312
+    },
+    {
+      "slot_id": 16,
+      "season": "Spring",
+      "kind": 0,
+      "item_id": "bamboo_shoot",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 184,
+      "y": 536
+    },
+    {
+      "slot_id": 17,
+      "season": "Spring",
+      "kind": 0,
+      "item_id": "bamboo_shoot",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 224,
+      "y": 568
+    },
+    {
+      "slot_id": 18,
+      "season": "Spring",
+      "kind": 0,
+      "item_id": "bamboo_shoot",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 488,
+      "y": 616
+    },
+    {
+      "slot_id": 19,
+      "season": "Spring",
+      "kind": 8,
+      "item_id": "yellow_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 48,
+      "y": 240
+    },
+    {
+      "slot_id": 20,
+      "season": "Spring",
+      "kind": 8,
+      "item_id": "yellow_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 248,
+      "y": 184
+    },
+    {
+      "slot_id": 21,
+      "season": "Spring",
+      "kind": 9,
+      "item_id": "orange_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 48,
+      "y": 448
+    },
+    {
+      "slot_id": 22,
+      "season": "Spring",
+      "kind": 9,
+      "item_id": "orange_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 240,
+      "y": 344
+    },
+    {
+      "slot_id": 23,
+      "season": "Spring",
+      "kind": 5,
+      "item_id": "blue_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1080,
+      "y": 528
+    },
+    {
+      "slot_id": 24,
+      "season": "Spring",
+      "kind": 5,
+      "item_id": "blue_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 304,
+      "y": 72
+    },
+    {
+      "slot_id": 25,
+      "season": "Spring",
+      "kind": 5,
+      "item_id": "blue_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 504,
+      "y": 96
+    },
+    {
+      "slot_id": 26,
+      "season": "Summer",
+      "kind": 1,
+      "item_id": "wild_grapes",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 192,
+      "y": 464
+    },
+    {
+      "slot_id": 27,
+      "season": "Summer",
+      "kind": 1,
+      "item_id": "wild_grapes",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 304,
+      "y": 32
+    },
+    {
+      "slot_id": 28,
+      "season": "Summer",
+      "kind": 5,
+      "item_id": "blue_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1080,
+      "y": 528
+    },
+    {
+      "slot_id": 29,
+      "season": "Summer",
+      "kind": 5,
+      "item_id": "blue_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 304,
+      "y": 72
+    },
+    {
+      "slot_id": 30,
+      "season": "Summer",
+      "kind": 5,
+      "item_id": "blue_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 504,
+      "y": 96
+    },
+    {
+      "slot_id": 31,
+      "season": "Summer",
+      "kind": 6,
+      "item_id": "green_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 152,
+      "y": 496
+    },
+    {
+      "slot_id": 32,
+      "season": "Summer",
+      "kind": 6,
+      "item_id": "green_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 424,
+      "y": 608
+    },
+    {
+      "slot_id": 33,
+      "season": "Summer",
+      "kind": 6,
+      "item_id": "green_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1112,
+      "y": 416
+    },
+    {
+      "slot_id": 34,
+      "season": "Summer",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 632,
+      "y": 608
+    },
+    {
+      "slot_id": 35,
+      "season": "Summer",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 912,
+      "y": 360
+    },
+    {
+      "slot_id": 36,
+      "season": "Summer",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1048,
+      "y": 424
+    },
+    {
+      "slot_id": 37,
+      "season": "Summer",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 704,
+      "y": 144
+    },
+    {
+      "slot_id": 38,
+      "season": "Summer",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 5,
+      "maps": [
+        4
+      ],
+      "x": 1064,
+      "y": 112
+    },
+    {
+      "slot_id": 39,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 232,
+      "y": 512
+    },
+    {
+      "slot_id": 40,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 248,
+      "y": 136
+    },
+    {
+      "slot_id": 41,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 248,
+      "y": 184
+    },
+    {
+      "slot_id": 42,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 264,
+      "y": 216
+    },
+    {
+      "slot_id": 43,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 280,
+      "y": 200
+    },
+    {
+      "slot_id": 44,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 312,
+      "y": 216
+    },
+    {
+      "slot_id": 45,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 312,
+      "y": 192
+    },
+    {
+      "slot_id": 46,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 336,
+      "y": 232
+    },
+    {
+      "slot_id": 47,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 352,
+      "y": 248
+    },
+    {
+      "slot_id": 48,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 696,
+      "y": 288
+    },
+    {
+      "slot_id": 49,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 728,
+      "y": 320
+    },
+    {
+      "slot_id": 50,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 736,
+      "y": 360
+    },
+    {
+      "slot_id": 51,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 736,
+      "y": 424
+    },
+    {
+      "slot_id": 52,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1024,
+      "y": 568
+    },
+    {
+      "slot_id": 53,
+      "season": "Summer",
+      "kind": 15,
+      "item_id": "pink_cat_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1064,
+      "y": 512
+    },
+    {
+      "slot_id": 54,
+      "season": "Summer",
+      "kind": 10,
+      "item_id": "purple_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 48,
+      "y": 496
+    },
+    {
+      "slot_id": 55,
+      "season": "Summer",
+      "kind": 10,
+      "item_id": "purple_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 88,
+      "y": 568
+    },
+    {
+      "slot_id": 56,
+      "season": "Summer",
+      "kind": 10,
+      "item_id": "purple_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 168,
+      "y": 568
+    },
+    {
+      "slot_id": 57,
+      "season": "Summer",
+      "kind": 10,
+      "item_id": "purple_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 184,
+      "y": 456
+    },
+    {
+      "slot_id": 58,
+      "season": "Fall",
+      "kind": 2,
+      "item_id": "mushroom",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 664,
+      "y": 48
+    },
+    {
+      "slot_id": 59,
+      "season": "Fall",
+      "kind": 2,
+      "item_id": "mushroom",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 424,
+      "y": 88
+    },
+    {
+      "slot_id": 60,
+      "season": "Fall",
+      "kind": 2,
+      "item_id": "mushroom",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 4,
+      "maps": [
+        10,
+        11
+      ],
+      "x": 56,
+      "y": 288
+    },
+    {
+      "slot_id": 61,
+      "season": "Fall",
+      "kind": 4,
+      "item_id": "truffle",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 256,
+      "y": 312
+    },
+    {
+      "slot_id": 62,
+      "season": "Fall",
+      "kind": 4,
+      "item_id": "truffle",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 4,
+      "maps": [
+        10,
+        11
+      ],
+      "x": 320,
+      "y": 160
+    },
+    {
+      "slot_id": 63,
+      "season": "Fall",
+      "kind": 4,
+      "item_id": "truffle",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 4,
+      "maps": [
+        10,
+        11
+      ],
+      "x": 136,
+      "y": 40
+    },
+    {
+      "slot_id": 64,
+      "season": "Fall",
+      "kind": 3,
+      "item_id": "poisonous_mushroom",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 768,
+      "y": 160
+    },
+    {
+      "slot_id": 65,
+      "season": "Fall",
+      "kind": 3,
+      "item_id": "poisonous_mushroom",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 4,
+      "maps": [
+        10,
+        11
+      ],
+      "x": 32,
+      "y": 128
+    },
+    {
+      "slot_id": 66,
+      "season": "Fall",
+      "kind": 6,
+      "item_id": "green_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 152,
+      "y": 496
+    },
+    {
+      "slot_id": 67,
+      "season": "Fall",
+      "kind": 6,
+      "item_id": "green_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 424,
+      "y": 608
+    },
+    {
+      "slot_id": 68,
+      "season": "Fall",
+      "kind": 6,
+      "item_id": "green_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1112,
+      "y": 416
+    },
+    {
+      "slot_id": 69,
+      "season": "Fall",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 632,
+      "y": 608
+    },
+    {
+      "slot_id": 70,
+      "season": "Fall",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 912,
+      "y": 360
+    },
+    {
+      "slot_id": 71,
+      "season": "Fall",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1048,
+      "y": 424
+    },
+    {
+      "slot_id": 72,
+      "season": "Fall",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 704,
+      "y": 144
+    },
+    {
+      "slot_id": 73,
+      "season": "Fall",
+      "kind": 7,
+      "item_id": "red_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 5,
+      "maps": [
+        4
+      ],
+      "x": 1064,
+      "y": 112
+    },
+    {
+      "slot_id": 74,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 256,
+      "y": 48
+    },
+    {
+      "slot_id": 75,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 232,
+      "y": 112
+    },
+    {
+      "slot_id": 76,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 208,
+      "y": 192
+    },
+    {
+      "slot_id": 77,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 216,
+      "y": 216
+    },
+    {
+      "slot_id": 78,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 320,
+      "y": 248
+    },
+    {
+      "slot_id": 79,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 368,
+      "y": 208
+    },
+    {
+      "slot_id": 80,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 384,
+      "y": 224
+    },
+    {
+      "slot_id": 81,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 400,
+      "y": 192
+    },
+    {
+      "slot_id": 82,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 424,
+      "y": 192
+    },
+    {
+      "slot_id": 83,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 592,
+      "y": 48
+    },
+    {
+      "slot_id": 84,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 624,
+      "y": 88
+    },
+    {
+      "slot_id": 85,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 672,
+      "y": 152
+    },
+    {
+      "slot_id": 86,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 624,
+      "y": 208
+    },
+    {
+      "slot_id": 87,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 232,
+      "y": 240
+    },
+    {
+      "slot_id": 88,
+      "season": "Fall",
+      "kind": 16,
+      "item_id": "blue_magic_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 264,
+      "y": 160
+    },
+    {
+      "slot_id": 89,
+      "season": "Fall",
+      "kind": 11,
+      "item_id": "indigo_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 232,
+      "y": 160
+    },
+    {
+      "slot_id": 90,
+      "season": "Fall",
+      "kind": 11,
+      "item_id": "indigo_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 1,
+      "maps": [
+        8
+      ],
+      "x": 48,
+      "y": 392
+    },
+    {
+      "slot_id": 91,
+      "season": "Fall",
+      "kind": 13,
+      "item_id": "apple",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 2,
+      "maps": [
+        0
+      ],
+      "x": 96,
+      "y": 376
+    },
+    {
+      "slot_id": 92,
+      "season": "Fall",
+      "kind": 13,
+      "item_id": "apple",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 2,
+      "maps": [
+        0
+      ],
+      "x": 126,
+      "y": 392
+    },
+    {
+      "slot_id": 93,
+      "season": "Fall",
+      "kind": 13,
+      "item_id": "apple",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 2,
+      "maps": [
+        0
+      ],
+      "x": 156,
+      "y": 376
+    },
+    {
+      "slot_id": 94,
+      "season": "Winter",
+      "kind": 12,
+      "item_id": "white_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 720,
+      "y": 24
+    },
+    {
+      "slot_id": 95,
+      "season": "Winter",
+      "kind": 12,
+      "item_id": "white_grass",
+      "is_obstacle": false,
+      "tool": "",
+      "min_power": 0,
+      "lumber": 0,
+      "width": 16,
+      "height": 16,
+      "loc": 4,
+      "maps": [
+        10,
+        11
+      ],
+      "x": 72,
+      "y": 96
+    },
+    {
+      "slot_id": 96,
+      "season": "All",
+      "kind": 19,
+      "item_id": "boulder_medium",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 3,
+      "lumber": 0,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 440,
+      "y": 176
+    },
+    {
+      "slot_id": 97,
+      "season": "All",
+      "kind": 19,
+      "item_id": "boulder_medium",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 3,
+      "lumber": 0,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 64,
+      "y": 328
+    },
+    {
+      "slot_id": 98,
+      "season": "All",
+      "kind": 19,
+      "item_id": "boulder_medium",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 3,
+      "lumber": 0,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 8,
+      "y": 488
+    },
+    {
+      "slot_id": 99,
+      "season": "All",
+      "kind": 19,
+      "item_id": "boulder_medium",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 3,
+      "lumber": 0,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 376,
+      "y": 744
+    },
+    {
+      "slot_id": 100,
+      "season": "All",
+      "kind": 19,
+      "item_id": "boulder_medium",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 3,
+      "lumber": 0,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 720,
+      "y": 440
+    },
+    {
+      "slot_id": 101,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1088,
+      "y": 488
+    },
+    {
+      "slot_id": 102,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 1032,
+      "y": 528
+    },
+    {
+      "slot_id": 103,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 392,
+      "y": 592
+    },
+    {
+      "slot_id": 104,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 272,
+      "y": 216
+    },
+    {
+      "slot_id": 105,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 288,
+      "y": 152
+    },
+    {
+      "slot_id": 106,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 408,
+      "y": 120
+    },
+    {
+      "slot_id": 107,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 488,
+      "y": 120
+    },
+    {
+      "slot_id": 108,
+      "season": "All",
+      "kind": 21,
+      "item_id": "stump",
+      "is_obstacle": true,
+      "tool": "axe",
+      "min_power": 2,
+      "lumber": 6,
+      "width": 32,
+      "height": 32,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 448,
+      "y": 192
+    },
+    {
+      "slot_id": 109,
+      "season": "All",
+      "kind": 20,
+      "item_id": "boulder_large",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 8,
+      "lumber": 0,
+      "width": 48,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 264,
+      "y": 328
+    },
+    {
+      "slot_id": 110,
+      "season": "All",
+      "kind": 20,
+      "item_id": "boulder_large",
+      "is_obstacle": true,
+      "tool": "hammer",
+      "min_power": 8,
+      "lumber": 0,
+      "width": 48,
+      "height": 32,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 640,
+      "y": 664
+    },
+    {
+      "slot_id": 111,
+      "season": "All",
+      "kind": 18,
+      "item_id": "branches",
+      "is_obstacle": false,
+      "tool": "axe",
+      "min_power": 1,
+      "lumber": 1,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 360,
+      "y": 56
+    },
+    {
+      "slot_id": 112,
+      "season": "All",
+      "kind": 18,
+      "item_id": "branches",
+      "is_obstacle": false,
+      "tool": "axe",
+      "min_power": 1,
+      "lumber": 1,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 584,
+      "y": 72
+    },
+    {
+      "slot_id": 113,
+      "season": "All",
+      "kind": 18,
+      "item_id": "branches",
+      "is_obstacle": false,
+      "tool": "axe",
+      "min_power": 1,
+      "lumber": 1,
+      "width": 16,
+      "height": 16,
+      "loc": 3,
+      "maps": [
+        12,
+        13
+      ],
+      "x": 736,
+      "y": 112
+    },
+    {
+      "slot_id": 114,
+      "season": "All",
+      "kind": 18,
+      "item_id": "branches",
+      "is_obstacle": false,
+      "tool": "axe",
+      "min_power": 1,
+      "lumber": 1,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 648,
+      "y": 64
+    },
+    {
+      "slot_id": 115,
+      "season": "All",
+      "kind": 18,
+      "item_id": "branches",
+      "is_obstacle": false,
+      "tool": "axe",
+      "min_power": 1,
+      "lumber": 1,
+      "width": 16,
+      "height": 16,
+      "loc": 0,
+      "maps": [
+        14,
+        15
+      ],
+      "x": 576,
+      "y": 592
+    }
+  ]
+}

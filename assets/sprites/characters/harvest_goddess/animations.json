@@ -1,0 +1,269 @@
+{
+  "id": "harvest_goddess",
+  "name": "Harvest Goddess",
+  "category": "special",
+  "role": "Deity of Spring & Mineral Town",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 8,
+  "vframes": 3,
+  "total_frames": 19,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1899,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 1900,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 1901,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 1902,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1899,
+        "duration": 12
+      },
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 1903,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1899,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 1904,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 1900,
+        "duration": 12
+      },
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 1905,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 1900,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 1906,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 1901,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 8,
+        "f_id": 1907,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 1901,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 9,
+        "f_id": 1908,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 1902,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 10,
+        "f_id": 1909,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 1902,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 11,
+        "f_id": 1910,
+        "duration": 12
+      }
+    ],
+    "action_1_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 1899,
+        "duration": 24
+      },
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 12,
+        "f_id": 1911,
+        "duration": 24
+      }
+    ],
+    "action_1_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 1900,
+        "duration": 24
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 13,
+        "f_id": 1912,
+        "duration": 24
+      }
+    ],
+    "action_1_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 1901,
+        "duration": 24
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 14,
+        "f_id": 1913,
+        "duration": 24
+      }
+    ],
+    "action_1_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 1902,
+        "duration": 24
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 15,
+        "f_id": 1914,
+        "duration": 24
+      }
+    ],
+    "action_2_extra": [
+      {
+        "col": 0,
+        "row": 2,
+        "frame": 16,
+        "f_id": 1921,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 2,
+        "frame": 17,
+        "f_id": 1922,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 2,
+        "frame": 18,
+        "f_id": 1923,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 2,
+        "frame": 17,
+        "f_id": 1922,
+        "duration": 12
+      }
+    ]
+  }
+}

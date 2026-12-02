@@ -1,0 +1,958 @@
+{
+  "character_width": 8,
+  "character_height": 12,
+  "columns": 16,
+  "rows": 6,
+  "characters": {
+    " ": {
+      "ascii": 32,
+      "glyph_index": 0,
+      "rect": [
+        0,
+        0,
+        8,
+        12
+      ]
+    },
+    "!": {
+      "ascii": 33,
+      "glyph_index": 9,
+      "rect": [
+        8,
+        0,
+        8,
+        12
+      ]
+    },
+    "\"": {
+      "ascii": 34,
+      "glyph_index": 40,
+      "rect": [
+        16,
+        0,
+        8,
+        12
+      ]
+    },
+    "#": {
+      "ascii": 35,
+      "glyph_index": 81,
+      "rect": [
+        24,
+        0,
+        8,
+        12
+      ]
+    },
+    "$": {
+      "ascii": 36,
+      "glyph_index": 77,
+      "rect": [
+        32,
+        0,
+        8,
+        12
+      ]
+    },
+    "%": {
+      "ascii": 37,
+      "glyph_index": 80,
+      "rect": [
+        40,
+        0,
+        8,
+        12
+      ]
+    },
+    "&": {
+      "ascii": 38,
+      "glyph_index": 82,
+      "rect": [
+        48,
+        0,
+        8,
+        12
+      ]
+    },
+    "'": {
+      "ascii": 39,
+      "glyph_index": 38,
+      "rect": [
+        56,
+        0,
+        8,
+        12
+      ]
+    },
+    "(": {
+      "ascii": 40,
+      "glyph_index": 41,
+      "rect": [
+        64,
+        0,
+        8,
+        12
+      ]
+    },
+    ")": {
+      "ascii": 41,
+      "glyph_index": 42,
+      "rect": [
+        72,
+        0,
+        8,
+        12
+      ]
+    },
+    "*": {
+      "ascii": 42,
+      "glyph_index": 83,
+      "rect": [
+        80,
+        0,
+        8,
+        12
+      ]
+    },
+    "+": {
+      "ascii": 43,
+      "glyph_index": 59,
+      "rect": [
+        88,
+        0,
+        8,
+        12
+      ]
+    },
+    ",": {
+      "ascii": 44,
+      "glyph_index": 3,
+      "rect": [
+        96,
+        0,
+        8,
+        12
+      ]
+    },
+    "-": {
+      "ascii": 45,
+      "glyph_index": 28,
+      "rect": [
+        104,
+        0,
+        8,
+        12
+      ]
+    },
+    ".": {
+      "ascii": 46,
+      "glyph_index": 4,
+      "rect": [
+        112,
+        0,
+        8,
+        12
+      ]
+    },
+    "/": {
+      "ascii": 47,
+      "glyph_index": 30,
+      "rect": [
+        120,
+        0,
+        8,
+        12
+      ]
+    },
+    "0": {
+      "ascii": 48,
+      "glyph_index": 142,
+      "rect": [
+        0,
+        12,
+        8,
+        12
+      ]
+    },
+    "1": {
+      "ascii": 49,
+      "glyph_index": 143,
+      "rect": [
+        8,
+        12,
+        8,
+        12
+      ]
+    },
+    "2": {
+      "ascii": 50,
+      "glyph_index": 144,
+      "rect": [
+        16,
+        12,
+        8,
+        12
+      ]
+    },
+    "3": {
+      "ascii": 51,
+      "glyph_index": 145,
+      "rect": [
+        24,
+        12,
+        8,
+        12
+      ]
+    },
+    "4": {
+      "ascii": 52,
+      "glyph_index": 146,
+      "rect": [
+        32,
+        12,
+        8,
+        12
+      ]
+    },
+    "5": {
+      "ascii": 53,
+      "glyph_index": 147,
+      "rect": [
+        40,
+        12,
+        8,
+        12
+      ]
+    },
+    "6": {
+      "ascii": 54,
+      "glyph_index": 148,
+      "rect": [
+        48,
+        12,
+        8,
+        12
+      ]
+    },
+    "7": {
+      "ascii": 55,
+      "glyph_index": 149,
+      "rect": [
+        56,
+        12,
+        8,
+        12
+      ]
+    },
+    "8": {
+      "ascii": 56,
+      "glyph_index": 150,
+      "rect": [
+        64,
+        12,
+        8,
+        12
+      ]
+    },
+    "9": {
+      "ascii": 57,
+      "glyph_index": 151,
+      "rect": [
+        72,
+        12,
+        8,
+        12
+      ]
+    },
+    ":": {
+      "ascii": 58,
+      "glyph_index": 6,
+      "rect": [
+        80,
+        12,
+        8,
+        12
+      ]
+    },
+    ";": {
+      "ascii": 59,
+      "glyph_index": 7,
+      "rect": [
+        88,
+        12,
+        8,
+        12
+      ]
+    },
+    "<": {
+      "ascii": 60,
+      "glyph_index": 65,
+      "rect": [
+        96,
+        12,
+        8,
+        12
+      ]
+    },
+    "=": {
+      "ascii": 61,
+      "glyph_index": 63,
+      "rect": [
+        104,
+        12,
+        8,
+        12
+      ]
+    },
+    ">": {
+      "ascii": 62,
+      "glyph_index": 66,
+      "rect": [
+        112,
+        12,
+        8,
+        12
+      ]
+    },
+    "?": {
+      "ascii": 63,
+      "glyph_index": 8,
+      "rect": [
+        120,
+        12,
+        8,
+        12
+      ]
+    },
+    "@": {
+      "ascii": 64,
+      "glyph_index": 84,
+      "rect": [
+        0,
+        24,
+        8,
+        12
+      ]
+    },
+    "A": {
+      "ascii": 65,
+      "glyph_index": 152,
+      "rect": [
+        8,
+        24,
+        8,
+        12
+      ]
+    },
+    "B": {
+      "ascii": 66,
+      "glyph_index": 153,
+      "rect": [
+        16,
+        24,
+        8,
+        12
+      ]
+    },
+    "C": {
+      "ascii": 67,
+      "glyph_index": 154,
+      "rect": [
+        24,
+        24,
+        8,
+        12
+      ]
+    },
+    "D": {
+      "ascii": 68,
+      "glyph_index": 155,
+      "rect": [
+        32,
+        24,
+        8,
+        12
+      ]
+    },
+    "E": {
+      "ascii": 69,
+      "glyph_index": 156,
+      "rect": [
+        40,
+        24,
+        8,
+        12
+      ]
+    },
+    "F": {
+      "ascii": 70,
+      "glyph_index": 157,
+      "rect": [
+        48,
+        24,
+        8,
+        12
+      ]
+    },
+    "G": {
+      "ascii": 71,
+      "glyph_index": 158,
+      "rect": [
+        56,
+        24,
+        8,
+        12
+      ]
+    },
+    "H": {
+      "ascii": 72,
+      "glyph_index": 159,
+      "rect": [
+        64,
+        24,
+        8,
+        12
+      ]
+    },
+    "I": {
+      "ascii": 73,
+      "glyph_index": 160,
+      "rect": [
+        72,
+        24,
+        8,
+        12
+      ]
+    },
+    "J": {
+      "ascii": 74,
+      "glyph_index": 161,
+      "rect": [
+        80,
+        24,
+        8,
+        12
+      ]
+    },
+    "K": {
+      "ascii": 75,
+      "glyph_index": 162,
+      "rect": [
+        88,
+        24,
+        8,
+        12
+      ]
+    },
+    "L": {
+      "ascii": 76,
+      "glyph_index": 163,
+      "rect": [
+        96,
+        24,
+        8,
+        12
+      ]
+    },
+    "M": {
+      "ascii": 77,
+      "glyph_index": 164,
+      "rect": [
+        104,
+        24,
+        8,
+        12
+      ]
+    },
+    "N": {
+      "ascii": 78,
+      "glyph_index": 165,
+      "rect": [
+        112,
+        24,
+        8,
+        12
+      ]
+    },
+    "O": {
+      "ascii": 79,
+      "glyph_index": 142,
+      "rect": [
+        120,
+        24,
+        8,
+        12
+      ]
+    },
+    "P": {
+      "ascii": 80,
+      "glyph_index": 166,
+      "rect": [
+        0,
+        36,
+        8,
+        12
+      ]
+    },
+    "Q": {
+      "ascii": 81,
+      "glyph_index": 167,
+      "rect": [
+        8,
+        36,
+        8,
+        12
+      ]
+    },
+    "R": {
+      "ascii": 82,
+      "glyph_index": 168,
+      "rect": [
+        16,
+        36,
+        8,
+        12
+      ]
+    },
+    "S": {
+      "ascii": 83,
+      "glyph_index": 169,
+      "rect": [
+        24,
+        36,
+        8,
+        12
+      ]
+    },
+    "T": {
+      "ascii": 84,
+      "glyph_index": 170,
+      "rect": [
+        32,
+        36,
+        8,
+        12
+      ]
+    },
+    "U": {
+      "ascii": 85,
+      "glyph_index": 171,
+      "rect": [
+        40,
+        36,
+        8,
+        12
+      ]
+    },
+    "V": {
+      "ascii": 86,
+      "glyph_index": 172,
+      "rect": [
+        48,
+        36,
+        8,
+        12
+      ]
+    },
+    "W": {
+      "ascii": 87,
+      "glyph_index": 173,
+      "rect": [
+        56,
+        36,
+        8,
+        12
+      ]
+    },
+    "X": {
+      "ascii": 88,
+      "glyph_index": 174,
+      "rect": [
+        64,
+        36,
+        8,
+        12
+      ]
+    },
+    "Y": {
+      "ascii": 89,
+      "glyph_index": 175,
+      "rect": [
+        72,
+        36,
+        8,
+        12
+      ]
+    },
+    "Z": {
+      "ascii": 90,
+      "glyph_index": 176,
+      "rect": [
+        80,
+        36,
+        8,
+        12
+      ]
+    },
+    "[": {
+      "ascii": 91,
+      "glyph_index": 45,
+      "rect": [
+        88,
+        36,
+        8,
+        12
+      ]
+    },
+    "\\": {
+      "ascii": 92,
+      "glyph_index": 76,
+      "rect": [
+        96,
+        36,
+        8,
+        12
+      ]
+    },
+    "]": {
+      "ascii": 93,
+      "glyph_index": 46,
+      "rect": [
+        104,
+        36,
+        8,
+        12
+      ]
+    },
+    "^": {
+      "ascii": 94,
+      "glyph_index": 15,
+      "rect": [
+        112,
+        36,
+        8,
+        12
+      ]
+    },
+    "_": {
+      "ascii": 95,
+      "glyph_index": 17,
+      "rect": [
+        120,
+        36,
+        8,
+        12
+      ]
+    },
+    "`": {
+      "ascii": 96,
+      "glyph_index": 37,
+      "rect": [
+        0,
+        48,
+        8,
+        12
+      ]
+    },
+    "a": {
+      "ascii": 97,
+      "glyph_index": 177,
+      "rect": [
+        8,
+        48,
+        8,
+        12
+      ]
+    },
+    "b": {
+      "ascii": 98,
+      "glyph_index": 178,
+      "rect": [
+        16,
+        48,
+        8,
+        12
+      ]
+    },
+    "c": {
+      "ascii": 99,
+      "glyph_index": 179,
+      "rect": [
+        24,
+        48,
+        8,
+        12
+      ]
+    },
+    "d": {
+      "ascii": 100,
+      "glyph_index": 180,
+      "rect": [
+        32,
+        48,
+        8,
+        12
+      ]
+    },
+    "e": {
+      "ascii": 101,
+      "glyph_index": 181,
+      "rect": [
+        40,
+        48,
+        8,
+        12
+      ]
+    },
+    "f": {
+      "ascii": 102,
+      "glyph_index": 182,
+      "rect": [
+        48,
+        48,
+        8,
+        12
+      ]
+    },
+    "g": {
+      "ascii": 103,
+      "glyph_index": 183,
+      "rect": [
+        56,
+        48,
+        8,
+        12
+      ]
+    },
+    "h": {
+      "ascii": 104,
+      "glyph_index": 184,
+      "rect": [
+        64,
+        48,
+        8,
+        12
+      ]
+    },
+    "i": {
+      "ascii": 105,
+      "glyph_index": 185,
+      "rect": [
+        72,
+        48,
+        8,
+        12
+      ]
+    },
+    "j": {
+      "ascii": 106,
+      "glyph_index": 186,
+      "rect": [
+        80,
+        48,
+        8,
+        12
+      ]
+    },
+    "k": {
+      "ascii": 107,
+      "glyph_index": 187,
+      "rect": [
+        88,
+        48,
+        8,
+        12
+      ]
+    },
+    "l": {
+      "ascii": 108,
+      "glyph_index": 188,
+      "rect": [
+        96,
+        48,
+        8,
+        12
+      ]
+    },
+    "m": {
+      "ascii": 109,
+      "glyph_index": 189,
+      "rect": [
+        104,
+        48,
+        8,
+        12
+      ]
+    },
+    "n": {
+      "ascii": 110,
+      "glyph_index": 190,
+      "rect": [
+        112,
+        48,
+        8,
+        12
+      ]
+    },
+    "o": {
+      "ascii": 111,
+      "glyph_index": 191,
+      "rect": [
+        120,
+        48,
+        8,
+        12
+      ]
+    },
+    "p": {
+      "ascii": 112,
+      "glyph_index": 192,
+      "rect": [
+        0,
+        60,
+        8,
+        12
+      ]
+    },
+    "q": {
+      "ascii": 113,
+      "glyph_index": 193,
+      "rect": [
+        8,
+        60,
+        8,
+        12
+      ]
+    },
+    "r": {
+      "ascii": 114,
+      "glyph_index": 194,
+      "rect": [
+        16,
+        60,
+        8,
+        12
+      ]
+    },
+    "s": {
+      "ascii": 115,
+      "glyph_index": 195,
+      "rect": [
+        24,
+        60,
+        8,
+        12
+      ]
+    },
+    "t": {
+      "ascii": 116,
+      "glyph_index": 196,
+      "rect": [
+        32,
+        60,
+        8,
+        12
+      ]
+    },
+    "u": {
+      "ascii": 117,
+      "glyph_index": 197,
+      "rect": [
+        40,
+        60,
+        8,
+        12
+      ]
+    },
+    "v": {
+      "ascii": 118,
+      "glyph_index": 198,
+      "rect": [
+        48,
+        60,
+        8,
+        12
+      ]
+    },
+    "w": {
+      "ascii": 119,
+      "glyph_index": 199,
+      "rect": [
+        56,
+        60,
+        8,
+        12
+      ]
+    },
+    "x": {
+      "ascii": 120,
+      "glyph_index": 200,
+      "rect": [
+        64,
+        60,
+        8,
+        12
+      ]
+    },
+    "y": {
+      "ascii": 121,
+      "glyph_index": 201,
+      "rect": [
+        72,
+        60,
+        8,
+        12
+      ]
+    },
+    "z": {
+      "ascii": 122,
+      "glyph_index": 202,
+      "rect": [
+        80,
+        60,
+        8,
+        12
+      ]
+    },
+    "{": {
+      "ascii": 123,
+      "glyph_index": 47,
+      "rect": [
+        88,
+        60,
+        8,
+        12
+      ]
+    },
+    "|": {
+      "ascii": 124,
+      "glyph_index": 34,
+      "rect": [
+        96,
+        60,
+        8,
+        12
+      ]
+    },
+    "}": {
+      "ascii": 125,
+      "glyph_index": 48,
+      "rect": [
+        104,
+        60,
+        8,
+        12
+      ]
+    },
+    "~": {
+      "ascii": 126,
+      "glyph_index": 16,
+      "rect": [
+        112,
+        60,
+        8,
+        12
+      ]
+    }
+  }
+}

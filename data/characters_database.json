@@ -1,0 +1,637 @@
+{
+  "ann": {
+    "id": "ann",
+    "name": "Ann",
+    "category": "villager",
+    "total_frames": 44,
+    "total_anims": 45,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 16,
+    "vframes": 3
+  },
+  "elli": {
+    "id": "elli",
+    "name": "Elli",
+    "category": "villager",
+    "total_frames": 44,
+    "total_anims": 45,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 16,
+    "vframes": 3
+  },
+  "karen": {
+    "id": "karen",
+    "name": "Karen",
+    "category": "villager",
+    "total_frames": 44,
+    "total_anims": 45,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 16,
+    "vframes": 3
+  },
+  "mary": {
+    "id": "mary",
+    "name": "Mary",
+    "category": "villager",
+    "total_frames": 44,
+    "total_anims": 45,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 16,
+    "vframes": 3
+  },
+  "popuri": {
+    "id": "popuri",
+    "name": "Popuri",
+    "category": "villager",
+    "total_frames": 41,
+    "total_anims": 41,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 16,
+    "vframes": 3
+  },
+  "cliff": {
+    "id": "cliff",
+    "name": "Cliff",
+    "category": "villager",
+    "total_frames": 29,
+    "total_anims": 28,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding",
+      "collapsed"
+    ],
+    "hframes": 8,
+    "vframes": 4
+  },
+  "doctor": {
+    "id": "doctor",
+    "name": "Doctor",
+    "category": "villager",
+    "total_frames": 28,
+    "total_anims": 21,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 8,
+    "vframes": 4
+  },
+  "gray": {
+    "id": "gray",
+    "name": "Gray",
+    "category": "villager",
+    "total_frames": 28,
+    "total_anims": 21,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "shy",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 8,
+    "vframes": 4
+  },
+  "kai": {
+    "id": "kai",
+    "name": "Kai",
+    "category": "villager",
+    "total_frames": 28,
+    "total_anims": 21,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 8,
+    "vframes": 4
+  },
+  "rick": {
+    "id": "rick",
+    "name": "Rick",
+    "category": "villager",
+    "total_frames": 29,
+    "total_anims": 25,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "surprised",
+      "blushing",
+      "wedding"
+    ],
+    "hframes": 8,
+    "vframes": 4
+  },
+  "anna": {
+    "id": "anna",
+    "name": "Anna",
+    "category": "villager",
+    "total_frames": 16,
+    "total_anims": 12,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "barley": {
+    "id": "barley",
+    "name": "Barley",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "basil": {
+    "id": "basil",
+    "name": "Basil",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "carter": {
+    "id": "carter",
+    "name": "Carter",
+    "category": "villager",
+    "total_frames": 23,
+    "total_anims": 16,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "doug": {
+    "id": "doug",
+    "name": "Doug",
+    "category": "villager",
+    "total_frames": 16,
+    "total_anims": 12,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "duke": {
+    "id": "duke",
+    "name": "Duke",
+    "category": "villager",
+    "total_frames": 14,
+    "total_anims": 13,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "ellen": {
+    "id": "ellen",
+    "name": "Ellen",
+    "category": "villager",
+    "total_frames": 5,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 1
+  },
+  "gotz": {
+    "id": "gotz",
+    "name": "Gotz",
+    "category": "villager",
+    "total_frames": 24,
+    "total_anims": 20,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "harris": {
+    "id": "harris",
+    "name": "Harris",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "jeff": {
+    "id": "jeff",
+    "name": "Jeff",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "hurt"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "lillia": {
+    "id": "lillia",
+    "name": "Lillia",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "manna": {
+    "id": "manna",
+    "name": "Manna",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "may": {
+    "id": "may",
+    "name": "May",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "saibara": {
+    "id": "saibara",
+    "name": "Saibara",
+    "category": "villager",
+    "total_frames": 34,
+    "total_anims": 17,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 16,
+    "vframes": 3
+  },
+  "sasha": {
+    "id": "sasha",
+    "name": "Sasha",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "stu": {
+    "id": "stu",
+    "name": "Stu",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "crying"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "thomas": {
+    "id": "thomas",
+    "name": "Thomas",
+    "category": "villager",
+    "total_frames": 13,
+    "total_anims": 9,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "won": {
+    "id": "won",
+    "name": "Won",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "zack": {
+    "id": "zack",
+    "name": "Zack",
+    "category": "villager",
+    "total_frames": 12,
+    "total_anims": 8,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "baby": {
+    "id": "baby",
+    "name": "Baby",
+    "category": "villager",
+    "total_frames": 31,
+    "total_anims": 20,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "crying",
+      "indignant"
+    ],
+    "hframes": 8,
+    "vframes": 4
+  },
+  "harvest_goddess": {
+    "id": "harvest_goddess",
+    "name": "Harvest Goddess",
+    "category": "special",
+    "total_frames": 19,
+    "total_anims": 13,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "kappa": {
+    "id": "kappa",
+    "name": "Kappa",
+    "category": "special",
+    "total_frames": 9,
+    "total_anims": 8,
+    "portraits": [
+      "neutral"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "gourmet": {
+    "id": "gourmet",
+    "name": "Gourmet",
+    "category": "special",
+    "total_frames": 18,
+    "total_anims": 12,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "lou": {
+    "id": "lou",
+    "name": "Lou",
+    "category": "special",
+    "total_frames": 13,
+    "total_anims": 9,
+    "portraits": [
+      "neutral",
+      "happy",
+      "angry",
+      "afraid",
+      "neutral",
+      "happy",
+      "angry",
+      "afraid"
+    ],
+    "hframes": 8,
+    "vframes": 2
+  },
+  "chef": {
+    "id": "chef",
+    "name": "Chef",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "nappy": {
+    "id": "nappy",
+    "name": "Nappy",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "hoggy": {
+    "id": "hoggy",
+    "name": "Hoggy",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "bold": {
+    "id": "bold",
+    "name": "Bold",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "staid": {
+    "id": "staid",
+    "name": "Staid",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "aqua": {
+    "id": "aqua",
+    "name": "Aqua",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  },
+  "timid": {
+    "id": "timid",
+    "name": "Timid",
+    "category": "sprite",
+    "total_frames": 24,
+    "total_anims": 24,
+    "portraits": [
+      "neutral",
+      "scared"
+    ],
+    "hframes": 8,
+    "vframes": 3
+  }
+}

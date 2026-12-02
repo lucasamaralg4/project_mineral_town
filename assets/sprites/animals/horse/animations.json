@@ -1,0 +1,423 @@
+{
+  "id": "horse",
+  "name": "Horse",
+  "category": "livestock",
+  "role": "",
+  "cell_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    48
+  ],
+  "hframes": 16,
+  "vframes": 5,
+  "total_frames": 75,
+  "animations": {
+    "idle_down": [
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2248,
+        "duration": 12
+      }
+    ],
+    "idle_up": [
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2249,
+        "duration": 12
+      }
+    ],
+    "idle_left": [
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2250,
+        "duration": 12
+      }
+    ],
+    "idle_right": [
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2251,
+        "duration": 12
+      }
+    ],
+    "walk_down": [
+      {
+        "col": 4,
+        "row": 0,
+        "frame": 4,
+        "f_id": 2252,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2248,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 0,
+        "frame": 5,
+        "f_id": 2253,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2248,
+        "duration": 12
+      }
+    ],
+    "walk_up": [
+      {
+        "col": 6,
+        "row": 0,
+        "frame": 6,
+        "f_id": 2254,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2249,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 0,
+        "frame": 7,
+        "f_id": 2255,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2249,
+        "duration": 12
+      }
+    ],
+    "walk_left": [
+      {
+        "col": 8,
+        "row": 0,
+        "frame": 8,
+        "f_id": 2256,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2250,
+        "duration": 12
+      },
+      {
+        "col": 9,
+        "row": 0,
+        "frame": 9,
+        "f_id": 2257,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2250,
+        "duration": 12
+      }
+    ],
+    "walk_right": [
+      {
+        "col": 10,
+        "row": 0,
+        "frame": 10,
+        "f_id": 2258,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2251,
+        "duration": 12
+      },
+      {
+        "col": 11,
+        "row": 0,
+        "frame": 11,
+        "f_id": 2259,
+        "duration": 12
+      },
+      {
+        "col": 3,
+        "row": 0,
+        "frame": 3,
+        "f_id": 2251,
+        "duration": 12
+      }
+    ],
+    "run_down": [
+      {
+        "col": 12,
+        "row": 0,
+        "frame": 12,
+        "f_id": 2260,
+        "duration": 12
+      },
+      {
+        "col": 13,
+        "row": 0,
+        "frame": 13,
+        "f_id": 2261,
+        "duration": 12
+      },
+      {
+        "col": 0,
+        "row": 0,
+        "frame": 0,
+        "f_id": 2248,
+        "duration": 12
+      }
+    ],
+    "run_up": [
+      {
+        "col": 14,
+        "row": 0,
+        "frame": 14,
+        "f_id": 2262,
+        "duration": 12
+      },
+      {
+        "col": 15,
+        "row": 0,
+        "frame": 15,
+        "f_id": 2263,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 0,
+        "frame": 1,
+        "f_id": 2249,
+        "duration": 12
+      }
+    ],
+    "run_left": [
+      {
+        "col": 0,
+        "row": 1,
+        "frame": 16,
+        "f_id": 2264,
+        "duration": 12
+      },
+      {
+        "col": 1,
+        "row": 1,
+        "frame": 17,
+        "f_id": 2265,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 1,
+        "frame": 18,
+        "f_id": 2266,
+        "duration": 12
+      }
+    ],
+    "run_right": [
+      {
+        "col": 3,
+        "row": 1,
+        "frame": 19,
+        "f_id": 2267,
+        "duration": 12
+      },
+      {
+        "col": 4,
+        "row": 1,
+        "frame": 20,
+        "f_id": 2268,
+        "duration": 12
+      },
+      {
+        "col": 5,
+        "row": 1,
+        "frame": 21,
+        "f_id": 2269,
+        "duration": 12
+      }
+    ],
+    "pony_idle_down": [
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 22,
+        "f_id": 2301,
+        "duration": 12
+      }
+    ],
+    "pony_idle_up": [
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 23,
+        "f_id": 2302,
+        "duration": 12
+      }
+    ],
+    "pony_idle_left": [
+      {
+        "col": 8,
+        "row": 1,
+        "frame": 24,
+        "f_id": 2303,
+        "duration": 12
+      }
+    ],
+    "pony_idle_right": [
+      {
+        "col": 9,
+        "row": 1,
+        "frame": 25,
+        "f_id": 2304,
+        "duration": 12
+      }
+    ],
+    "pony_walk_down": [
+      {
+        "col": 10,
+        "row": 1,
+        "frame": 26,
+        "f_id": 2305,
+        "duration": 12
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 22,
+        "f_id": 2301,
+        "duration": 12
+      },
+      {
+        "col": 11,
+        "row": 1,
+        "frame": 27,
+        "f_id": 2306,
+        "duration": 12
+      },
+      {
+        "col": 6,
+        "row": 1,
+        "frame": 22,
+        "f_id": 2301,
+        "duration": 12
+      }
+    ],
+    "pony_walk_up": [
+      {
+        "col": 12,
+        "row": 1,
+        "frame": 28,
+        "f_id": 2307,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 23,
+        "f_id": 2302,
+        "duration": 12
+      },
+      {
+        "col": 13,
+        "row": 1,
+        "frame": 29,
+        "f_id": 2308,
+        "duration": 12
+      },
+      {
+        "col": 7,
+        "row": 1,
+        "frame": 23,
+        "f_id": 2302,
+        "duration": 12
+      }
+    ],
+    "pony_walk_left": [
+      {
+        "col": 8,
+        "row": 0,
+        "frame": 8,
+        "f_id": 2256,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2250,
+        "duration": 12
+      },
+      {
+        "col": 9,
+        "row": 0,
+        "frame": 9,
+        "f_id": 2257,
+        "duration": 12
+      },
+      {
+        "col": 2,
+        "row": 0,
+        "frame": 2,
+        "f_id": 2250,
+        "duration": 12
+      }
+    ],
+    "pony_walk_right": [
+      {
+        "col": 14,
+        "row": 1,
+        "frame": 30,
+        "f_id": 2311,
+        "duration": 12
+      },
+      {
+        "col": 9,
+        "row": 1,
+        "frame": 25,
+        "f_id": 2304,
+        "duration": 12
+      },
+      {
+        "col": 15,
+        "row": 1,
+        "frame": 31,
+        "f_id": 2312,
+        "duration": 12
+      },
+      {
+        "col": 9,
+        "row": 1,
+        "frame": 25,
+        "f_id": 2304,
+        "duration": 12
+      }
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+[gd_scene load_steps=48 format=3 uid="uid://df7k8l9m0n1p2"]
+
+[ext_resource type="Script" path="res://scripts/farm_field.gd" id="1_field"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/farm_normal_clean.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/farmhouse_lv1.png" id="3_house"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/barn_lv1.png" id="4_barn"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/chicken_coop_lv1.png" id="5_coop"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/stable.png" id="6_stable"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/doghouse.png" id="7_doghouse"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/mailbox.png" id="8_mailbox"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="9_player"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/apple_tree.png" id="10_tree"]
+[ext_resource type="Script" path="res://scripts/building_window_light.gd" id="11_win_script"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/farmhouse_window_lit.png" id="12_house_win"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/barn_window_lit.png" id="13_barn_win"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/window_glow.png" id="14_glow"]
+[ext_resource type="Texture2D" path="res://assets/tilesets/world/buildings/pond_top_rim.png" id="15_pond_rim"]
+[ext_resource type="PackedScene" path="res://scenes/objects/shipping_bin.tscn" id="16_shipping_bin"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_0"]
+size = Vector2(296, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_0_right"]
+size = Vector2(640, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_1"]
+size = Vector2(296, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_2"]
+size = Vector2(640, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_3"]
+size = Vector2(72, 320)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_4"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_5"]
+size = Vector2(72, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_6"]
+size = Vector2(104, 56)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_7"]
+size = Vector2(24, 592)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_8"]
+size = Vector2(48, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_9"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_10"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_11"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_12"]
+size = Vector2(40, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_13"]
+size = Vector2(24, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_14"]
+size = Vector2(24, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_15"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_16"]
+size = Vector2(16, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_17"]
+size = Vector2(8, 128)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_18"]
+size = Vector2(16, 256)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_19"]
+size = Vector2(40, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_20"]
+size = Vector2(8, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_21"]
+size = Vector2(16, 104)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_22"]
+size = Vector2(16, 72)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_23"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_world_24"]
+size = Vector2(16, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_house_wall"]
+size = Vector2(64, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_house_door"]
+size = Vector2(16, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_barn_wall"]
+size = Vector2(96, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_barn_door"]
+size = Vector2(16, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_coop_wall"]
+size = Vector2(64, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_coop_door"]
+size = Vector2(16, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_shipping_bin"]
+size = Vector2(38, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_exit_north"]
+size = Vector2(88, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_exit_south"]
+size = Vector2(48, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_doghouse_wall"]
+size = Vector2(24, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mailbox_wall"]
+size = Vector2(14, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_stable_wall"]
+size = Vector2(76, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pond_full"]
+size = Vector2(38, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_south_river_left"]
+size = Vector2(144, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_south_river_right"]
+size = Vector2(736, 48)
+
+[node name="FarmField" type="Node2D"]
+script = ExtResource("1_field")
+
+[node name="DayNightModulate" type="CanvasModulate" parent="."]
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("2_bg")
+centered = false
+
+[node name="WorldCollisions" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 0
+
+[node name="Collision_0" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(148.0, 16.0)
+shape = SubResource("RectangleShape2D_world_0")
+
+[node name="Collision_0_Right" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(704.0, 16.0)
+shape = SubResource("RectangleShape2D_world_0_right")
+
+[node name="Collision_1" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(148.0, 44.0)
+shape = SubResource("RectangleShape2D_world_1")
+
+[node name="Collision_2" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(704.0, 44.0)
+shape = SubResource("RectangleShape2D_world_2")
+
+[node name="Collision_3" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(36.0, 216.0)
+shape = SubResource("RectangleShape2D_world_3")
+
+[node name="Collision_4" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(280.0, 64.0)
+shape = SubResource("RectangleShape2D_world_4")
+
+[node name="Collision_5" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(428.0, 72.0)
+shape = SubResource("RectangleShape2D_world_5")
+
+[node name="Collision_6" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(724.0, 84.0)
+shape = SubResource("RectangleShape2D_world_6")
+
+[node name="Collision_7" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(1012.0, 352.0)
+shape = SubResource("RectangleShape2D_world_7")
+
+[node name="Collision_8" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(440.0, 100.0)
+shape = SubResource("RectangleShape2D_world_8")
+
+[node name="Collision_9" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(408.0, 104.0)
+shape = SubResource("RectangleShape2D_world_9")
+
+[node name="Collision_10" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(664.0, 104.0)
+shape = SubResource("RectangleShape2D_world_10")
+
+[node name="Collision_11" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(784.0, 104.0)
+shape = SubResource("RectangleShape2D_world_11")
+
+[node name="Collision_12" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(236.0, 184.0)
+shape = SubResource("RectangleShape2D_world_12")
+
+[node name="Collision_13" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(244.0, 196.0)
+shape = SubResource("RectangleShape2D_world_13")
+
+[node name="Collision_14" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(124.0, 364.0)
+shape = SubResource("RectangleShape2D_world_14")
+
+[node name="Collision_15" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(208.0, 368.0)
+shape = SubResource("RectangleShape2D_world_15")
+
+[node name="Collision_16" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(64.0, 388.0)
+shape = SubResource("RectangleShape2D_world_16")
+
+[node name="Collision_17" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(68.0, 464.0)
+shape = SubResource("RectangleShape2D_world_17")
+
+[node name="Collision_18" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(8.0, 576.0)
+shape = SubResource("RectangleShape2D_world_18")
+
+[node name="Collision_19" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(92.0, 488.0)
+shape = SubResource("RectangleShape2D_world_19")
+
+[node name="Collision_20" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(76.0, 520.0)
+shape = SubResource("RectangleShape2D_world_20")
+
+[node name="Collision_21" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(24.0, 652.0)
+shape = SubResource("RectangleShape2D_world_21")
+
+[node name="Collision_22" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(40.0, 668.0)
+shape = SubResource("RectangleShape2D_world_22")
+
+[node name="Collision_23" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(64.0, 688.0)
+shape = SubResource("RectangleShape2D_world_23")
+
+[node name="Collision_24" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(88.0, 696.0)
+shape = SubResource("RectangleShape2D_world_24")
+
+[node name="Collision_Pond" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(228.0, 332.0)
+shape = SubResource("RectangleShape2D_pond_full")
+
+[node name="Collision_SouthRiver_Left" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(168.0, 680.0)
+shape = SubResource("RectangleShape2D_south_river_left")
+
+[node name="Collision_SouthRiver_Right" type="CollisionShape2D" parent="WorldCollisions"]
+position = Vector2(656.0, 680.0)
+shape = SubResource("RectangleShape2D_south_river_right")
+
+[node name="YSortEntities" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="PlotsContainer" type="Node2D" parent="YSortEntities"]
+y_sort_enabled = true
+
+[node name="PondTopRim" type="Node2D" parent="YSortEntities"]
+position = Vector2(200, 308)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/PondTopRim"]
+position = Vector2(0, -12)
+texture = ExtResource("15_pond_rim")
+centered = false
+
+[node name="AppleTree" type="Node2D" parent="YSortEntities"]
+position = Vector2(124, 376)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/AppleTree"]
+position = Vector2(-28, -64)
+texture = ExtResource("10_tree")
+centered = false
+
+[node name="FarmHouse" type="Node2D" parent="YSortEntities"]
+position = Vector2(208, 112)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/FarmHouse"]
+position = Vector2(0, -88)
+texture = ExtResource("3_house")
+centered = false
+
+[node name="WindowLight" type="Node2D" parent="YSortEntities/FarmHouse"]
+position = Vector2(42, -24)
+script = ExtResource("11_win_script")
+
+[node name="GlowSprite" type="Sprite2D" parent="YSortEntities/FarmHouse/WindowLight"]
+position = Vector2(6, 5)
+texture = ExtResource("14_glow")
+
+[node name="WindowSprite" type="Sprite2D" parent="YSortEntities/FarmHouse/WindowLight"]
+texture = ExtResource("12_house_win")
+centered = false
+
+[node name="WallBody" type="StaticBody2D" parent="YSortEntities/FarmHouse"]
+collision_layer = 2
+collision_mask = 0
+
+[node name="WallShape" type="CollisionShape2D" parent="YSortEntities/FarmHouse/WallBody"]
+position = Vector2(32, -24)
+shape = SubResource("RectangleShape2D_house_wall")
+
+[node name="HouseDoorTrigger" type="Area2D" parent="YSortEntities/FarmHouse"]
+position = Vector2(20, 6)
+collision_layer = 0
+collision_mask = 1
+
+[node name="DoorShape" type="CollisionShape2D" parent="YSortEntities/FarmHouse/HouseDoorTrigger"]
+shape = SubResource("RectangleShape2D_house_door")
+
+[node name="Barn" type="Node2D" parent="YSortEntities"]
+position = Vector2(464, 112)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/Barn"]
+position = Vector2(0, -96)
+texture = ExtResource("4_barn")
+centered = false
+
+[node name="WindowLight" type="Node2D" parent="YSortEntities/Barn"]
+position = Vector2(38, -49)
+script = ExtResource("11_win_script")
+
+[node name="GlowSprite" type="Sprite2D" parent="YSortEntities/Barn/WindowLight"]
+position = Vector2(3, 3)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("14_glow")
+
+[node name="WindowSprite" type="Sprite2D" parent="YSortEntities/Barn/WindowLight"]
+texture = ExtResource("13_barn_win")
+centered = false
+
+[node name="WallBody" type="StaticBody2D" parent="YSortEntities/Barn"]
+collision_layer = 2
+collision_mask = 0
+
+[node name="WallShape" type="CollisionShape2D" parent="YSortEntities/Barn/WallBody"]
+position = Vector2(48, -24)
+shape = SubResource("RectangleShape2D_barn_wall")
+
+[node name="BarnDoorTrigger" type="Area2D" parent="YSortEntities/Barn"]
+position = Vector2(40, 6)
+collision_layer = 0
+collision_mask = 1
+
+[node name="DoorShape" type="CollisionShape2D" parent="YSortEntities/Barn/BarnDoorTrigger"]
+shape = SubResource("RectangleShape2D_barn_door")
+
+[node name="ChickenCoop" type="Node2D" parent="YSortEntities"]
+position = Vector2(112, 512)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/ChickenCoop"]
+position = Vector2(0, -96)
+texture = ExtResource("5_coop")
+centered = false
+
+[node name="WallBody" type="StaticBody2D" parent="YSortEntities/ChickenCoop"]
+collision_layer = 2
+collision_mask = 0
+
+[node name="WallShape" type="CollisionShape2D" parent="YSortEntities/ChickenCoop/WallBody"]
+position = Vector2(32, -22)
+shape = SubResource("RectangleShape2D_coop_wall")
+
+[node name="CoopDoorTrigger" type="Area2D" parent="YSortEntities/ChickenCoop"]
+position = Vector2(32, 6)
+collision_layer = 0
+collision_mask = 1
+
+[node name="DoorShape" type="CollisionShape2D" parent="YSortEntities/ChickenCoop/CoopDoorTrigger"]
+shape = SubResource("RectangleShape2D_coop_door")
+
+[node name="HorseStable" type="Node2D" parent="YSortEntities"]
+position = Vector2(664, 112)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/HorseStable"]
+position = Vector2(0, -88)
+texture = ExtResource("6_stable")
+centered = false
+
+[node name="DogHouse" type="Node2D" parent="YSortEntities"]
+position = Vector2(392, 88)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/DogHouse"]
+position = Vector2(0, -32)
+texture = ExtResource("7_doghouse")
+centered = false
+
+[node name="WallBody" type="StaticBody2D" parent="YSortEntities/DogHouse"]
+collision_layer = 2
+collision_mask = 0
+
+[node name="WallShape" type="CollisionShape2D" parent="YSortEntities/DogHouse/WallBody"]
+position = Vector2(12, -8)
+shape = SubResource("RectangleShape2D_doghouse_wall")
+
+[node name="Mailbox" type="Node2D" parent="YSortEntities"]
+position = Vector2(272, 72)
+
+[node name="Sprite" type="Sprite2D" parent="YSortEntities/Mailbox"]
+position = Vector2(0, -24)
+texture = ExtResource("8_mailbox")
+centered = false
+
+[node name="WallBody" type="StaticBody2D" parent="YSortEntities/Mailbox"]
+collision_layer = 2
+collision_mask = 0
+
+[node name="WallShape" type="CollisionShape2D" parent="YSortEntities/Mailbox/WallBody"]
+position = Vector2(8, -7)
+shape = SubResource("RectangleShape2D_mailbox_wall")
+
+[node name="ShippingBin" parent="YSortEntities" instance=ExtResource("16_shipping_bin")]
+position = Vector2(244, 188)
+
+[node name="ExitNorthMountain" type="Area2D" parent="."]
+position = Vector2(340, 24)
+collision_layer = 0
+collision_mask = 1
+
+[node name="NorthShape" type="CollisionShape2D" parent="ExitNorthMountain"]
+shape = SubResource("RectangleShape2D_exit_north")
+
+[node name="ExitSouthTown" type="Area2D" parent="."]
+position = Vector2(264, 690)
+collision_layer = 0
+collision_mask = 1
+
+[node name="SouthShape" type="CollisionShape2D" parent="ExitSouthTown"]
+shape = SubResource("RectangleShape2D_exit_south")
+
+[node name="Player" parent="YSortEntities" instance=ExtResource("9_player")]
+position = Vector2(240, 136)
+
+[node name="Camera2D" type="Camera2D" parent="YSortEntities/Player"]
+limit_left = 0
+limit_top = 0
+limit_right = 1024
+limit_bottom = 704
+position_smoothing_enabled = false

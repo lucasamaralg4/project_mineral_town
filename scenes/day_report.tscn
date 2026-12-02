@@ -1,0 +1,63 @@
+[gd_scene load_steps=4 format=3 uid="uid://b7dayr3p0rt001"]
+
+[ext_resource type="Script" path="res://scripts/day_report.gd" id="1_report"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/dialogue_box_clean.png" id="2_box"]
+[ext_resource type="FontFile" uid="uid://dmumihqd7uqrl" path="res://assets/fonts/lanapixel.ttf" id="3_font"]
+
+[node name="DayReport" type="CanvasLayer"]
+layer = 20
+script = ExtResource("1_report")
+
+[node name="Dim" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="Panel" type="TextureRect" parent="."]
+offset_left = 6.0
+offset_top = 46.0
+offset_right = 234.0
+offset_bottom = 114.0
+texture = ExtResource("2_box")
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 5.0
+offset_right = 220.0
+offset_bottom = 19.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "Day 1 - Mon"
+
+[node name="BodyLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 20.0
+offset_right = 220.0
+offset_bottom = 62.0
+theme_override_colors/font_color = Color(0.16, 0.16, 0.18, 1)
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "Shipped: +0 G
+Gold: 500 G
+
+Ripe: 0   Growing: 0"
+
+[node name="HintLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 50.0
+offset_right = 220.0
+offset_bottom = 64.0
+theme_override_colors/font_color = Color(0.35, 0.35, 0.40, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 10
+text = "A: start the day"
+horizontal_alignment = 2

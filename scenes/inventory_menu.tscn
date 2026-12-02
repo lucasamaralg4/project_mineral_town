@@ -1,0 +1,702 @@
+[gd_scene load_steps=7 format=3 uid="uid://b7v8w9x0y1z2a"]
+
+[ext_resource type="Script" path="res://scripts/inventory_menu.gd" id="1_inv"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventory_bg_fomt.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventory_slot_fomt.png" id="3_slot"]
+[ext_resource type="Texture2D" path="res://assets/ui/cursor/hand_cursor_f0.png" id="4_cursor"]
+[ext_resource type="Texture2D" path="res://assets/ui/slot_selection_box.png" id="5_select_box"]
+[ext_resource type="FontFile" uid="uid://dmumihqd7uqrl" path="res://assets/fonts/lanapixel.ttf" id="6_font"]
+
+[node name="InventoryMenu" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_inv")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 240.0
+offset_bottom = 160.0
+texture = ExtResource("2_bg")
+
+[node name="ToolsContainer" type="Control" parent="."]
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 104.0
+
+[node name="EquippedSlot" type="Control" parent="ToolsContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 28.0
+offset_bottom = 24.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/EquippedSlot"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/EquippedSlot"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/EquippedSlot"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="RucksackSlots" type="Control" parent="ToolsContainer"]
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 104.0
+
+[node name="ToolSlot_0" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 40.0
+offset_right = 28.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_0"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_0"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_0"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_1" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 36.0
+offset_top = 40.0
+offset_right = 52.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_1"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_1"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_1"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_2" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 40.0
+offset_right = 76.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_2"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_2"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_2"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_3" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 84.0
+offset_top = 40.0
+offset_right = 100.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_3"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_3"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_3"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_4" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 72.0
+offset_right = 28.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_4"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_4"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_4"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_5" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 36.0
+offset_top = 72.0
+offset_right = 52.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_5"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_5"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_5"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_6" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 72.0
+offset_right = 76.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_6"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_6"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_6"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ToolSlot_7" type="Control" parent="ToolsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 84.0
+offset_top = 72.0
+offset_right = 100.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_7"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ToolsContainer/RucksackSlots/ToolSlot_7"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ToolsContainer/RucksackSlots/ToolSlot_7"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemsContainer" type="Control" parent="."]
+layout_mode = 0
+offset_left = 120.0
+offset_right = 240.0
+offset_bottom = 104.0
+
+[node name="HeldSlot" type="Control" parent="ItemsContainer"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 28.0
+offset_bottom = 24.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/HeldSlot"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/HeldSlot"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/HeldSlot"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="RucksackSlots" type="Control" parent="ItemsContainer"]
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 104.0
+
+[node name="ItemSlot_0" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 40.0
+offset_right = 28.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_0"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_0"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_0"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_1" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 36.0
+offset_top = 40.0
+offset_right = 52.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_1"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_1"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_1"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_2" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 40.0
+offset_right = 76.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_2"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_2"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_2"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_3" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 84.0
+offset_top = 40.0
+offset_right = 100.0
+offset_bottom = 56.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_3"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_3"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_3"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_4" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 12.0
+offset_top = 72.0
+offset_right = 28.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_4"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_4"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_4"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_5" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 36.0
+offset_top = 72.0
+offset_right = 52.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_5"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_5"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_5"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_6" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 60.0
+offset_top = 72.0
+offset_right = 76.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_6"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_6"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_6"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ItemSlot_7" type="Control" parent="ItemsContainer/RucksackSlots"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 84.0
+offset_top = 72.0
+offset_right = 100.0
+offset_bottom = 88.0
+
+[node name="Frame" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_7"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+texture = ExtResource("3_slot")
+
+[node name="Icon" type="TextureRect" parent="ItemsContainer/RucksackSlots/ItemSlot_7"]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Amount" type="Label" parent="ItemsContainer/RucksackSlots/ItemSlot_7"]
+visible = false
+layout_mode = 0
+offset_left = 0.0
+offset_top = 6.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="DescriptionBox" type="Control" parent="."]
+layout_mode = 0
+offset_top = 106.0
+offset_right = 240.0
+offset_bottom = 160.0
+
+[node name="ItemNameLabel" type="Label" parent="DescriptionBox"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 232.0
+offset_bottom = 18.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 11
+text = ""
+vertical_alignment = 1
+
+[node name="ItemDescLabel" type="Label" parent="DescriptionBox"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 18.0
+offset_right = 232.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 11
+text = ""
+autowrap_mode = 2
+
+[node name="SelectionBoxSprite" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("5_select_box")
+centered = false
+
+[node name="OriginBoxSprite" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("5_select_box")
+centered = false
+
+[node name="CursorSprite" type="Sprite2D" parent="."]
+texture = ExtResource("4_cursor")
+centered = false

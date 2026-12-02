@@ -1,0 +1,116 @@
+{
+  "festivals": [
+    {
+      "season": 0,
+      "day": 1,
+      "name": "New Year's Day",
+      "map_id": 2,
+      "start_min": 60,
+      "end_min": 180
+    },
+    {
+      "season": 0,
+      "day": 18,
+      "name": "Spring Horse Race",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 0,
+      "day": 22,
+      "name": "Cooking Festival",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 1,
+      "day": 1,
+      "name": "Opening Day",
+      "map_id": 8,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 1,
+      "day": 7,
+      "name": "Chicken Festival",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 1,
+      "day": 20,
+      "name": "Cow Festival",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 1,
+      "day": 24,
+      "name": "Fireworks Display",
+      "map_id": 8,
+      "start_min": 720,
+      "end_min": 1080
+    },
+    {
+      "season": 2,
+      "day": 3,
+      "name": "Music Festival",
+      "map_id": 31,
+      "start_min": 720,
+      "end_min": 1080
+    },
+    {
+      "season": 2,
+      "day": 9,
+      "name": "Harvest Festival",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 2,
+      "day": 13,
+      "name": "Moon-Viewing Day",
+      "map_id": 16,
+      "start_min": 720,
+      "end_min": 1080
+    },
+    {
+      "season": 2,
+      "day": 18,
+      "name": "Fall Horse Race",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 2,
+      "day": 21,
+      "name": "Sheep Festival",
+      "map_id": 2,
+      "start_min": 240,
+      "end_min": 720
+    },
+    {
+      "season": 3,
+      "day": 24,
+      "name": "Starry Night",
+      "map_id": 2,
+      "start_min": 720,
+      "end_min": 1080
+    },
+    {
+      "season": 3,
+      "day": 30,
+      "name": "New Year's Eve",
+      "map_id": 16,
+      "start_min": 720,
+      "end_min": 1080
+    }
+  ]
+}

@@ -1,0 +1,696 @@
+{
+ "_note": "Ligacoes de borda entre mapas externos derivadas 1:1 dos STEP triggers do ROM.",
+ "overrides": [],
+ "edges": [
+  {
+   "map": 0,
+   "edge": "north",
+   "from_px": [
+    296,
+    384
+   ],
+   "to": 6,
+   "anchor": [
+    104,
+    496
+   ],
+   "facing": 1,
+   "script": 172
+  },
+  {
+   "map": 0,
+   "edge": "south",
+   "from_px": [
+    240,
+    288
+   ],
+   "to": 12,
+   "anchor": [
+    168,
+    24
+   ],
+   "facing": 0,
+   "script": 166
+  },
+  {
+   "map": 1,
+   "edge": "north",
+   "from_px": [
+    296,
+    384
+   ],
+   "to": 7,
+   "anchor": [
+    104,
+    496
+   ],
+   "facing": 1,
+   "script": 172
+  },
+  {
+   "map": 1,
+   "edge": "south",
+   "from_px": [
+    240,
+    288
+   ],
+   "to": 13,
+   "anchor": [
+    168,
+    24
+   ],
+   "facing": 0,
+   "script": 166
+  },
+  {
+   "map": 2,
+   "edge": "east",
+   "from_px": [
+    112,
+    144
+   ],
+   "to": 8,
+   "anchor": [
+    24,
+    280
+   ],
+   "facing": 3,
+   "script": 409
+  },
+  {
+   "map": 2,
+   "edge": "north",
+   "from_px": [
+    200,
+    240
+   ],
+   "to": 4,
+   "anchor": [
+    1260,
+    680
+   ],
+   "facing": 1,
+   "script": 410
+  },
+  {
+   "map": 2,
+   "edge": "south",
+   "from_px": [
+    192,
+    248
+   ],
+   "to": 6,
+   "anchor": [
+    1272,
+    24
+   ],
+   "facing": 0,
+   "script": 411
+  },
+  {
+   "map": 3,
+   "edge": "east",
+   "from_px": [
+    112,
+    144
+   ],
+   "to": 9,
+   "anchor": [
+    24,
+    280
+   ],
+   "facing": 3,
+   "script": 409
+  },
+  {
+   "map": 3,
+   "edge": "north",
+   "from_px": [
+    200,
+    240
+   ],
+   "to": 5,
+   "anchor": [
+    1260,
+    680
+   ],
+   "facing": 1,
+   "script": 410
+  },
+  {
+   "map": 3,
+   "edge": "south",
+   "from_px": [
+    192,
+    248
+   ],
+   "to": 7,
+   "anchor": [
+    1272,
+    24
+   ],
+   "facing": 0,
+   "script": 411
+  },
+  {
+   "map": 4,
+   "edge": "north",
+   "from_px": [
+    1280,
+    1304
+   ],
+   "to": 10,
+   "anchor": [
+    332,
+    368
+   ],
+   "facing": 1,
+   "script": 142
+  },
+  {
+   "map": 4,
+   "edge": "south",
+   "from_px": [
+    80,
+    128
+   ],
+   "to": 6,
+   "anchor": [
+    104,
+    24
+   ],
+   "facing": 0,
+   "script": 381
+  },
+  {
+   "map": 4,
+   "edge": "south",
+   "from_px": [
+    1240,
+    1280
+   ],
+   "to": 2,
+   "anchor": [
+    220,
+    24
+   ],
+   "facing": 0,
+   "script": 379
+  },
+  {
+   "map": 5,
+   "edge": "north",
+   "from_px": [
+    1280,
+    1304
+   ],
+   "to": 11,
+   "anchor": [
+    332,
+    368
+   ],
+   "facing": 1,
+   "script": 142
+  },
+  {
+   "map": 5,
+   "edge": "south",
+   "from_px": [
+    80,
+    128
+   ],
+   "to": 7,
+   "anchor": [
+    104,
+    24
+   ],
+   "facing": 0,
+   "script": 381
+  },
+  {
+   "map": 5,
+   "edge": "south",
+   "from_px": [
+    1240,
+    1280
+   ],
+   "to": 3,
+   "anchor": [
+    220,
+    24
+   ],
+   "facing": 0,
+   "script": 379
+  },
+  {
+   "map": 6,
+   "edge": "north",
+   "from_px": [
+    80,
+    128
+   ],
+   "to": 4,
+   "anchor": [
+    104,
+    680
+   ],
+   "facing": 1,
+   "script": 526
+  },
+  {
+   "map": 6,
+   "edge": "north",
+   "from_px": [
+    1248,
+    1296
+   ],
+   "to": 2,
+   "anchor": [
+    220,
+    432
+   ],
+   "facing": 1,
+   "script": 527
+  },
+  {
+   "map": 6,
+   "edge": "south",
+   "from_px": [
+    80,
+    128
+   ],
+   "to": 0,
+   "anchor": [
+    340,
+    56
+   ],
+   "facing": 0,
+   "script": 524
+  },
+  {
+   "map": 6,
+   "edge": "south",
+   "from_px": [
+    792,
+    832
+   ],
+   "to": 12,
+   "anchor": [
+    832,
+    24
+   ],
+   "facing": 0,
+   "script": 525
+  },
+  {
+   "map": 7,
+   "edge": "north",
+   "from_px": [
+    80,
+    128
+   ],
+   "to": 5,
+   "anchor": [
+    104,
+    680
+   ],
+   "facing": 1,
+   "script": 526
+  },
+  {
+   "map": 7,
+   "edge": "north",
+   "from_px": [
+    1248,
+    1296
+   ],
+   "to": 3,
+   "anchor": [
+    220,
+    432
+   ],
+   "facing": 1,
+   "script": 527
+  },
+  {
+   "map": 7,
+   "edge": "south",
+   "from_px": [
+    80,
+    128
+   ],
+   "to": 1,
+   "anchor": [
+    340,
+    56
+   ],
+   "facing": 0,
+   "script": 524
+  },
+  {
+   "map": 7,
+   "edge": "south",
+   "from_px": [
+    792,
+    832
+   ],
+   "to": 13,
+   "anchor": [
+    832,
+    24
+   ],
+   "facing": 0,
+   "script": 525
+  },
+  {
+   "map": 8,
+   "edge": "west",
+   "from_px": [
+    264,
+    296
+   ],
+   "to": 2,
+   "anchor": [
+    456,
+    128
+   ],
+   "facing": 2,
+   "script": 106
+  },
+  {
+   "map": 9,
+   "edge": "west",
+   "from_px": [
+    264,
+    296
+   ],
+   "to": 3,
+   "anchor": [
+    456,
+    128
+   ],
+   "facing": 2,
+   "script": 106
+  },
+  {
+   "map": 10,
+   "edge": "south",
+   "from_px": [
+    200,
+    280
+   ],
+   "to": 31,
+   "anchor": [
+    308,
+    64
+   ],
+   "facing": 0,
+   "script": 360
+  },
+  {
+   "map": 10,
+   "edge": "south",
+   "from_px": [
+    312,
+    352
+   ],
+   "to": 4,
+   "anchor": [
+    1292,
+    24
+   ],
+   "facing": 0,
+   "script": 361
+  },
+  {
+   "map": 11,
+   "edge": "south",
+   "from_px": [
+    200,
+    280
+   ],
+   "to": 31,
+   "anchor": [
+    308,
+    64
+   ],
+   "facing": 0,
+   "script": 360
+  },
+  {
+   "map": 11,
+   "edge": "south",
+   "from_px": [
+    312,
+    352
+   ],
+   "to": 5,
+   "anchor": [
+    1292,
+    24
+   ],
+   "facing": 0,
+   "script": 361
+  },
+  {
+   "map": 12,
+   "edge": "north",
+   "from_px": [
+    152,
+    192
+   ],
+   "to": 0,
+   "anchor": [
+    264,
+    688
+   ],
+   "facing": 1,
+   "script": 177
+  },
+  {
+   "map": 12,
+   "edge": "north",
+   "from_px": [
+    800,
+    864
+   ],
+   "to": 6,
+   "anchor": [
+    812,
+    496
+   ],
+   "facing": 1,
+   "script": 178
+  },
+  {
+   "map": 12,
+   "edge": "west",
+   "from_px": [
+    240,
+    272
+   ],
+   "to": 14,
+   "anchor": [
+    1176,
+    510
+   ],
+   "facing": 2,
+   "script": 175
+  },
+  {
+   "map": 12,
+   "edge": "west",
+   "from_px": [
+    416,
+    488
+   ],
+   "to": 14,
+   "anchor": [
+    1175,
+    752
+   ],
+   "facing": 2,
+   "script": 176
+  },
+  {
+   "map": 13,
+   "edge": "north",
+   "from_px": [
+    152,
+    192
+   ],
+   "to": 1,
+   "anchor": [
+    264,
+    688
+   ],
+   "facing": 1,
+   "script": 177
+  },
+  {
+   "map": 13,
+   "edge": "north",
+   "from_px": [
+    800,
+    864
+   ],
+   "to": 7,
+   "anchor": [
+    812,
+    496
+   ],
+   "facing": 1,
+   "script": 178
+  },
+  {
+   "map": 13,
+   "edge": "west",
+   "from_px": [
+    240,
+    272
+   ],
+   "to": 15,
+   "anchor": [
+    1176,
+    510
+   ],
+   "facing": 2,
+   "script": 175
+  },
+  {
+   "map": 13,
+   "edge": "west",
+   "from_px": [
+    416,
+    488
+   ],
+   "to": 15,
+   "anchor": [
+    1175,
+    752
+   ],
+   "facing": 2,
+   "script": 176
+  },
+  {
+   "map": 14,
+   "edge": "east",
+   "from_px": [
+    504,
+    552
+   ],
+   "to": 12,
+   "anchor": [
+    24,
+    264
+   ],
+   "facing": 3,
+   "script": 88
+  },
+  {
+   "map": 14,
+   "edge": "east",
+   "from_px": [
+    720,
+    784
+   ],
+   "to": 12,
+   "anchor": [
+    24,
+    448
+   ],
+   "facing": 3,
+   "script": 90
+  },
+  {
+   "map": 14,
+   "edge": "north",
+   "from_px": [
+    472,
+    528
+   ],
+   "to": 16,
+   "anchor": [
+    236,
+    464
+   ],
+   "facing": 1,
+   "script": 93
+  },
+  {
+   "map": 15,
+   "edge": "east",
+   "from_px": [
+    504,
+    552
+   ],
+   "to": 13,
+   "anchor": [
+    24,
+    264
+   ],
+   "facing": 3,
+   "script": 88
+  },
+  {
+   "map": 15,
+   "edge": "east",
+   "from_px": [
+    720,
+    784
+   ],
+   "to": 13,
+   "anchor": [
+    24,
+    448
+   ],
+   "facing": 3,
+   "script": 90
+  },
+  {
+   "map": 15,
+   "edge": "north",
+   "from_px": [
+    472,
+    528
+   ],
+   "to": 17,
+   "anchor": [
+    236,
+    464
+   ],
+   "facing": 1,
+   "script": 93
+  },
+  {
+   "map": 16,
+   "edge": "south",
+   "from_px": [
+    208,
+    264
+   ],
+   "to": 14,
+   "anchor": [
+    500,
+    20
+   ],
+   "facing": 0,
+   "script": 532
+  },
+  {
+   "map": 17,
+   "edge": "south",
+   "from_px": [
+    208,
+    264
+   ],
+   "to": 15,
+   "anchor": [
+    500,
+    20
+   ],
+   "facing": 0,
+   "script": 532
+  }
+ ]
+}

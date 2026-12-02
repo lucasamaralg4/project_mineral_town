@@ -1,0 +1,370 @@
+{
+  "angry": {
+    "id": 0,
+    "name": "angry",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 1,
+    "sheet_file": "angry_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 0,
+        "duration_ticks": 59,
+        "file": "angry_f0.png"
+      }
+    ]
+  },
+  "heart": {
+    "id": 1,
+    "name": "heart",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 4,
+    "sheet_file": "heart_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 1,
+        "duration_ticks": 15,
+        "file": "heart_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 2,
+        "duration_ticks": 15,
+        "file": "heart_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 3,
+        "duration_ticks": 15,
+        "file": "heart_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 2,
+        "duration_ticks": 14,
+        "file": "heart_f3.png"
+      }
+    ]
+  },
+  "exclamation": {
+    "id": 2,
+    "name": "exclamation",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 3,
+    "sheet_file": "exclamation_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 4,
+        "duration_ticks": 4,
+        "file": "exclamation_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 5,
+        "duration_ticks": 4,
+        "file": "exclamation_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 6,
+        "duration_ticks": 51,
+        "file": "exclamation_f2.png"
+      }
+    ]
+  },
+  "question": {
+    "id": 3,
+    "name": "question",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 4,
+    "sheet_file": "question_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 7,
+        "duration_ticks": 36,
+        "file": "question_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 8,
+        "duration_ticks": 8,
+        "file": "question_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 9,
+        "duration_ticks": 8,
+        "file": "question_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 8,
+        "duration_ticks": 7,
+        "file": "question_f3.png"
+      }
+    ]
+  },
+  "afraid": {
+    "id": 4,
+    "name": "afraid",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 3,
+    "sheet_file": "afraid_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 10,
+        "duration_ticks": 20,
+        "file": "afraid_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 11,
+        "duration_ticks": 16,
+        "file": "afraid_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 12,
+        "duration_ticks": 23,
+        "file": "afraid_f2.png"
+      }
+    ]
+  },
+  "happy": {
+    "id": 5,
+    "name": "happy",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 8,
+    "sheet_file": "happy_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 13,
+        "duration_ticks": 8,
+        "file": "happy_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 14,
+        "duration_ticks": 7,
+        "file": "happy_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 15,
+        "duration_ticks": 8,
+        "file": "happy_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 14,
+        "duration_ticks": 7,
+        "file": "happy_f3.png"
+      },
+      {
+        "frame": 4,
+        "fid": 13,
+        "duration_ticks": 8,
+        "file": "happy_f4.png"
+      },
+      {
+        "frame": 5,
+        "fid": 14,
+        "duration_ticks": 7,
+        "file": "happy_f5.png"
+      },
+      {
+        "frame": 6,
+        "fid": 15,
+        "duration_ticks": 8,
+        "file": "happy_f6.png"
+      },
+      {
+        "frame": 7,
+        "fid": 14,
+        "duration_ticks": 6,
+        "file": "happy_f7.png"
+      }
+    ]
+  },
+  "thinking": {
+    "id": 6,
+    "name": "thinking",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 4,
+    "sheet_file": "thinking_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 23,
+        "duration_ticks": 4,
+        "file": "thinking_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 16,
+        "duration_ticks": 8,
+        "file": "thinking_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 17,
+        "duration_ticks": 8,
+        "file": "thinking_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 18,
+        "duration_ticks": 39,
+        "file": "thinking_f3.png"
+      }
+    ]
+  },
+  "skull": {
+    "id": 7,
+    "name": "skull",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 1,
+    "sheet_file": "skull_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 19,
+        "duration_ticks": 59,
+        "file": "skull_f0.png"
+      }
+    ]
+  },
+  "sleep": {
+    "id": 8,
+    "name": "sleep",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 6,
+    "sheet_file": "sleep_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 23,
+        "duration_ticks": 10,
+        "file": "sleep_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 20,
+        "duration_ticks": 15,
+        "file": "sleep_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 21,
+        "duration_ticks": 15,
+        "file": "sleep_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 22,
+        "duration_ticks": 20,
+        "file": "sleep_f3.png"
+      },
+      {
+        "frame": 4,
+        "fid": 21,
+        "duration_ticks": 20,
+        "file": "sleep_f4.png"
+      },
+      {
+        "frame": 5,
+        "fid": 20,
+        "duration_ticks": 9,
+        "file": "sleep_f5.png"
+      }
+    ]
+  },
+  "good": {
+    "id": 9,
+    "name": "good",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 5,
+    "sheet_file": "good_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 24,
+        "duration_ticks": 40,
+        "file": "good_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 25,
+        "duration_ticks": 40,
+        "file": "good_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 26,
+        "duration_ticks": 40,
+        "file": "good_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 27,
+        "duration_ticks": 40,
+        "file": "good_f3.png"
+      },
+      {
+        "frame": 4,
+        "fid": 30,
+        "duration_ticks": 40,
+        "file": "good_f4.png"
+      }
+    ]
+  },
+  "bad": {
+    "id": 10,
+    "name": "bad",
+    "frame_width": 16,
+    "frame_height": 16,
+    "frame_count": 4,
+    "sheet_file": "bad_strip.png",
+    "frames": [
+      {
+        "frame": 0,
+        "fid": 28,
+        "duration_ticks": 40,
+        "file": "bad_f0.png"
+      },
+      {
+        "frame": 1,
+        "fid": 29,
+        "duration_ticks": 40,
+        "file": "bad_f1.png"
+      },
+      {
+        "frame": 2,
+        "fid": 27,
+        "duration_ticks": 40,
+        "file": "bad_f2.png"
+      },
+      {
+        "frame": 3,
+        "fid": 30,
+        "duration_ticks": 40,
+        "file": "bad_f3.png"
+      }
+    ]
+  }
+}

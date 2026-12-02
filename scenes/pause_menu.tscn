@@ -1,0 +1,125 @@
+[gd_scene load_steps=4 format=3 uid="uid://c9paus3m3nu001"]
+
+[ext_resource type="Script" path="res://scripts/pause_menu.gd" id="1_pause"]
+[ext_resource type="Texture2D" path="res://assets/ui/dialogue/dialogue_box_9patch.png" id="2_panel"]
+[ext_resource type="FontFile" uid="uid://dmumihqd7uqrl" path="res://assets/fonts/lanapixel.ttf" id="3_font"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+layer = 18
+script = ExtResource("1_pause")
+
+[node name="Dim" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="Panel" type="NinePatchRect" parent="."]
+offset_left = 10.0
+offset_top = 5.0
+offset_right = 230.0
+offset_bottom = 155.0
+texture = ExtResource("2_panel")
+patch_margin_left = 14
+patch_margin_top = 12
+patch_margin_right = 14
+patch_margin_bottom = 12
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 4.0
+offset_right = 220.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 12
+text = "PAUSE"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Option0" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 20.0
+offset_right = 200.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.1, 0.4, 0.12, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "> Continue"
+
+[node name="Option1" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 33.0
+offset_right = 200.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(0.22, 0.22, 0.24, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "   Save"
+
+[node name="Option2" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 46.0
+offset_right = 200.0
+offset_bottom = 59.0
+theme_override_colors/font_color = Color(0.22, 0.22, 0.24, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "   Load"
+
+[node name="Option3" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 59.0
+offset_right = 200.0
+offset_bottom = 72.0
+theme_override_colors/font_color = Color(0.22, 0.22, 0.24, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "   New Game"
+
+[node name="Option4" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 72.0
+offset_right = 210.0
+offset_bottom = 85.0
+theme_override_colors/font_color = Color(0.22, 0.22, 0.24, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 11
+text = "   Travel"
+
+[node name="HintLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 87.0
+offset_right = 210.0
+offset_bottom = 99.0
+theme_override_colors/font_color = Color(0.45, 0.30, 0.12, 1)
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 10
+text = "W/S: select   A: OK   B: close"
+
+[node name="StatusLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 100.0
+offset_right = 200.0
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0.18, 0.18, 0.2, 1)
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_font")
+theme_override_font_sizes/font_size = 9
+text = "Gold: 500 G
+Stamina: 150/150
+SP 2 - Mon   AM 6:00
+Ripe: 0    Growing: 0"

@@ -1,0 +1,562 @@
+[
+  {
+    "index": 0,
+    "normal_text": "Mountain Cottage",
+    "detail_text": "Mountain Cottage",
+    "rom_map_id": 0,
+    "x": 360,
+    "y": 144,
+    "box": [
+      2,
+      41,
+      20,
+      55
+    ]
+  },
+  {
+    "index": 1,
+    "normal_text": "Seaside Cottage",
+    "detail_text": "Seaside Cottage",
+    "rom_map_id": 1,
+    "x": 260,
+    "y": 504,
+    "box": [
+      219,
+      49,
+      236,
+      66
+    ]
+  },
+  {
+    "index": 2,
+    "normal_text": "Town Cottage",
+    "detail_text": "Town Cottage",
+    "rom_map_id": 7,
+    "x": 548,
+    "y": 106,
+    "box": [
+      112,
+      48,
+      126,
+      58
+    ]
+  },
+  {
+    "index": 3,
+    "normal_text": "Time Window\nThis is the present season.",
+    "detail_text": "Time Window\nThis is the present season.",
+    "rom_map_id": 564,
+    "x": 0,
+    "y": 0,
+    "box": [
+      156,
+      84,
+      171,
+      91
+    ]
+  },
+  {
+    "index": 4,
+    "normal_text": "Time Window\nThis is today's date.",
+    "detail_text": "Time Window\nThis is today's date.",
+    "rom_map_id": 564,
+    "x": 0,
+    "y": 0,
+    "box": [
+      172,
+      84,
+      195,
+      91
+    ]
+  },
+  {
+    "index": 5,
+    "normal_text": "Time Window\nThis is today's day.",
+    "detail_text": "Time Window\nThis is today's day.",
+    "rom_map_id": 564,
+    "x": 0,
+    "y": 0,
+    "box": [
+      196,
+      84,
+      219,
+      91
+    ]
+  },
+  {
+    "index": 6,
+    "normal_text": "Time Window\nThis is the current time.",
+    "detail_text": "Time Window\nThis is the current time.",
+    "rom_map_id": 564,
+    "x": 0,
+    "y": 0,
+    "box": [
+      156,
+      92,
+      219,
+      104
+    ]
+  },
+  {
+    "index": 7,
+    "normal_text": "Time Window\nThis is today's weather.",
+    "detail_text": "Time Window\nThis is today's weather.",
+    "rom_map_id": 564,
+    "x": 0,
+    "y": 0,
+    "box": [
+      220,
+      84,
+      236,
+      104
+    ]
+  },
+  {
+    "index": 8,
+    "normal_text": "Time Window",
+    "detail_text": "Time Window",
+    "rom_map_id": 564,
+    "x": 0,
+    "y": 0,
+    "box": [
+      152,
+      80,
+      240,
+      104
+    ]
+  },
+  {
+    "index": 9,
+    "normal_text": "Basil's House",
+    "detail_text": "Basil's House",
+    "rom_map_id": 5,
+    "x": 200,
+    "y": 168,
+    "box": [
+      80,
+      2,
+      88,
+      15
+    ]
+  },
+  {
+    "index": 10,
+    "normal_text": "Mary's Library\nThere are many books.",
+    "detail_text": "Mary's Library\nHours: 10AM-4PM\nClosed: Mondays",
+    "rom_map_id": 5,
+    "x": 276,
+    "y": 176,
+    "box": [
+      89,
+      2,
+      94,
+      15
+    ]
+  },
+  {
+    "index": 11,
+    "normal_text": "Ellen's House",
+    "detail_text": "Ellen's House",
+    "rom_map_id": 5,
+    "x": 400,
+    "y": 168,
+    "box": [
+      97,
+      2,
+      107,
+      15
+    ]
+  },
+  {
+    "index": 12,
+    "normal_text": "Mayor's House",
+    "detail_text": "Mayor's House",
+    "rom_map_id": 5,
+    "x": 480,
+    "y": 168,
+    "box": [
+      109,
+      2,
+      119,
+      15
+    ]
+  },
+  {
+    "index": 13,
+    "normal_text": "Supermarket\nHas many things, including\nSeeds and ingredients.",
+    "detail_text": "Supermarket\nHours: 9AM-5PM\nClosed: Tuesdays, Sundays",
+    "rom_map_id": 5,
+    "x": 688,
+    "y": 168,
+    "box": [
+      124,
+      2,
+      143,
+      15
+    ]
+  },
+  {
+    "index": 14,
+    "normal_text": "Mineral Clinic\nGet examined or buy drugs.",
+    "detail_text": "Mineral Clinic\nHours: 9AM-4PM\nClosed: Wednesdays",
+    "rom_map_id": 5,
+    "x": 856,
+    "y": 168,
+    "box": [
+      152,
+      2,
+      168,
+      15
+    ]
+  },
+  {
+    "index": 15,
+    "normal_text": "Church\nWeddings, funerals and also\nconfessionals are here.",
+    "detail_text": "Church\nTime: 10AM-7PM",
+    "rom_map_id": 5,
+    "x": 1232,
+    "y": 168,
+    "box": [
+      177,
+      2,
+      199,
+      15
+    ]
+  },
+  {
+    "index": 16,
+    "normal_text": "Aja Winery\nDuke and his wife sell\nboth juice and wine.",
+    "detail_text": "Aja Winery\nHours: 10AM-Noon\nClosed: Saturdays",
+    "rom_map_id": 5,
+    "x": 232,
+    "y": 488,
+    "box": [
+      82,
+      22,
+      113,
+      34
+    ]
+  },
+  {
+    "index": 17,
+    "normal_text": "Duke's Cellar",
+    "detail_text": "Duke's Cellar",
+    "rom_map_id": 5,
+    "x": 316,
+    "y": 464,
+    "box": [
+      97,
+      22,
+      104,
+      30
+    ]
+  },
+  {
+    "index": 18,
+    "normal_text": "Doug's Inn. Doug serves food\nduring the day and liquor at\nnight. He also has a phone.",
+    "detail_text": "Doug's Inn\nHours: 8AM-9PM\nClosed: Never",
+    "rom_map_id": 5,
+    "x": 632,
+    "y": 496,
+    "box": [
+      120,
+      23,
+      138,
+      34
+    ]
+  },
+  {
+    "index": 19,
+    "normal_text": "Harvest Sprites' Home\nA small house behind the\nChurch.",
+    "detail_text": "Harvest Sprites' House\nTime: 9AM-6PM",
+    "rom_map_id": 4,
+    "x": 372,
+    "y": 312,
+    "box": [
+      216,
+      0,
+      223,
+      8
+    ]
+  },
+  {
+    "index": 20,
+    "normal_text": "Zack's House\nThe merchant Won also\nlives here.",
+    "detail_text": "Zack's House",
+    "rom_map_id": 1,
+    "x": 212,
+    "y": 120,
+    "box": [
+      210,
+      34,
+      222,
+      43
+    ]
+  },
+  {
+    "index": 21,
+    "normal_text": "Kai's Seaside Lodge\nOpen only in Summer",
+    "detail_text": "Kai's Seaside Lodge\nHours: 11AM-1PM\n       5PM-7PM",
+    "rom_map_id": 1,
+    "x": 84,
+    "y": 120,
+    "box": [
+      200,
+      34,
+      207,
+      43
+    ]
+  },
+  {
+    "index": 22,
+    "normal_text": "Saibara the Blacksmith\nMakes many things for you\nif you give him the Ore.",
+    "detail_text": "Saibara the Blacksmith\nHours: 10AM-4PM\nClosed: Thursdays",
+    "rom_map_id": 7,
+    "x": 296,
+    "y": 120,
+    "box": [
+      86,
+      43,
+      104,
+      58
+    ]
+  },
+  {
+    "index": 23,
+    "normal_text": "Yodel Farm\nSells Cows and Sheep.",
+    "detail_text": "Yodel Farm\nHours: 10AM-3PM\nClosed: Mondays",
+    "rom_map_id": 7,
+    "x": 992,
+    "y": 240,
+    "box": [
+      148,
+      60,
+      191,
+      78
+    ]
+  },
+  {
+    "index": 24,
+    "normal_text": "Poultry Farm\nSells Chickens.",
+    "detail_text": "Poultry Farm\nHours: 11AM-4PM\nClosed: Sundays",
+    "rom_map_id": 7,
+    "x": 572,
+    "y": 232,
+    "box": [
+      108,
+      60,
+      128,
+      78
+    ]
+  },
+  {
+    "index": 25,
+    "normal_text": "Woodcutter's House\nSells Lumber, and can\nexpand your house.",
+    "detail_text": "Woodcutter's House\nHours: 11AM-4PM\nClosed: Saturdays",
+    "rom_map_id": 3,
+    "x": 612,
+    "y": 248,
+    "box": [
+      116,
+      81,
+      123,
+      93
+    ]
+  },
+  {
+    "index": 26,
+    "normal_text": "Lake Mine\nYou can mine many\nthings here.",
+    "detail_text": "Lake Mine",
+    "rom_map_id": 0,
+    "x": 424,
+    "y": 448,
+    "box": [
+      4,
+      74,
+      17,
+      85
+    ]
+  },
+  {
+    "index": 27,
+    "normal_text": "Spring Mine\nYou can mine many\nthings here.",
+    "detail_text": "Spring Mine",
+    "rom_map_id": 0,
+    "x": 900,
+    "y": 350,
+    "box": [
+      34,
+      58,
+      47,
+      69
+    ]
+  },
+  {
+    "index": 28,
+    "normal_text": "Hot Spring\nRecuperate Stamina and\nFatigue.",
+    "detail_text": "Hot Spring",
+    "rom_map_id": 0,
+    "x": 856,
+    "y": 536,
+    "box": [
+      40,
+      74,
+      55,
+      88
+    ]
+  },
+  {
+    "index": 29,
+    "normal_text": "",
+    "detail_text": "",
+    "rom_map_id": 2,
+    "x": 228,
+    "y": 120,
+    "box": [
+      65,
+      61,
+      102,
+      89
+    ]
+  },
+  {
+    "index": 30,
+    "normal_text": "North Side of Mineral Town\nLots of shops and homes.",
+    "detail_text": "North Side of Mineral Town",
+    "rom_map_id": 5,
+    "x": 104,
+    "y": 680,
+    "box": [
+      65,
+      0,
+      198,
+      39
+    ]
+  },
+  {
+    "index": 31,
+    "normal_text": "Rear of Church\nHarvest Sprites' home\nis here.",
+    "detail_text": "Rear of Church",
+    "rom_map_id": 4,
+    "x": 332,
+    "y": 368,
+    "box": [
+      199,
+      0,
+      228,
+      32
+    ]
+  },
+  {
+    "index": 32,
+    "normal_text": "Rose Square\nMany events are held here.",
+    "detail_text": "Rose Square",
+    "rom_map_id": 6,
+    "x": 220,
+    "y": 432,
+    "box": [
+      171,
+      40,
+      199,
+      54
+    ]
+  },
+  {
+    "index": 33,
+    "normal_text": "Mineral Beach\nBeach House is open\nin Summer. Zack lives here.",
+    "detail_text": "Mineral Beach",
+    "rom_map_id": 1,
+    "x": 24,
+    "y": 280,
+    "box": [
+      200,
+      33,
+      234,
+      72
+    ]
+  },
+  {
+    "index": 34,
+    "normal_text": "South Side of Mineral Town\nYodel Farm, Poultry Farm,\nand Blacksmith are here.",
+    "detail_text": "South Side of Mineral Town",
+    "rom_map_id": 7,
+    "x": 104,
+    "y": 496,
+    "box": [
+      65,
+      40,
+      170,
+      60
+    ]
+  },
+  {
+    "index": 35,
+    "normal_text": "South Side of Mineral Town\nYodel Farm, Poultry Farm,\nand Blacksmith are here.",
+    "detail_text": "South Side of Mineral Town",
+    "rom_map_id": 7,
+    "x": 104,
+    "y": 496,
+    "box": [
+      103,
+      55,
+      199,
+      80
+    ]
+  },
+  {
+    "index": 36,
+    "normal_text": "Forest\nThe Woodcutter's House\nis here.",
+    "detail_text": "Forest",
+    "rom_map_id": 3,
+    "x": 168,
+    "y": 24,
+    "box": [
+      103,
+      81,
+      199,
+      90
+    ]
+  },
+  {
+    "index": 37,
+    "normal_text": "Forest\nThe Woodcutter's House\nis here.",
+    "detail_text": "Forest",
+    "rom_map_id": 3,
+    "x": 168,
+    "y": 24,
+    "box": [
+      65,
+      90,
+      185,
+      103
+    ]
+  },
+  {
+    "index": 38,
+    "normal_text": "Peak of Mother's Hill\nThere's a great view\nfrom here.",
+    "detail_text": "Peak of Mother's Hill",
+    "rom_map_id": 8,
+    "x": 236,
+    "y": 464,
+    "box": [
+      16,
+      0,
+      40,
+      20
+    ]
+  },
+  {
+    "index": 39,
+    "normal_text": "Mother's Hill\nThe Harvest Goddess is said\nto live in the spring.",
+    "detail_text": "Mother's Hill",
+    "rom_map_id": 0,
+    "x": 1175,
+    "y": 752,
+    "box": [
+      0,
+      32,
+      64,
+      103
+    ]
+  }
+]

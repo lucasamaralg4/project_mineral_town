@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8t4j2k9l3m1p"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pete"]
+size = Vector2(12, 11)
+
+[node name="Player" type="CharacterBody2D"]
+z_index = 0
+y_sort_enabled = true
+collision_layer = 1
+collision_mask = 6
+motion_mode = 1
+script = ExtResource("1_script")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+offset = Vector2(0, -16)
+hframes = 16
+vframes = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_pete")

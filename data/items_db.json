@@ -1,0 +1,3216 @@
+{
+  "turnip": {
+    "id": "turnip",
+    "name": "Turnip",
+    "type": "crop",
+    "icon_id": 457,
+    "price": 60,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Turnip\nCan be eaten or shipped."
+  },
+  "potato": {
+    "id": "potato",
+    "name": "Potato",
+    "type": "crop",
+    "icon_id": 347,
+    "price": 80,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Potato\nCan be eaten or shipped."
+  },
+  "cucumber": {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "type": "crop",
+    "icon_id": 113,
+    "price": 60,
+    "stamina": 4,
+    "fatigue": -1,
+    "desc": "Cucumber\nCan be eaten or shipped."
+  },
+  "strawberry": {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "type": "crop",
+    "icon_id": 430,
+    "price": 30,
+    "stamina": 5,
+    "fatigue": -2,
+    "desc": "Strawberry\nCan be eaten or shipped."
+  },
+  "cabbage": {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "type": "crop",
+    "icon_id": 84,
+    "price": 250,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Cabbage\nCan be eaten or shipped."
+  },
+  "tomato": {
+    "id": "tomato",
+    "name": "Tomato",
+    "type": "crop",
+    "icon_id": 448,
+    "price": 60,
+    "stamina": 4,
+    "fatigue": -1,
+    "desc": "Tomato\nCan be eaten or shipped."
+  },
+  "corn": {
+    "id": "corn",
+    "name": "Corn",
+    "type": "crop",
+    "icon_id": 109,
+    "price": 100,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Corn\nCan be eaten or shipped."
+  },
+  "onion": {
+    "id": "onion",
+    "name": "Onion",
+    "type": "crop",
+    "icon_id": 319,
+    "price": 80,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Onion\nCan be eaten or shipped."
+  },
+  "pumpkin": {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "type": "crop",
+    "icon_id": 354,
+    "price": 250,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Pumpkin\nCan be eaten or shipped."
+  },
+  "pineapple": {
+    "id": "pineapple",
+    "name": "Pineapple",
+    "type": "crop",
+    "icon_id": 334,
+    "price": 500,
+    "stamina": 5,
+    "fatigue": -2,
+    "desc": "Pineapple\nCan be eaten or shipped."
+  },
+  "eggplant": {
+    "id": "eggplant",
+    "name": "Eggplant",
+    "type": "crop",
+    "icon_id": 132,
+    "price": 80,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Eggplant\nCan be eaten or shipped."
+  },
+  "carrot": {
+    "id": "carrot",
+    "name": "Carrot",
+    "type": "crop",
+    "icon_id": 89,
+    "price": 120,
+    "stamina": 4,
+    "fatigue": -1,
+    "desc": "Carrot\nCan be eaten or shipped."
+  },
+  "sweet_potato": {
+    "id": "sweet_potato",
+    "name": "Sweet Potato",
+    "type": "crop",
+    "icon_id": 439,
+    "price": 120,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Sweet Potato\nCan be eaten or shipped."
+  },
+  "spinach": {
+    "id": "spinach",
+    "name": "Spinach",
+    "type": "crop",
+    "icon_id": 423,
+    "price": 80,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Spinach\nCan be eaten or shipped."
+  },
+  "green_pepper": {
+    "id": "green_pepper",
+    "name": "Green Pepper",
+    "type": "crop",
+    "icon_id": 218,
+    "price": 40,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Green Pepper\nCan be eaten or shipped."
+  },
+  "regular_quality_egg": {
+    "id": "regular_quality_egg",
+    "name": "Regular Quality Egg",
+    "type": "crop",
+    "icon_id": 125,
+    "price": 50,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Regular Quality Egg\nCan be eaten or shipped."
+  },
+  "good_quality_egg": {
+    "id": "good_quality_egg",
+    "name": "Good Quality Egg",
+    "type": "crop",
+    "icon_id": 126,
+    "price": 60,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Good Quality Egg\nCan be eaten or shipped."
+  },
+  "high_quality_egg": {
+    "id": "high_quality_egg",
+    "name": "High Quality Egg",
+    "type": "crop",
+    "icon_id": 127,
+    "price": 80,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "High Quality Egg\nCan be eaten or shipped."
+  },
+  "golden_egg": {
+    "id": "golden_egg",
+    "name": "Golden Egg",
+    "type": "crop",
+    "icon_id": 128,
+    "price": 100,
+    "stamina": 4,
+    "fatigue": -2,
+    "desc": "Golden Egg\nCan be eaten or shipped."
+  },
+  "p_egg": {
+    "id": "p_egg",
+    "name": "P Egg",
+    "type": "crop",
+    "icon_id": 129,
+    "price": 180,
+    "stamina": 5,
+    "fatigue": -3,
+    "desc": "P Egg\nCan be eaten or shipped."
+  },
+  "x_egg": {
+    "id": "x_egg",
+    "name": "X Egg",
+    "type": "crop",
+    "icon_id": 130,
+    "price": 350,
+    "stamina": 6,
+    "fatigue": -4,
+    "desc": "X Egg\nCan be eaten or shipped."
+  },
+  "spaboiled_egg": {
+    "id": "spaboiled_egg",
+    "name": "Spa-Boiled Egg",
+    "type": "crop",
+    "icon_id": 131,
+    "price": 80,
+    "stamina": 4,
+    "fatigue": -2,
+    "desc": "Spa-Boiled Egg\nPut an Egg in Hot Spring.\nCan be eaten or shipped."
+  },
+  "mayonnaise_s": {
+    "id": "mayonnaise_s",
+    "name": "Mayonnaise (S)",
+    "type": "crop",
+    "icon_id": 284,
+    "price": 100,
+    "stamina": 1,
+    "fatigue": -1,
+    "desc": "Mayonnaise (S)\nPlace Eggs in the \nMayonnaise Maker."
+  },
+  "mayonnaise_m": {
+    "id": "mayonnaise_m",
+    "name": "Mayonnaise (M)",
+    "type": "crop",
+    "icon_id": 285,
+    "price": 150,
+    "stamina": 2,
+    "fatigue": -1,
+    "desc": "Mayonnaise (M)\nPlace Eggs in the \nMayonnaise Maker."
+  },
+  "mayonnaise_l": {
+    "id": "mayonnaise_l",
+    "name": "Mayonnaise (L)",
+    "type": "crop",
+    "icon_id": 286,
+    "price": 200,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Mayonnaise (L)\nPlace Eggs in the \nMayonnaise Maker."
+  },
+  "mayonnaise_g": {
+    "id": "mayonnaise_g",
+    "name": "Mayonnaise (G)",
+    "type": "crop",
+    "icon_id": 287,
+    "price": 300,
+    "stamina": 4,
+    "fatigue": -2,
+    "desc": "Mayonnaise (G)\nPlace Eggs in the \nMayonnaise Maker."
+  },
+  "mayonnaise_p": {
+    "id": "mayonnaise_p",
+    "name": "Mayonnaise (P)",
+    "type": "crop",
+    "icon_id": 288,
+    "price": 450,
+    "stamina": 5,
+    "fatigue": -3,
+    "desc": "Mayonnaise (P)\nPlace Eggs in the \nMayonnaise Maker."
+  },
+  "mayonnaise_x": {
+    "id": "mayonnaise_x",
+    "name": "Mayonnaise (X)",
+    "type": "crop",
+    "icon_id": 289,
+    "price": 800,
+    "stamina": 6,
+    "fatigue": -3,
+    "desc": "Mayonnaise (X)\nPlace Eggs in the \nMayonnaise Maker."
+  },
+  "milk_s": {
+    "id": "milk_s",
+    "name": "Milk (S)",
+    "type": "crop",
+    "icon_id": 296,
+    "price": 100,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "Milk (S)\nMilk from a Cow.\nCan be drunk or shipped."
+  },
+  "milk_m": {
+    "id": "milk_m",
+    "name": "Milk (M)",
+    "type": "crop",
+    "icon_id": 293,
+    "price": 150,
+    "stamina": 3,
+    "fatigue": -2,
+    "desc": "Milk (M)\nMilk from a Cow.\nCan be drunk or shipped."
+  },
+  "milk_l": {
+    "id": "milk_l",
+    "name": "Milk (L)",
+    "type": "crop",
+    "icon_id": 292,
+    "price": 200,
+    "stamina": 4,
+    "fatigue": -2,
+    "desc": "Milk (L)\nMilk from a Cow.\nCan be drunk or shipped."
+  },
+  "milk_g": {
+    "id": "milk_g",
+    "name": "Milk (G)",
+    "type": "crop",
+    "icon_id": 291,
+    "price": 300,
+    "stamina": 5,
+    "fatigue": -3,
+    "desc": "Milk (G)\nMilk from a Cow.\nCan be drunk or shipped."
+  },
+  "milk_p": {
+    "id": "milk_p",
+    "name": "Milk (P)",
+    "type": "crop",
+    "icon_id": 295,
+    "price": 500,
+    "stamina": 6,
+    "fatigue": -4,
+    "desc": "Milk (P)\nMilk from a Cow.\nCan be drunk or shipped."
+  },
+  "milk_x": {
+    "id": "milk_x",
+    "name": "Milk (X)",
+    "type": "crop",
+    "icon_id": 297,
+    "price": 800,
+    "stamina": 7,
+    "fatigue": -5,
+    "desc": "Milk (X)\nMilk from a Cow.\nCan be drunk or shipped."
+  },
+  "cheese_s": {
+    "id": "cheese_s",
+    "name": "Cheese (S)",
+    "type": "crop",
+    "icon_id": 92,
+    "price": 300,
+    "stamina": 5,
+    "fatigue": -1,
+    "desc": "Cheese (S)\nPlace Milk in the Cheese \nMaker."
+  },
+  "cheese_m": {
+    "id": "cheese_m",
+    "name": "Cheese (M)",
+    "type": "crop",
+    "icon_id": 93,
+    "price": 400,
+    "stamina": 6,
+    "fatigue": -1,
+    "desc": "Cheese (M)\nPlace Milk in the Cheese \nMaker."
+  },
+  "cheese_l": {
+    "id": "cheese_l",
+    "name": "Cheese (L)",
+    "type": "crop",
+    "icon_id": 94,
+    "price": 500,
+    "stamina": 7,
+    "fatigue": -1,
+    "desc": "Cheese (L)\nPlace Milk in the Cheese \nMaker."
+  },
+  "cheese_g": {
+    "id": "cheese_g",
+    "name": "Cheese (G)",
+    "type": "crop",
+    "icon_id": 95,
+    "price": 600,
+    "stamina": 8,
+    "fatigue": -2,
+    "desc": "Cheese (G)\nPlace Milk in the Cheese \nMaker."
+  },
+  "cheese_p": {
+    "id": "cheese_p",
+    "name": "Cheese (P)",
+    "type": "crop",
+    "icon_id": 96,
+    "price": 750,
+    "stamina": 9,
+    "fatigue": -3,
+    "desc": "Cheese (P)\nPlace Milk in the Cheese \nMaker."
+  },
+  "cheese_x": {
+    "id": "cheese_x",
+    "name": "Cheese (X)",
+    "type": "crop",
+    "icon_id": 97,
+    "price": 1500,
+    "stamina": 10,
+    "fatigue": -4,
+    "desc": "Cheese (X)\nPlace Milk in the Cheese \nMaker."
+  },
+  "apple": {
+    "id": "apple",
+    "name": "Apple",
+    "type": "crop",
+    "icon_id": 8,
+    "price": 50,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "Apple\nGrows on Apple Trees\nCan be eated or shipped."
+  },
+  "honey": {
+    "id": "honey",
+    "name": "Honey",
+    "type": "crop",
+    "icon_id": 242,
+    "price": 50,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "Honey\nMade by Honey Bees.\nCan be eaten or shipped."
+  },
+  "bamboo_shoot": {
+    "id": "bamboo_shoot",
+    "name": "Bamboo Shoot",
+    "type": "crop",
+    "icon_id": 50,
+    "price": 50,
+    "stamina": 10,
+    "fatigue": -1,
+    "desc": "Bamboo Shoot\nFind them in the mountains.\nCan be eaten or shipped."
+  },
+  "wild_grapes": {
+    "id": "wild_grapes",
+    "name": "Wild Grapes",
+    "type": "crop",
+    "icon_id": 309,
+    "price": 50,
+    "stamina": 10,
+    "fatigue": -2,
+    "desc": "Wild Grapes\nFind them in the mountains.\nCan be eaten or shipped."
+  },
+  "mushroom": {
+    "id": "mushroom",
+    "name": "Mushroom",
+    "type": "crop",
+    "icon_id": 306,
+    "price": 70,
+    "stamina": 10,
+    "fatigue": -1,
+    "desc": "Mushroom\nFind them in the mountains.\nCan be eaten or shipped."
+  },
+  "poisonous_mushroom": {
+    "id": "poisonous_mushroom",
+    "name": "Poisonous Mushroom",
+    "type": "crop",
+    "icon_id": 245,
+    "price": 100,
+    "stamina": -50,
+    "fatigue": 10,
+    "desc": "Poisonous Mushroom\nFind them in the mountains.\nDangerous if eaten."
+  },
+  "truffle": {
+    "id": "truffle",
+    "name": "Truffle",
+    "type": "crop",
+    "icon_id": 281,
+    "price": 500,
+    "stamina": 20,
+    "fatigue": -1,
+    "desc": "Truffle\nFind them in the mountains.\nVery rare."
+  },
+  "blue_grass": {
+    "id": "blue_grass",
+    "name": "Blue Grass",
+    "type": "crop",
+    "icon_id": 65,
+    "price": 100,
+    "stamina": 10,
+    "fatigue": -1,
+    "desc": "Blue Grass\nFind them in the mountains.\nEat to recover some Stamina."
+  },
+  "green_grass": {
+    "id": "green_grass",
+    "name": "Green Grass",
+    "type": "crop",
+    "icon_id": 216,
+    "price": 100,
+    "stamina": 0,
+    "fatigue": -2,
+    "desc": "Green Grass\nFind them in the mountains.\nEat to recover some Fatigue."
+  },
+  "red_grass": {
+    "id": "red_grass",
+    "name": "Red Grass",
+    "type": "crop",
+    "icon_id": 376,
+    "price": 110,
+    "stamina": -10,
+    "fatigue": 5,
+    "desc": "Red Grass\nFind them in the mountains.\nDangerous if eaten."
+  },
+  "yellow_grass": {
+    "id": "yellow_grass",
+    "name": "Yellow Grass",
+    "type": "crop",
+    "icon_id": 490,
+    "price": 120,
+    "stamina": -5,
+    "fatigue": -5,
+    "desc": "Yellow Grass\nDecreases Stamina,\nbut recovers some Fatigue."
+  },
+  "orange_grass": {
+    "id": "orange_grass",
+    "name": "Orange Grass",
+    "type": "crop",
+    "icon_id": 322,
+    "price": 100,
+    "stamina": 0,
+    "fatigue": 0,
+    "desc": "Orange Grass\nDoes not affect\nStamina or Fatigue."
+  },
+  "purple_grass": {
+    "id": "purple_grass",
+    "name": "Purple Grass",
+    "type": "crop",
+    "icon_id": 357,
+    "price": 120,
+    "stamina": 5,
+    "fatigue": -2,
+    "desc": "Purple Grass\nEat to recover some\nStamina and Fatigue."
+  },
+  "indigo_grass": {
+    "id": "indigo_grass",
+    "name": "Indigo Grass",
+    "type": "crop",
+    "icon_id": 256,
+    "price": 100,
+    "stamina": 20,
+    "fatigue": -1,
+    "desc": "Indigo Grass\nFind them on the beach.\nEat to recover Stamina."
+  },
+  "black_grass": {
+    "id": "black_grass",
+    "name": "Black Grass",
+    "type": "crop",
+    "icon_id": 63,
+    "price": 10,
+    "stamina": 5,
+    "fatigue": -5,
+    "desc": "Black Grass\nEat to recover some\nStamina and Fatigue."
+  },
+  "white_grass": {
+    "id": "white_grass",
+    "name": "White Grass",
+    "type": "crop",
+    "icon_id": 473,
+    "price": 150,
+    "stamina": 10,
+    "fatigue": -10,
+    "desc": "White Grass\nEat to recover some\nStamina and Fatigue."
+  },
+  "queen_of_the_night": {
+    "id": "queen_of_the_night",
+    "name": "Queen of the Night",
+    "type": "food",
+    "icon_id": 58,
+    "price": 0,
+    "stamina": 0,
+    "fatigue": 0,
+    "desc": "Queen of the Night\nBlooms on Summer nights. \nBrings good luck."
+  },
+  "bodigizer": {
+    "id": "bodigizer",
+    "name": "Bodigizer",
+    "type": "food",
+    "icon_id": 349,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -1,
+    "desc": "Bodigizer\nHelps recuperate Stamina."
+  },
+  "bodigizer_xl": {
+    "id": "bodigizer_xl",
+    "name": "Bodigizer XL",
+    "type": "food",
+    "icon_id": 350,
+    "price": 0,
+    "stamina": 100,
+    "fatigue": -1,
+    "desc": "Bodigizer XL\nHelps recuperate \nlots of Stamina."
+  },
+  "turbojolt": {
+    "id": "turbojolt",
+    "name": "Turbojolt",
+    "type": "food",
+    "icon_id": 146,
+    "price": 0,
+    "stamina": 0,
+    "fatigue": -20,
+    "desc": "Turbojolt\nHelps recuperate Fatigue."
+  },
+  "turbojolt_xl": {
+    "id": "turbojolt_xl",
+    "name": "Turbojolt XL",
+    "type": "food",
+    "icon_id": 147,
+    "price": 0,
+    "stamina": 0,
+    "fatigue": -50,
+    "desc": "Turbojolt XL\nHelps recuperate \nlots of Fatigue."
+  },
+  "wine": {
+    "id": "wine",
+    "name": "Wine",
+    "type": "food",
+    "icon_id": 475,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": -5,
+    "desc": "Wine\nMade with Grapes from the \nwinery or the mountain."
+  },
+  "grape_juice": {
+    "id": "grape_juice",
+    "name": "Grape Juice",
+    "type": "food",
+    "icon_id": 221,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -5,
+    "desc": "Grape Juice\nMade with Grapes from the \nwinery or the mountain."
+  },
+  "rice_ball": {
+    "id": "rice_ball",
+    "name": "Rice Ball",
+    "type": "food",
+    "icon_id": 380,
+    "price": 0,
+    "stamina": 2,
+    "fatigue": -1,
+    "desc": "Rice Ball\nMay be eaten as is,\nor used for cooking."
+  },
+  "bread": {
+    "id": "bread",
+    "name": "Bread",
+    "type": "food",
+    "icon_id": 78,
+    "price": 0,
+    "stamina": 2,
+    "fatigue": -1,
+    "desc": "Bread\nMay be eaten as is,\nor used for cooking."
+  },
+  "oil": {
+    "id": "oil",
+    "name": "Oil",
+    "type": "food",
+    "icon_id": 315,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 1,
+    "desc": "Oil\nMay be eaten as is,\nor used for cooking."
+  },
+  "flower": {
+    "id": "flower",
+    "name": "Flower",
+    "type": "food",
+    "icon_id": 163,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 1,
+    "desc": "Flower\nMay be eaten as is,\nor used for cooking."
+  },
+  "curry_powder": {
+    "id": "curry_powder",
+    "name": "Curry Powder",
+    "type": "food",
+    "icon_id": 118,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 1,
+    "desc": "Curry Powder\nMay be eaten as is,\nor used for cooking."
+  },
+  "muffin_mix": {
+    "id": "muffin_mix",
+    "name": "Muffin Mix",
+    "type": "food",
+    "icon_id": 122,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 1,
+    "desc": "Muffin Mix\nMay be eaten as is,\nor used for cooking."
+  },
+  "chocolate": {
+    "id": "chocolate",
+    "name": "Chocolate",
+    "type": "crop",
+    "icon_id": 102,
+    "price": 100,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "Chocolate\nMay be eaten as is,\nor used for cooking."
+  },
+  "relax_tea_leaves": {
+    "id": "relax_tea_leaves",
+    "name": "Relax Tea Leaves",
+    "type": "crop",
+    "icon_id": 379,
+    "price": 1000,
+    "stamina": 2,
+    "fatigue": -3,
+    "desc": "Relaxation Tea Leaves\nPresent from the Harvest\nSprite's Tea Party."
+  },
+  "sugdw_apple": {
+    "id": "sugdw_apple",
+    "name": "SUGDW Apple",
+    "type": "crop",
+    "icon_id": 435,
+    "price": 50,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "SUGDW Apple\nFull name: Super Ultra Great\nDelicious Wonderful Apple."
+  },
+  "hmsgb_apple": {
+    "id": "hmsgb_apple",
+    "name": "HMSGB Apple",
+    "type": "crop",
+    "icon_id": 233,
+    "price": 50,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "HMSGB Apple\nStands for Hyper-Miracle \nSweet-Gorgeous-Beautiful."
+  },
+  "aepfe_apple": {
+    "id": "aepfe_apple",
+    "name": "AEPFE Apple",
+    "type": "crop",
+    "icon_id": 1,
+    "price": 50,
+    "stamina": 2,
+    "fatigue": -2,
+    "desc": "AEPFE Apple\nStands for Angelic-Eternal-\nPure-Fresh-Elegant."
+  },
+  "buckwheat_flour": {
+    "id": "buckwheat_flour",
+    "name": "Buckwheat Flour",
+    "type": "food",
+    "icon_id": 81,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 1,
+    "desc": "Buckwheat Flour\nMay be eaten as is,\nor used for cooking."
+  },
+  "wild_grape_juice": {
+    "id": "wild_grape_juice",
+    "name": "Wild Grape Juice",
+    "type": "food",
+    "icon_id": 214,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": -40,
+    "desc": "A wine made with \nWild Grapes."
+  },
+  "salad": {
+    "id": "salad",
+    "name": "Salad",
+    "type": "food",
+    "icon_id": 396,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -5,
+    "desc": "Salad\nMade with fresh vegetables.\nTo eat or use as a gift."
+  },
+  "curry_rice": {
+    "id": "curry_rice",
+    "name": "Curry Rice",
+    "type": "food",
+    "icon_id": 115,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "Curry Rice\nCurry eaten with Rice.\nTo eat or use as a gift."
+  },
+  "stew": {
+    "id": "stew",
+    "name": "Stew",
+    "type": "food",
+    "icon_id": 427,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "Stew\nStewed vegetables.\nTo eat or use as a gift."
+  },
+  "miso_soup": {
+    "id": "miso_soup",
+    "name": "Miso Soup",
+    "type": "food",
+    "icon_id": 298,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -3,
+    "desc": "Miso Soup\nA delicious soup.\nTo drink or use as a gift."
+  },
+  "stir_fry": {
+    "id": "stir_fry",
+    "name": "Stir Fry",
+    "type": "food",
+    "icon_id": 206,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -1,
+    "desc": "Stir Fry\nHealthy veggy stir fry.\nTo eat or use as a gift."
+  },
+  "fried_rice": {
+    "id": "fried_rice",
+    "name": "Fried Rice",
+    "type": "food",
+    "icon_id": 388,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -1,
+    "desc": "Fried Rice\nA yummy rice dish.\nTo eat or use as a gift."
+  },
+  "savory_pancake": {
+    "id": "savory_pancake",
+    "name": "Savory Pancake",
+    "type": "food",
+    "icon_id": 316,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -1,
+    "desc": "Savory Pancake\nMade with flour and veggies.\nTo eat or use as a gift."
+  },
+  "sandwich": {
+    "id": "sandwich",
+    "name": "Sandwich",
+    "type": "food",
+    "icon_id": 398,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -5,
+    "desc": "Sandwich\nAn old favorite.\nTo eat or use as a gift."
+  },
+  "fruit_juice": {
+    "id": "fruit_juice",
+    "name": "Fruit Juice",
+    "type": "food",
+    "icon_id": 202,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -15,
+    "desc": "Fruit Juice\nA drink made with fruits.\nTo drink or use as a gift."
+  },
+  "vegetable_juice": {
+    "id": "vegetable_juice",
+    "name": "Vegetable Juice",
+    "type": "food",
+    "icon_id": 459,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -20,
+    "desc": "Vegetable Juice\nA drink made with veggies.\nTo drink or use as a gift."
+  },
+  "mixed_juice": {
+    "id": "mixed_juice",
+    "name": "Mixed Juice",
+    "type": "food",
+    "icon_id": 300,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -30,
+    "desc": "Mixed Juice\nA drink made with fruits.\nTo drink or use as a gift."
+  },
+  "fruit_latte": {
+    "id": "fruit_latte",
+    "name": "Fruit Latte",
+    "type": "food",
+    "icon_id": 203,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -15,
+    "desc": "Fruit Latte\nMade with fruits and Milk.\nTo eat or use as a gift."
+  },
+  "vegetable_latte": {
+    "id": "vegetable_latte",
+    "name": "Vegetable Latte",
+    "type": "food",
+    "icon_id": 460,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -20,
+    "desc": "Vegetable Latte\nA drink made with  \nvegetables and Milk."
+  },
+  "mixed_latte": {
+    "id": "mixed_latte",
+    "name": "Mixed Latte",
+    "type": "food",
+    "icon_id": 301,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -20,
+    "desc": "Mixed Latte\nA drink made with fruit, \nvegetables and Milk."
+  },
+  "strawberry_milk": {
+    "id": "strawberry_milk",
+    "name": "Strawberry Milk",
+    "type": "food",
+    "icon_id": 432,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -15,
+    "desc": "A drink made with\nStrawberries and Milk.\nTo drink or use as a gift."
+  },
+  "strawberry_jam": {
+    "id": "strawberry_jam",
+    "name": "Strawberry Jam",
+    "type": "food",
+    "icon_id": 431,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -5,
+    "desc": "Strawberry Jam\nJam made with Strawberries.\nTo eat or use as a gift."
+  },
+  "tomato_juice": {
+    "id": "tomato_juice",
+    "name": "Tomato Juice",
+    "type": "food",
+    "icon_id": 449,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -20,
+    "desc": "Tomato Juice\nA juice made from Tomatoes.\nTo drink or use as a gift."
+  },
+  "pickled_turnip": {
+    "id": "pickled_turnip",
+    "name": "Pickled Turnip",
+    "type": "food",
+    "icon_id": 333,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -4,
+    "desc": "Pickled Turnip\nA Turnip dish.\nTo eat or use as a gift."
+  },
+  "french_fries": {
+    "id": "french_fries",
+    "name": "French Fries",
+    "type": "food",
+    "icon_id": 205,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "French Fries\nEveryone's favorite.\nTo eat or use as a gift."
+  },
+  "pickles": {
+    "id": "pickles",
+    "name": "Pickles",
+    "type": "food",
+    "icon_id": 332,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -7,
+    "desc": "Pickles\nA Pickled Cucumber.\nTo eat or use as a gift."
+  },
+  "ketchup": {
+    "id": "ketchup",
+    "name": "Ketchup",
+    "type": "food",
+    "icon_id": 264,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 0,
+    "desc": "Ketchup\nMade with fresh Tomatoes.\nTo eat or use as a gift."
+  },
+  "popcorn": {
+    "id": "popcorn",
+    "name": "Popcorn",
+    "type": "food",
+    "icon_id": 343,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -1,
+    "desc": "Popcorn\nMade with fresh Corn.\nTo eat or use as a gift."
+  },
+  "corn_flakes": {
+    "id": "corn_flakes",
+    "name": "Corn Flakes",
+    "type": "food",
+    "icon_id": 110,
+    "price": 0,
+    "stamina": 10,
+    "fatigue": -2,
+    "desc": "Corn Flakes\nGreat in the morning.\nTo eat or use as a gift."
+  },
+  "baked_corn": {
+    "id": "baked_corn",
+    "name": "Baked Corn",
+    "type": "food",
+    "icon_id": 384,
+    "price": 0,
+    "stamina": 7,
+    "fatigue": -1,
+    "desc": "Baked Corn\nMade with fresh Corn.\nTo eat or use as a gift."
+  },
+  "pineapple_juice": {
+    "id": "pineapple_juice",
+    "name": "Pineapple Juice",
+    "type": "food",
+    "icon_id": 359,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -15,
+    "desc": "Pineapple Juice\nFreshly squeezed Pinapple.\nTo drink or use as a gift."
+  },
+  "pumpkin_pudding": {
+    "id": "pumpkin_pudding",
+    "name": "Pumpkin Pudding",
+    "type": "food",
+    "icon_id": 355,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -10,
+    "desc": "Pumpkin Pudding\nA delicious dessert.\nTo eat or use as a gift."
+  },
+  "pumpkin_stew": {
+    "id": "pumpkin_stew",
+    "name": "Pumpkin Stew",
+    "type": "food",
+    "icon_id": 70,
+    "price": 0,
+    "stamina": 8,
+    "fatigue": -1,
+    "desc": "Pumpkin Stew\nSavory Pumpkin dish.\nTo eat or use as a gift."
+  },
+  "happy_eggplant": {
+    "id": "happy_eggplant",
+    "name": "Happy Eggplant",
+    "type": "food",
+    "icon_id": 133,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "Happy Eggplant\nUsing Eggplant and Miso.\nTo eat or use as a gift."
+  },
+  "sweet_potatoes": {
+    "id": "sweet_potatoes",
+    "name": "Sweet Potatoes",
+    "type": "food",
+    "icon_id": 441,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -5,
+    "desc": "Sweet Potatoes\nSweet and yummy.\nTo eat or use as a gift."
+  },
+  "baked_sweet_potato": {
+    "id": "baked_sweet_potato",
+    "name": "Baked Sweet Potato",
+    "type": "food",
+    "icon_id": 387,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -5,
+    "desc": "Baked Sweet Potato\nSweet and delicious.\nTo eat or use as a gift."
+  },
+  "greens": {
+    "id": "greens",
+    "name": "Greens",
+    "type": "food",
+    "icon_id": 314,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -1,
+    "desc": "Greens\nHealthy and delicious.\nTo eat or use as a gift."
+  },
+  "scrambled_eggs": {
+    "id": "scrambled_eggs",
+    "name": "Scrambled Eggs",
+    "type": "food",
+    "icon_id": 385,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -3,
+    "desc": "Scrambled Eggs\nMade with fresh Eggs.\nTo eat or use as a gift."
+  },
+  "omelet": {
+    "id": "omelet",
+    "name": "Omelet",
+    "type": "food",
+    "icon_id": 317,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -4,
+    "desc": "Omelet\nMade with fresh Eggs.\nTo eat or use as a gift."
+  },
+  "omelet_rice": {
+    "id": "omelet_rice",
+    "name": "Omelet Rice",
+    "type": "food",
+    "icon_id": 318,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -4,
+    "desc": "Omelet Rice\nMade with fresh Eggs.\nTo eat or use as a gift."
+  },
+  "boiled_egg": {
+    "id": "boiled_egg",
+    "name": "Boiled Egg",
+    "type": "food",
+    "icon_id": 68,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -2,
+    "desc": "Boiled Egg\nMade with a fresh Egg.\nTo eat or use as a gift."
+  },
+  "hot_milk": {
+    "id": "hot_milk",
+    "name": "Hot Milk",
+    "type": "food",
+    "icon_id": 244,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -10,
+    "desc": "Hot Milk\nMade with fresh Milk.\nTo eat or use as a gift."
+  },
+  "butter": {
+    "id": "butter",
+    "name": "Butter",
+    "type": "food",
+    "icon_id": 82,
+    "price": 0,
+    "stamina": 1,
+    "fatigue": 0,
+    "desc": "Butter\nMade with fresh Milk.\nTo eat or use as a gift."
+  },
+  "cheese_cake": {
+    "id": "cheese_cake",
+    "name": "Cheese Cake",
+    "type": "food",
+    "icon_id": 98,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -5,
+    "desc": "Cheese Cake\nMade with fresh Cheese.\nTo eat or use as a gift."
+  },
+  "cheese_fondue": {
+    "id": "cheese_fondue",
+    "name": "Cheese Fondue",
+    "type": "food",
+    "icon_id": 99,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -3,
+    "desc": "Cheese Fondue\nMade with fresh Cheese.\nTo eat or use as a gift."
+  },
+  "apple_pie": {
+    "id": "apple_pie",
+    "name": "Apple Pie",
+    "type": "food",
+    "icon_id": 11,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -8,
+    "desc": "Apple Pie\nA traditional dessert.\nTo eat or use as a gift."
+  },
+  "apple_jam": {
+    "id": "apple_jam",
+    "name": "Apple Jam",
+    "type": "food",
+    "icon_id": 10,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -5,
+    "desc": "Apple Jam\nMade with fresh Apples.\nTo eat or use as a gift."
+  },
+  "apple_souffl": {
+    "id": "apple_souffl",
+    "name": "Apple Souffl?",
+    "type": "food",
+    "icon_id": 383,
+    "price": 0,
+    "stamina": 8,
+    "fatigue": -2,
+    "desc": "Apple Souffl?\nMade with fresh Apples.\nTo eat or use as a gift."
+  },
+  "mushroom_rice": {
+    "id": "mushroom_rice",
+    "name": "Mushroom Rice",
+    "type": "food",
+    "icon_id": 308,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -1,
+    "desc": "Mushroom Rice\nMushroom-mixed Rice.\nTo eat or use as a gift."
+  },
+  "bamboo_rice": {
+    "id": "bamboo_rice",
+    "name": "Bamboo Rice",
+    "type": "food",
+    "icon_id": 442,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -1,
+    "desc": "Bamboo Rice\nBamboo Shoots-mixed Rice.\nTo eat or use as a gift."
+  },
+  "truffle_rice": {
+    "id": "truffle_rice",
+    "name": "Truffle Rice",
+    "type": "food",
+    "icon_id": 283,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -1,
+    "desc": "Truffle Rice\nTruffle-mixed Rice.\nTo eat or use as a gift."
+  },
+  "sushi": {
+    "id": "sushi",
+    "name": "Sushi",
+    "type": "food",
+    "icon_id": 438,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -1,
+    "desc": "Sushi\nMade with Sashimi, Rice,\nand Vinegar."
+  },
+  "jam_bun": {
+    "id": "jam_bun",
+    "name": "Jam Bun",
+    "type": "food",
+    "icon_id": 260,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -5,
+    "desc": "Jam Bun\nMade with Jam and Bread.\nTo eat or use as a gift."
+  },
+  "dinner_role": {
+    "id": "dinner_role",
+    "name": "Dinner Role",
+    "type": "food",
+    "icon_id": 83,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -2,
+    "desc": "Dinner Role\nMade with Bread and Butter.\nTo eat or use as a gift."
+  },
+  "raisin_bread": {
+    "id": "raisin_bread",
+    "name": "Raisin Bread",
+    "type": "food",
+    "icon_id": 212,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -4,
+    "desc": "Raisin Bread\nMade with Wild Grapes.\nTo eat or use as a gift."
+  },
+  "grape_jam": {
+    "id": "grape_jam",
+    "name": "Grape Jam",
+    "type": "food",
+    "icon_id": 213,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -5,
+    "desc": "Grape Jam\nMade with Wild Grapes.\nTo eat or use as a gift."
+  },
+  "curry_bread": {
+    "id": "curry_bread",
+    "name": "Curry Bread",
+    "type": "food",
+    "icon_id": 116,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "Curry Bread\nMade with Curry and Bread.\nTo eat or use as a gift."
+  },
+  "sashimi": {
+    "id": "sashimi",
+    "name": "Sashimi",
+    "type": "food",
+    "icon_id": 399,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -3,
+    "desc": "Sashimi\nThinly sliced raw fish.\nTo eat or use as a gift."
+  },
+  "grilled_fish": {
+    "id": "grilled_fish",
+    "name": "Grilled Fish",
+    "type": "food",
+    "icon_id": 220,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -1,
+    "desc": "Grilled Fish\nMade with fresh fish.\nTo eat or use as a gift."
+  },
+  "chirashi_sushi": {
+    "id": "chirashi_sushi",
+    "name": "Chirashi Sushi",
+    "type": "food",
+    "icon_id": 101,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -1,
+    "desc": "Sashimi and other goodies\non top of Rice.\nTo eat or use as a gift."
+  },
+  "pizza": {
+    "id": "pizza",
+    "name": "Pizza",
+    "type": "food",
+    "icon_id": 341,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -1,
+    "desc": "Pizza\nSavory Italian Pizza.\nTo eat or use as a gift."
+  },
+  "noodles": {
+    "id": "noodles",
+    "name": "Noodles",
+    "type": "food",
+    "icon_id": 312,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -3,
+    "desc": "Noodles\nMade with Flour.\nTo eat or use as a gift."
+  },
+  "curry_noodles": {
+    "id": "curry_noodles",
+    "name": "Curry Noodles",
+    "type": "food",
+    "icon_id": 117,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -3,
+    "desc": "Curry Noodles\nMade with Curry and Noodles.\nTo eat or use as a gift."
+  },
+  "tempura_noodles": {
+    "id": "tempura_noodles",
+    "name": "Tempura Noodles",
+    "type": "food",
+    "icon_id": 445,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -3,
+    "desc": "Tempura Noodles\nMade with Noodles.\nTo eat or use as a gift."
+  },
+  "fried_noodles": {
+    "id": "fried_noodles",
+    "name": "Fried Noodles",
+    "type": "food",
+    "icon_id": 386,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -2,
+    "desc": "Fried Noodles\nMade with Noodles.\nTo eat or use as a gift."
+  },
+  "buckwheat_noodles": {
+    "id": "buckwheat_noodles",
+    "name": "Buckwheat Noodles",
+    "type": "food",
+    "icon_id": 492,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -3,
+    "desc": "Buckwheat Noodles\nNoodles made with \nBuckwheat flour."
+  },
+  "noodles_w_tempura": {
+    "id": "noodles_w_tempura",
+    "name": "Noodles w/ Tempura",
+    "type": "food",
+    "icon_id": 446,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -3,
+    "desc": "Tempura Buckwheat Noodles\nMade with Tempura.\nTo eat or use as a gift."
+  },
+  "fried_noodles_2": {
+    "id": "fried_noodles_2",
+    "name": "Fried Noodles",
+    "type": "food",
+    "icon_id": 391,
+    "price": 0,
+    "stamina": 60,
+    "fatigue": -2,
+    "desc": "Fried Noodles\nMade with Noodles.\nTo eat or use as a gift."
+  },
+  "buckwheat_chips": {
+    "id": "buckwheat_chips",
+    "name": "Buckwheat Chips",
+    "type": "food",
+    "icon_id": 421,
+    "price": 0,
+    "stamina": 15,
+    "fatigue": -2,
+    "desc": "Buckwheat Chips\nMade with Buckwheat Flour.\nTo eat or use as a gift."
+  },
+  "cookies": {
+    "id": "cookies",
+    "name": "Cookies",
+    "type": "food",
+    "icon_id": 107,
+    "price": 0,
+    "stamina": 15,
+    "fatigue": -5,
+    "desc": "Cookies\nA delicious treat.\nTo eat or use as a gift."
+  },
+  "chocolate_cookies": {
+    "id": "chocolate_cookies",
+    "name": "Chocolate Cookies",
+    "type": "food",
+    "icon_id": 104,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -5,
+    "desc": "Chocolate Cookies\nA delicious treat.\nTo eat or use as a gift."
+  },
+  "tempura": {
+    "id": "tempura",
+    "name": "Tempura",
+    "type": "food",
+    "icon_id": 443,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -2,
+    "desc": "Tempura\nDeep-fried.\nTo eat or use as a gift."
+  },
+  "ice_cream": {
+    "id": "ice_cream",
+    "name": "Ice Cream",
+    "type": "food",
+    "icon_id": 248,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -20,
+    "desc": "Ice Cream\nCold and sweet.\nTo eat or use as a gift."
+  },
+  "cake": {
+    "id": "cake",
+    "name": "Cake",
+    "type": "food",
+    "icon_id": 86,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -8,
+    "desc": "Cake\nA sweet treat.\nTo eat or use as a gift."
+  },
+  "chocolate_cake": {
+    "id": "chocolate_cake",
+    "name": "Chocolate Cake",
+    "type": "food",
+    "icon_id": 103,
+    "price": 0,
+    "stamina": 70,
+    "fatigue": -8,
+    "desc": "Chocolate Cake\nA delicious treat.\nTo eat or use as a gift."
+  },
+  "relaxation_tea": {
+    "id": "relaxation_tea",
+    "name": "Relaxation Tea",
+    "type": "food",
+    "icon_id": 378,
+    "price": 0,
+    "stamina": 50,
+    "fatigue": -50,
+    "desc": "Relaxation Tea \nAn English Tea.\nTo drink or use as a gift."
+  },
+  "toast": {
+    "id": "toast",
+    "name": "Toast",
+    "type": "food",
+    "icon_id": 447,
+    "price": 0,
+    "stamina": 7,
+    "fatigue": -1,
+    "desc": "Toast\nToasted Bread.\nTo eat or use as a gift."
+  },
+  "french_toast": {
+    "id": "french_toast",
+    "name": "French Toast",
+    "type": "food",
+    "icon_id": 168,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "French Toast\nMade with fresh Bread.\nTo eat or use as a gift."
+  },
+  "pudding": {
+    "id": "pudding",
+    "name": "Pudding",
+    "type": "food",
+    "icon_id": 353,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -8,
+    "desc": "Pudding\nA delicious dessert.\nTo eat or use as a gift."
+  },
+  "mountain_stew": {
+    "id": "mountain_stew",
+    "name": "Mountain Stew",
+    "type": "food",
+    "icon_id": 100,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -1,
+    "desc": "Mountain Stew\nA very healthy dish.\nTo eat or use as a gift."
+  },
+  "moon_dumplings": {
+    "id": "moon_dumplings",
+    "name": "Moon Dumplings",
+    "type": "food",
+    "icon_id": 119,
+    "price": 0,
+    "stamina": 40,
+    "fatigue": -3,
+    "desc": "Moon Dumplings\nRoasted veggies on a stick.\nTo eat or use as a gift."
+  },
+  "rice_cake": {
+    "id": "rice_cake",
+    "name": "Rice Cake",
+    "type": "food",
+    "icon_id": 381,
+    "price": 0,
+    "stamina": 2,
+    "fatigue": -1,
+    "desc": "Rice Cake\nEaten on New Year’s day.\nTo eat or use as a gift."
+  },
+  "roasted_rice_cake": {
+    "id": "roasted_rice_cake",
+    "name": "Roasted Rice Cake",
+    "type": "food",
+    "icon_id": 390,
+    "price": 0,
+    "stamina": 10,
+    "fatigue": -2,
+    "desc": "Roasted Rice Cake\nMade with Rice Cakes.\nTo eat or use as a gift."
+  },
+  "elli_leaves": {
+    "id": "elli_leaves",
+    "name": "Elli Leaves",
+    "type": "food",
+    "icon_id": 138,
+    "price": 0,
+    "stamina": 100,
+    "fatigue": -50,
+    "desc": "Elli Leaves\nRecover Stamina and Fatigue.\nTo eat or use as a gift."
+  },
+  "failed_dish": {
+    "id": "failed_dish",
+    "name": "Failed Dish",
+    "type": "food",
+    "icon_id": 140,
+    "price": 0,
+    "stamina": -10,
+    "fatigue": 10,
+    "desc": "Failure\nToo bad the recipe didn't\nwork out..."
+  },
+  "failed_drink": {
+    "id": "failed_drink",
+    "name": "Failed Drink",
+    "type": "food",
+    "icon_id": 143,
+    "price": 0,
+    "stamina": -10,
+    "fatigue": 10,
+    "desc": "Failure\nToo bad the recipe didn't\nwork out..."
+  },
+  "failed_pot_dish": {
+    "id": "failed_pot_dish",
+    "name": "Failed Pot Dish",
+    "type": "food",
+    "icon_id": 145,
+    "price": 0,
+    "stamina": -10,
+    "fatigue": 10,
+    "desc": "Failure\nToo bad the recipe didn't\nwork out..."
+  },
+  "failed_dessert": {
+    "id": "failed_dessert",
+    "name": "Failed Dessert",
+    "type": "food",
+    "icon_id": 142,
+    "price": 0,
+    "stamina": -10,
+    "fatigue": 10,
+    "desc": "Failure\nToo bad the recipe didn't\nwork out..."
+  },
+  "failed_bread": {
+    "id": "failed_bread",
+    "name": "Failed Bread",
+    "type": "food",
+    "icon_id": 141,
+    "price": 0,
+    "stamina": -10,
+    "fatigue": 10,
+    "desc": "Failure\nToo bad the recipe didn't\nwork out..."
+  },
+  "failed_noodles": {
+    "id": "failed_noodles",
+    "name": "Failed Noodles",
+    "type": "food",
+    "icon_id": 144,
+    "price": 0,
+    "stamina": -10,
+    "fatigue": 10,
+    "desc": "Failure\nToo bad the recipe didn't\nwork out..."
+  },
+  "small_fish": {
+    "id": "small_fish",
+    "name": "Small Fish",
+    "type": "crop",
+    "icon_id": 159,
+    "price": 50,
+    "stamina": 2,
+    "fatigue": -1,
+    "desc": "Small Fish\nCaught in ocean or river.\nCan be eaten or shipped."
+  },
+  "medium_fish": {
+    "id": "medium_fish",
+    "name": "Medium Fish",
+    "type": "crop",
+    "icon_id": 158,
+    "price": 120,
+    "stamina": 3,
+    "fatigue": -1,
+    "desc": "Medium Fish\nCaught in ocean or river.\nCan be eaten or shipped."
+  },
+  "large_fish": {
+    "id": "large_fish",
+    "name": "Large Fish",
+    "type": "crop",
+    "icon_id": 157,
+    "price": 200,
+    "stamina": 4,
+    "fatigue": -1,
+    "desc": "Large Fish\nCaught in ocean or river.\nCan be eaten or shipped."
+  },
+  "toasted_rice_ball": {
+    "id": "toasted_rice_ball",
+    "name": "Toasted Rice Ball",
+    "type": "food",
+    "icon_id": 389,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -1,
+    "desc": "Toasted Rice Ball\nMade with Rice.\nTo eat or use as a gift."
+  },
+  "tempura_rice": {
+    "id": "tempura_rice",
+    "name": "Tempura Rice",
+    "type": "food",
+    "icon_id": 444,
+    "price": 0,
+    "stamina": 30,
+    "fatigue": -2,
+    "desc": "Tempura Rice\nTempura with Rice.\nTo eat or use as a gift."
+  },
+  "egg_over_rice": {
+    "id": "egg_over_rice",
+    "name": "Egg Over Rice",
+    "type": "food",
+    "icon_id": 135,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -1,
+    "desc": "Egg Over Rice\nMade with Eggs and Rice.\nTo eat or use as a gift."
+  },
+  "rice_gruel": {
+    "id": "rice_gruel",
+    "name": "Rice Gruel",
+    "type": "food",
+    "icon_id": 382,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -3,
+    "desc": "Rice Gruel\nA soft Rice soup.\nTo eat or use as a gift."
+  },
+  "pancakes": {
+    "id": "pancakes",
+    "name": "Pancakes",
+    "type": "food",
+    "icon_id": 243,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -3,
+    "desc": "Pancakes\nMade with Flour.\nTo eat or use as a gift."
+  },
+  "fish_sticks": {
+    "id": "fish_sticks",
+    "name": "Fish Sticks",
+    "type": "food",
+    "icon_id": 69,
+    "price": 0,
+    "stamina": 5,
+    "fatigue": -1,
+    "desc": "Fish Sticks\nMade with Fish.\nTo eat or use as a gift."
+  },
+  "candied_potato": {
+    "id": "candied_potato",
+    "name": "Candied Potato",
+    "type": "food",
+    "icon_id": 88,
+    "price": 0,
+    "stamina": 8,
+    "fatigue": -1,
+    "desc": "Candied Potato\nPotato with sweet glaze.\nTo eat or use as a gift."
+  },
+  "potato_pancakes": {
+    "id": "potato_pancakes",
+    "name": "Potato Pancakes",
+    "type": "food",
+    "icon_id": 112,
+    "price": 0,
+    "stamina": 20,
+    "fatigue": -2,
+    "desc": "Potato Pancakes\nMade with Potatoes.\nTo eat or use as a gift."
+  },
+  "moon_drop_grass": {
+    "id": "moon_drop_grass",
+    "name": "Moon Drop Grass",
+    "type": "flower",
+    "icon_id": 303,
+    "price": 0,
+    "desc": "Moon Drop Grass\nFlowers in Spring.\nCannot be shipped."
+  },
+  "pink_cat_grass": {
+    "id": "pink_cat_grass",
+    "name": "Pink Cat Grass",
+    "type": "flower",
+    "icon_id": 337,
+    "price": 0,
+    "desc": "Pink Cat Grass\nFlowers in Summer.\nCannot be shipped."
+  },
+  "blue_magic_grass": {
+    "id": "blue_magic_grass",
+    "name": "Blue Magic Grass",
+    "type": "flower",
+    "icon_id": 272,
+    "price": 0,
+    "desc": "Blue Magic Grass\nFlowers in Fall.\nCannot be shipped."
+  },
+  "red_magic_grass": {
+    "id": "red_magic_grass",
+    "name": "Red Magic Grass",
+    "type": "flower",
+    "icon_id": 274,
+    "price": 200,
+    "desc": "Red Magic Grass\nFlowers in Fall.\nCannot be shipped."
+  },
+  "toy_flower": {
+    "id": "toy_flower",
+    "name": "Toy Flower",
+    "type": "flower",
+    "icon_id": 452,
+    "price": 0,
+    "desc": "Toy Flower\nFlowers in Spring.\nCannot be shipped."
+  },
+  "wool_s": {
+    "id": "wool_s",
+    "name": "Wool (S)",
+    "type": "article",
+    "icon_id": 488,
+    "price": 100,
+    "desc": "Wool (S)\nShorn from Sheep."
+  },
+  "wool_m": {
+    "id": "wool_m",
+    "name": "Wool (M)",
+    "type": "article",
+    "icon_id": 486,
+    "price": 400,
+    "desc": "Wool (M)\nShorn from Sheep."
+  },
+  "wool_l": {
+    "id": "wool_l",
+    "name": "Wool (L)",
+    "type": "article",
+    "icon_id": 485,
+    "price": 500,
+    "desc": "Wool (L)\nShorn from Sheep."
+  },
+  "wool_g": {
+    "id": "wool_g",
+    "name": "Wool (G)",
+    "type": "article",
+    "icon_id": 484,
+    "price": 600,
+    "desc": "Wool (G)\nShorn from Sheep."
+  },
+  "wool_p": {
+    "id": "wool_p",
+    "name": "Wool (P)",
+    "type": "article",
+    "icon_id": 487,
+    "price": 1000,
+    "desc": "Wool (P)\nShorn from Sheep."
+  },
+  "wool_x": {
+    "id": "wool_x",
+    "name": "Wool (P)",
+    "type": "article",
+    "icon_id": 489,
+    "price": 2000,
+    "desc": "Wool (P)\nShorn from Sheep."
+  },
+  "yarn_s": {
+    "id": "yarn_s",
+    "name": "Yarn (S)",
+    "type": "article",
+    "icon_id": 482,
+    "price": 300,
+    "desc": "Yarn (S)\nMade by putting Wool \nin a Yarn Maker."
+  },
+  "yarn_m": {
+    "id": "yarn_m",
+    "name": "Yarn (M)",
+    "type": "article",
+    "icon_id": 480,
+    "price": 700,
+    "desc": "Yarn (M)\nMade by putting Wool \nin a Yarn Maker."
+  },
+  "yarn_l": {
+    "id": "yarn_l",
+    "name": "Yarn (L)",
+    "type": "article",
+    "icon_id": 479,
+    "price": 800,
+    "desc": "Yarn (L)\nMade by putting Wool \nin a Yarn Maker."
+  },
+  "yarn_g": {
+    "id": "yarn_g",
+    "name": "Yarn (G)",
+    "type": "article",
+    "icon_id": 478,
+    "price": 1000,
+    "desc": "Yarn (G)\nMade by putting Wool \nin a Yarn Maker."
+  },
+  "yarn_p": {
+    "id": "yarn_p",
+    "name": "Yarn (P)",
+    "type": "article",
+    "icon_id": 481,
+    "price": 1500,
+    "desc": "Yarn (P)\nMade by putting Wool \nin a Yarn Maker."
+  },
+  "yarn_x": {
+    "id": "yarn_x",
+    "name": "Yarn (X)",
+    "type": "article",
+    "icon_id": 483,
+    "price": 4000,
+    "desc": "Yarn (X)\nMade by putting Wool \nin a Yarn Maker."
+  },
+  "junk_ore": {
+    "id": "junk_ore",
+    "name": "Junk Ore",
+    "type": "article",
+    "icon_id": 267,
+    "price": 1,
+    "desc": "Junk Ore\nFound in mines. Not very\nvaluable so it's cheap."
+  },
+  "copper": {
+    "id": "copper",
+    "name": "Copper",
+    "type": "article",
+    "icon_id": 108,
+    "price": 15,
+    "desc": "Copper\nFound in mines. Used to \nupgrade Tools."
+  },
+  "silver": {
+    "id": "silver",
+    "name": "Silver",
+    "type": "article",
+    "icon_id": 411,
+    "price": 20,
+    "desc": "Silver\nFound in mines. Used to \nupgrade Tools."
+  },
+  "gold": {
+    "id": "gold",
+    "name": "Gold",
+    "type": "article",
+    "icon_id": 209,
+    "price": 25,
+    "desc": "Gold\nFound in mines. Used to \nupgrade Tools."
+  },
+  "mystrile": {
+    "id": "mystrile",
+    "name": "Mystrile",
+    "type": "article",
+    "icon_id": 299,
+    "price": 40,
+    "desc": "Mystrile\nFound in mines. Used to \nupgrade Tools."
+  },
+  "orichalc": {
+    "id": "orichalc",
+    "name": "Orichalc",
+    "type": "article",
+    "icon_id": 326,
+    "price": 50,
+    "desc": "Orichalc\nFound in mines. Used to \nmake jewelry."
+  },
+  "adamantite": {
+    "id": "adamantite",
+    "name": "Adamantite",
+    "type": "article",
+    "icon_id": 0,
+    "price": 50,
+    "desc": "Adamantite\nFound in mines. Used to\ncreate Makers."
+  },
+  "moon_stone": {
+    "id": "moon_stone",
+    "name": "Moon Stone",
+    "type": "article",
+    "icon_id": 302,
+    "price": 55,
+    "desc": "Moon Stone\nFound in mines, and \nrelatively valuable."
+  },
+  "sand_rose": {
+    "id": "sand_rose",
+    "name": "Sand Rose",
+    "type": "article",
+    "icon_id": 397,
+    "price": 60,
+    "desc": "Sand Rose\nFound in mines, and \nrelatively valuable."
+  },
+  "pink_diamond": {
+    "id": "pink_diamond",
+    "name": "Pink Diamond",
+    "type": "article",
+    "icon_id": 336,
+    "price": 10000,
+    "desc": "Pink Diamond\nFound in mines. Very \nrare and valuable."
+  },
+  "alexandrite": {
+    "id": "alexandrite",
+    "name": "Alexandrite",
+    "type": "article",
+    "icon_id": 3,
+    "price": 10000,
+    "desc": "Alexandrite\nFound in mines. Very \nrare and valuable."
+  },
+  "mythic_stone": {
+    "id": "mythic_stone",
+    "name": "Mythic Stone",
+    "type": "article",
+    "icon_id": 395,
+    "price": 20000,
+    "desc": "Mythic Stone\nFound rarely in mines. \nUsed to upgrade Tools."
+  },
+  "diamond": {
+    "id": "diamond",
+    "name": "Diamond",
+    "type": "article",
+    "icon_id": 120,
+    "price": 100,
+    "desc": "Diamond\nFound in mines. \nRare and valuable."
+  },
+  "emerald": {
+    "id": "emerald",
+    "name": "Emerald",
+    "type": "article",
+    "icon_id": 137,
+    "price": 80,
+    "desc": "Emerald\nFound in mines. \nRare and valuable."
+  },
+  "ruby": {
+    "id": "ruby",
+    "name": "Ruby",
+    "type": "article",
+    "icon_id": 393,
+    "price": 75,
+    "desc": "Ruby\nFound in mines, and \nrelatively valuable."
+  },
+  "topaz": {
+    "id": "topaz",
+    "name": "Topaz",
+    "type": "article",
+    "icon_id": 451,
+    "price": 70,
+    "desc": "Ruby\nTopaz in mines, and \nrelatively valuable."
+  },
+  "peridot": {
+    "id": "peridot",
+    "name": "Peridot",
+    "type": "article",
+    "icon_id": 330,
+    "price": 68,
+    "desc": "Peridot\nFound in mines, and \nrelatively valuable."
+  },
+  "fluorite": {
+    "id": "fluorite",
+    "name": "Fluorite",
+    "type": "article",
+    "icon_id": 164,
+    "price": 65,
+    "desc": "Fluorite\nFound in mines, and \nrelatively valuable."
+  },
+  "agate": {
+    "id": "agate",
+    "name": "Agate",
+    "type": "article",
+    "icon_id": 2,
+    "price": 62,
+    "desc": "Agate\nFound in mines, and \nrelatively valuable."
+  },
+  "amethyst": {
+    "id": "amethyst",
+    "name": "Amethyst",
+    "type": "article",
+    "icon_id": 5,
+    "price": 60,
+    "desc": "Amethyst\nFound in mines, and \nrelatively valuable."
+  },
+  "harvest_goddess_jewel": {
+    "id": "harvest_goddess_jewel",
+    "name": "Harvest Goddess Jewel",
+    "type": "article",
+    "icon_id": 207,
+    "price": 0,
+    "desc": "Harvest Goddess Jewel\nFound in mines. Collect 9\nand see what happens."
+  },
+  "kappa_jewel": {
+    "id": "kappa_jewel",
+    "name": "Kappa Jewel",
+    "type": "article",
+    "icon_id": 261,
+    "price": 0,
+    "desc": "Kappa Jewel\nFound in mines. Collect 9\nand see what happens."
+  },
+  "jewel_of_truth": {
+    "id": "jewel_of_truth",
+    "name": "Jewel of Truth",
+    "type": "article",
+    "icon_id": 455,
+    "price": 0,
+    "desc": "Jewel of Truth\nCollect 9 and see what\nhappens."
+  },
+  "the_spring_sun": {
+    "id": "the_spring_sun",
+    "name": "The Spring Sun",
+    "type": "article",
+    "icon_id": 426,
+    "price": 0,
+    "desc": "Unused Item\nYou can cook it."
+  },
+  "the_summer_sun": {
+    "id": "the_summer_sun",
+    "name": "The Summer Sun",
+    "type": "article",
+    "icon_id": 436,
+    "price": 0,
+    "desc": "Unused Item\nYou can cook it."
+  },
+  "the_autumn_sun": {
+    "id": "the_autumn_sun",
+    "name": "The Autumn Sun",
+    "type": "article",
+    "icon_id": 12,
+    "price": 0,
+    "desc": "Unused Item\nYou can cook it."
+  },
+  "the_winter_sun": {
+    "id": "the_winter_sun",
+    "name": "The Winter Sun",
+    "type": "article",
+    "icon_id": 476,
+    "price": 0,
+    "desc": "Unused Item\nYou can cook it."
+  },
+  "bracelet": {
+    "id": "bracelet",
+    "name": "Bracelet",
+    "type": "article",
+    "icon_id": 75,
+    "price": 2000,
+    "desc": "Bracelet\nJewelry that the blacksmith\ncan make."
+  },
+  "necklace": {
+    "id": "necklace",
+    "name": "Necklace",
+    "type": "article",
+    "icon_id": 311,
+    "price": 2000,
+    "desc": "Necklace\nJewelry that the blacksmith\ncan make."
+  },
+  "earrings": {
+    "id": "earrings",
+    "name": "Earrings",
+    "type": "article",
+    "icon_id": 123,
+    "price": 2000,
+    "desc": "Earrings\nJewelry that the blacksmith\ncan make."
+  },
+  "broach": {
+    "id": "broach",
+    "name": "Broach",
+    "type": "article",
+    "icon_id": 79,
+    "price": 2000,
+    "desc": "Broach\nJewelry that the blacksmith\ncan make."
+  },
+  "weeds": {
+    "id": "weeds",
+    "name": "Weeds",
+    "type": "debris",
+    "icon_id": 471,
+    "price": 0,
+    "desc": "Weeds\nGrow in Spring and Fall.\nShould be removed."
+  },
+  "stones": {
+    "id": "stones",
+    "name": "Stones",
+    "type": "debris",
+    "icon_id": 428,
+    "price": 0,
+    "desc": "Stones\nCan be smashed with Hammer.\nor placed on tillable land."
+  },
+  "branches": {
+    "id": "branches",
+    "name": "Branches",
+    "type": "debris",
+    "icon_id": 76,
+    "price": 0,
+    "desc": "Branches\nMaterial for Lumber. Can be\nplaced on tillable land."
+  },
+  "lithograph": {
+    "id": "lithograph",
+    "name": "Lithograph",
+    "type": "article",
+    "icon_id": 270,
+    "price": 0,
+    "desc": "Recipe for French Fries\nIngredients: Potato, Oil\nUtensils: Frying Pan, Knife"
+  },
+  "message_in_a_bottle": {
+    "id": "message_in_a_bottle",
+    "name": "Message in a Bottle",
+    "type": "article",
+    "icon_id": 74,
+    "price": 0,
+    "desc": "Recipe for Ketchup\nTomato, Onion, Sugar, Salt,\nVinegar and Mixer."
+  },
+  "ball": {
+    "id": "ball",
+    "name": "Ball",
+    "type": "article",
+    "icon_id": 49,
+    "price": 0,
+    "desc": "Ball\nA dog toy."
+  },
+  "pirate_treasure": {
+    "id": "pirate_treasure",
+    "name": "Pirate Treasure",
+    "type": "article",
+    "icon_id": 340,
+    "price": 10000,
+    "desc": "Pirate Treasure\nVery valuable Pirate \nTreasure from long ago."
+  },
+  "fossil_of_fish": {
+    "id": "fossil_of_fish",
+    "name": "Fossil of Fish",
+    "type": "article",
+    "icon_id": 167,
+    "price": 5000,
+    "desc": "Fossil of Ancient Fish\nA very valuable fossil."
+  },
+  "empty_can": {
+    "id": "empty_can",
+    "name": "Empty Can",
+    "type": "article",
+    "icon_id": 87,
+    "price": 0,
+    "desc": "Empty Can\nGarbage."
+  },
+  "boots": {
+    "id": "boots",
+    "name": "Boots",
+    "type": "article",
+    "icon_id": 73,
+    "price": 0,
+    "desc": "Boots\nGarbage"
+  },
+  "fish_bones": {
+    "id": "fish_bones",
+    "name": "Fish Bones",
+    "type": "article",
+    "icon_id": 71,
+    "price": 0,
+    "desc": "Fish Bones\nGarbage"
+  },
+  "karens_wine": {
+    "id": "karens_wine",
+    "name": "Karen's Wine",
+    "type": "article",
+    "icon_id": 263,
+    "price": 0,
+    "desc": "Karen's Wine\nWine received from Karen.\nThe label has her name."
+  },
+  "popuris_mud_ball": {
+    "id": "popuris_mud_ball",
+    "name": "Popuri's Mud Ball",
+    "type": "article",
+    "icon_id": 345,
+    "price": 0,
+    "desc": "Popuri's Mud Ball\nA ball of mud made by \nPopuri."
+  },
+  "anns_music_box": {
+    "id": "anns_music_box",
+    "name": "Ann's Music Box",
+    "type": "article",
+    "icon_id": 360,
+    "price": 0,
+    "desc": "A Music Box received from \nAnn. It's broken, so it \nplays no music."
+  },
+  "marys_great_book": {
+    "id": "marys_great_book",
+    "name": "Mary's Great Book",
+    "type": "article",
+    "icon_id": 277,
+    "price": 0,
+    "desc": "Mary's Great Book\nA fabulous novel received\nfrom Mary."
+  },
+  "ellis_pressed_flower": {
+    "id": "ellis_pressed_flower",
+    "name": "Elli's Pressed Flwr",
+    "type": "flower",
+    "icon_id": 136,
+    "price": 0,
+    "desc": "Elli's Pressed Flower\nA pressed flower made by\nElli. Quite pretty."
+  },
+  "album_1": {
+    "id": "album_1",
+    "name": "Album 1",
+    "type": "article",
+    "icon_id": 361,
+    "price": 0,
+    "desc": "Album 1\nSpring song for SFC Map"
+  },
+  "album_2": {
+    "id": "album_2",
+    "name": "Album 2",
+    "type": "article",
+    "icon_id": 362,
+    "price": 0,
+    "desc": "Album 2\nSong for SFC Event"
+  },
+  "album_3": {
+    "id": "album_3",
+    "name": "Album 3",
+    "type": "article",
+    "icon_id": 363,
+    "price": 0,
+    "desc": "Album 3\nFall song for N64 Map"
+  },
+  "album_4": {
+    "id": "album_4",
+    "name": "Album 4",
+    "type": "article",
+    "icon_id": 364,
+    "price": 0,
+    "desc": "Album 4\nN64 opening song"
+  },
+  "album_5": {
+    "id": "album_5",
+    "name": "Album 5",
+    "type": "article",
+    "icon_id": 365,
+    "price": 0,
+    "desc": "Album 5\nPS girl opening song"
+  },
+  "album_6": {
+    "id": "album_6",
+    "name": "Album 6",
+    "type": "article",
+    "icon_id": 366,
+    "price": 0,
+    "desc": "Album 6\nPS girl love event song"
+  },
+  "album_7": {
+    "id": "album_7",
+    "name": "Album 7",
+    "type": "article",
+    "icon_id": 367,
+    "price": 0,
+    "desc": "Album 7\nSummer song for PS2 map"
+  },
+  "album_8": {
+    "id": "album_8",
+    "name": "Album 8",
+    "type": "article",
+    "icon_id": 368,
+    "price": 0,
+    "desc": "Album 8\nFall song for PS2 forest"
+  },
+  "album_9": {
+    "id": "album_9",
+    "name": "Album 9",
+    "type": "article",
+    "icon_id": 369,
+    "price": 0,
+    "desc": "Album 9\nGC farm Fall/Winter song"
+  },
+  "album_10": {
+    "id": "album_10",
+    "name": "Album 10",
+    "type": "article",
+    "icon_id": 370,
+    "price": 0,
+    "desc": "Album 10\nGC bar night song"
+  },
+  "album_11": {
+    "id": "album_11",
+    "name": "Album 11",
+    "type": "article",
+    "icon_id": 371,
+    "price": 0,
+    "desc": "Unused item\nReceived after 90 straight\nRock-Papers-Scissors wins."
+  },
+  "album_12": {
+    "id": "album_12",
+    "name": "Album 12",
+    "type": "article",
+    "icon_id": 372,
+    "price": 0,
+    "desc": "Unused item\nReceived after 80 straight\nRock-Papers-Scissors wins."
+  },
+  "album_13": {
+    "id": "album_13",
+    "name": "Album 13",
+    "type": "article",
+    "icon_id": 373,
+    "price": 0,
+    "desc": "Unused item\nReceived after 70 straight\nRock-Papers-Scissors wins."
+  },
+  "album_14": {
+    "id": "album_14",
+    "name": "Album 14",
+    "type": "article",
+    "icon_id": 374,
+    "price": 0,
+    "desc": "Unused item\nReceived after 60 straight\nRock-Papers-Scissors wins."
+  },
+  "album_15": {
+    "id": "album_15",
+    "name": "Album 15",
+    "type": "article",
+    "icon_id": 375,
+    "price": 0,
+    "desc": "Unused item\nReceived after 50 straight\nRock-Papers-Scissors wins."
+  },
+  "bandaid": {
+    "id": "bandaid",
+    "name": "Band-Aid",
+    "type": "article",
+    "icon_id": 52,
+    "price": 0,
+    "desc": "Band-Aid\nAlways a good idea to\nkeep one around!"
+  },
+  "book": {
+    "id": "book",
+    "name": "Book",
+    "type": "article",
+    "icon_id": 72,
+    "price": 0,
+    "desc": "Guess if the number is small\nor large. Win 100 times and\nget this book from H.G."
+  },
+  "perfume": {
+    "id": "perfume",
+    "name": "Perfume",
+    "type": "article",
+    "icon_id": 329,
+    "price": 0,
+    "desc": "Perfume\nThis elegant perfume is a \nperfect gift for women."
+  },
+  "photo": {
+    "id": "photo",
+    "name": "Photo",
+    "type": "article",
+    "icon_id": 331,
+    "price": 0,
+    "desc": "Photo\nA photo fallen next to \nCliff. A family picture?"
+  },
+  "plant_encyclopedia": {
+    "id": "plant_encyclopedia",
+    "name": "Plant Encyclopedia",
+    "type": "article",
+    "icon_id": 342,
+    "price": 0,
+    "desc": "Plant Encyclopedia\nThis book from the Library\ncontains every plant ever."
+  },
+  "invitation": {
+    "id": "invitation",
+    "name": "Invitation",
+    "type": "article",
+    "icon_id": 258,
+    "price": 0,
+    "desc": "Invitation\nAn invitation to the Harvest\nSprites' Tea party."
+  },
+  "dress": {
+    "id": "dress",
+    "name": "Dress",
+    "type": "article",
+    "icon_id": 121,
+    "price": 0,
+    "desc": "Dress\nSure to please girls, and\nwrapped in a pretty box."
+  },
+  "facial_pack": {
+    "id": "facial_pack",
+    "name": "Facial Pack",
+    "type": "article",
+    "icon_id": 139,
+    "price": 0,
+    "desc": "Facial Pack\nMakes skin silky smooth,\nbut looks silly when on."
+  },
+  "skin_lotion": {
+    "id": "skin_lotion",
+    "name": "Skin Lotion",
+    "type": "article",
+    "icon_id": 412,
+    "price": 0,
+    "desc": "Skin Lotion \nThis special lotion is great\nfor skin. Girls like it."
+  },
+  "sunblock": {
+    "id": "sunblock",
+    "name": "Sunblock",
+    "type": "article",
+    "icon_id": 437,
+    "price": 0,
+    "desc": "Sunblock\nHelps avoid sunburn in\nthe summertime."
+  },
+  "lumber": {
+    "id": "lumber",
+    "name": "Lumber",
+    "type": "article",
+    "icon_id": 278,
+    "price": 0,
+    "desc": "Lumber\nUse for construction, fire-\nwood, or Fences."
+  },
+  "golden_lumber": {
+    "id": "golden_lumber",
+    "name": "Golden Lumber",
+    "type": "article",
+    "icon_id": 210,
+    "price": 0,
+    "desc": "Golden Lumber\nCan be used to build Fences.\nWon't rot ever."
+  },
+  "animal_fodder": {
+    "id": "animal_fodder",
+    "name": "Animal Fodder",
+    "type": "article",
+    "icon_id": 166,
+    "price": 0,
+    "desc": "Animal Fodder\nFeed for Cows and Sheep.\nPlace in Feed Boxes."
+  },
+  "chicken_feed": {
+    "id": "chicken_feed",
+    "name": "Chicken Feed",
+    "type": "article",
+    "icon_id": 231,
+    "price": 0,
+    "desc": "Chicken Feed\nPlace in the Feed Bin in \nthe Chicken Coop."
+  },
+  "lottery": {
+    "id": "lottery",
+    "name": "Lottery",
+    "type": "article",
+    "icon_id": 271,
+    "price": 0,
+    "desc": "Certificate of Rock-Papers-\nScissors Mastery. Win after\n100 straight wins over H.G."
+  },
+  "frisbee": {
+    "id": "frisbee",
+    "name": "Frisbee",
+    "type": "article",
+    "icon_id": 201,
+    "price": 0,
+    "desc": "Frisbee\nUse to play with your Dog\non Mineral Beach."
+  },
+  "iron_sickle": {
+    "id": "iron_sickle",
+    "name": "Iron Sickle",
+    "type": "tool",
+    "icon_id": 403,
+    "price": 0,
+    "desc": "Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "copper_sickle": {
+    "id": "copper_sickle",
+    "name": "Copper Sickle",
+    "type": "tool",
+    "icon_id": 404,
+    "price": 0,
+    "desc": "Copper Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "silver_sickle": {
+    "id": "silver_sickle",
+    "name": "Silver Sickle",
+    "type": "tool",
+    "icon_id": 405,
+    "price": 0,
+    "desc": "Silver Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "gold_sickle": {
+    "id": "gold_sickle",
+    "name": "Gold Sickle",
+    "type": "tool",
+    "icon_id": 406,
+    "price": 0,
+    "desc": "Gold Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "mystrile_sickle": {
+    "id": "mystrile_sickle",
+    "name": "Mystrile Sickle",
+    "type": "tool",
+    "icon_id": 407,
+    "price": 0,
+    "desc": "Mystrile Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "cursed_sickle": {
+    "id": "cursed_sickle",
+    "name": "Cursed Sickle",
+    "type": "tool",
+    "icon_id": 409,
+    "price": 0,
+    "desc": "Cursed Sickle\nOnce equipped, go to church\nto remove it."
+  },
+  "blessed_sickle": {
+    "id": "blessed_sickle",
+    "name": "Blessed Sickle",
+    "type": "tool",
+    "icon_id": 408,
+    "price": 0,
+    "desc": "Blessed Sickle\nA Sickle whose curse has\nbeen removed!"
+  },
+  "mythic_sickle": {
+    "id": "mythic_sickle",
+    "name": "Mythic Sickle",
+    "type": "tool",
+    "icon_id": 410,
+    "price": 0,
+    "desc": "Mythic Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "iron_hoe": {
+    "id": "iron_hoe",
+    "name": "Iron Hoe",
+    "type": "tool",
+    "icon_id": 234,
+    "price": 0,
+    "desc": "Hoe\nTill earth, sown fields,\nor grass right after mown."
+  },
+  "copper_hoe": {
+    "id": "copper_hoe",
+    "name": "Copper Hoe",
+    "type": "tool",
+    "icon_id": 235,
+    "price": 0,
+    "desc": "Copper Hoe\nTill earth, sown fields,\nor grass right after mown."
+  },
+  "silver_hoe": {
+    "id": "silver_hoe",
+    "name": "Silver Hoe",
+    "type": "tool",
+    "icon_id": 236,
+    "price": 0,
+    "desc": "Silver Hoe\nTill earth, sown fields,\nor grass right after mown."
+  },
+  "gold_hoe": {
+    "id": "gold_hoe",
+    "name": "Gold Hoe",
+    "type": "tool",
+    "icon_id": 237,
+    "price": 0,
+    "desc": "Gold Hoe\nTill earth, sown fields,\nor grass right after mown."
+  },
+  "mystrile_hoe": {
+    "id": "mystrile_hoe",
+    "name": "Mystrile Hoe",
+    "type": "tool",
+    "icon_id": 238,
+    "price": 0,
+    "desc": "Mystrile Hoe\nTill earth, sown fields,\nor grass after mown."
+  },
+  "cursed_hoe": {
+    "id": "cursed_hoe",
+    "name": "Cursed Hoe",
+    "type": "tool",
+    "icon_id": 240,
+    "price": 0,
+    "desc": "Cursed Hoe\nOnce equipped, go to church\nto remove it."
+  },
+  "blessed_hoe": {
+    "id": "blessed_hoe",
+    "name": "Blessed Hoe",
+    "type": "tool",
+    "icon_id": 239,
+    "price": 0,
+    "desc": "Blessed Hoe\nA Hoe whose curse has\nbeen removed!"
+  },
+  "mythic_hoe": {
+    "id": "mythic_hoe",
+    "name": "Mythic Hoe",
+    "type": "tool",
+    "icon_id": 241,
+    "price": 0,
+    "desc": "Mythic Hoe\nTill earth, sown fields,\nor grass after mown."
+  },
+  "iron_axe": {
+    "id": "iron_axe",
+    "name": "Iron Axe",
+    "type": "tool",
+    "icon_id": 13,
+    "price": 0,
+    "desc": "Axe\nChop Branches into Lumber.\nCan't break apart Stumps."
+  },
+  "copper_axe": {
+    "id": "copper_axe",
+    "name": "Copper Axe",
+    "type": "tool",
+    "icon_id": 14,
+    "price": 0,
+    "desc": "Copper Axe\nChop Branches\nor Stumps into Lumber."
+  },
+  "silver_axe": {
+    "id": "silver_axe",
+    "name": "Silver Axe",
+    "type": "tool",
+    "icon_id": 15,
+    "price": 0,
+    "desc": "Silver Axe\nChop Branches or Stumps \ninto Lumber."
+  },
+  "gold_axe": {
+    "id": "gold_axe",
+    "name": "Gold Axe",
+    "type": "tool",
+    "icon_id": 16,
+    "price": 0,
+    "desc": "Gold Axe\nChop Branches or Stumps \ninto Lumber."
+  },
+  "mystrile_axe": {
+    "id": "mystrile_axe",
+    "name": "Mystrile Axe",
+    "type": "tool",
+    "icon_id": 17,
+    "price": 0,
+    "desc": "Mystrile Axe\nChop Branches or Stumps \ninto Lumber."
+  },
+  "cursed_axe": {
+    "id": "cursed_axe",
+    "name": "Cursed Axe",
+    "type": "tool",
+    "icon_id": 19,
+    "price": 0,
+    "desc": "Cursed Axe\nOnce equipped, go to church\nremove it."
+  },
+  "blessed_axe": {
+    "id": "blessed_axe",
+    "name": "Blessed Axe",
+    "type": "tool",
+    "icon_id": 18,
+    "price": 0,
+    "desc": "Blessed Axe\nAn Axe whose curse has\nbeen removed!"
+  },
+  "mythic_axe": {
+    "id": "mythic_axe",
+    "name": "Mythic Axe",
+    "type": "tool",
+    "icon_id": 20,
+    "price": 0,
+    "desc": "Mythic Axe\nChop Branches or Stumps \ninto Lumber."
+  },
+  "iron_hammer": {
+    "id": "iron_hammer",
+    "name": "Iron Hammer",
+    "type": "tool",
+    "icon_id": 223,
+    "price": 0,
+    "desc": "Hammer\nSmash Stones or fences.\nPrepare fields for tilling."
+  },
+  "copper_hammer": {
+    "id": "copper_hammer",
+    "name": "Copper Hammer",
+    "type": "tool",
+    "icon_id": 224,
+    "price": 0,
+    "desc": "Copper Hammer\nSmash Stones, large Stones, \nor fences. Prepare  fields."
+  },
+  "silver_hammer": {
+    "id": "silver_hammer",
+    "name": "Silver Hammer",
+    "type": "tool",
+    "icon_id": 225,
+    "price": 0,
+    "desc": "Silver Hammer\nlarge, huge Stones, or \nfields for tilling."
+  },
+  "gold_hammer": {
+    "id": "gold_hammer",
+    "name": "Gold Hammer",
+    "type": "tool",
+    "icon_id": 226,
+    "price": 0,
+    "desc": "Gold Hammer\nSmash Stones of all sizes\nand fences. Prepare fields."
+  },
+  "mystrile_hammer": {
+    "id": "mystrile_hammer",
+    "name": "Mystrile Hammer",
+    "type": "tool",
+    "icon_id": 227,
+    "price": 0,
+    "desc": "Mystrile Hammer\nSmash Stones of all sizes\nand fences. Prepare fields."
+  },
+  "cursed_hammer": {
+    "id": "cursed_hammer",
+    "name": "Cursed Hammer",
+    "type": "tool",
+    "icon_id": 229,
+    "price": 0,
+    "desc": "Cursed Hammer\nOnce equipped, go to Church\nto remove it."
+  },
+  "blessed_hammer": {
+    "id": "blessed_hammer",
+    "name": "Blessed Hammer",
+    "type": "tool",
+    "icon_id": 228,
+    "price": 0,
+    "desc": "Blessed Hammer\nA Hammer whose curse \nhas been removed!"
+  },
+  "mythic_hammer": {
+    "id": "mythic_hammer",
+    "name": "Mythic Hammer",
+    "type": "tool",
+    "icon_id": 230,
+    "price": 0,
+    "desc": "Mythic Hammer\nSmash Stones of all sizes\nand fences. Prepare fields."
+  },
+  "watering_can": {
+    "id": "watering_can",
+    "name": "Watering Can",
+    "type": "tool",
+    "icon_id": 462,
+    "price": 0,
+    "desc": "Watering Can\nWater crops."
+  },
+  "copper_watering_can": {
+    "id": "copper_watering_can",
+    "name": "Copper Watering Can",
+    "type": "tool",
+    "icon_id": 463,
+    "price": 0,
+    "desc": "Copper Watering Can\nWater crops."
+  },
+  "silver_watering_can": {
+    "id": "silver_watering_can",
+    "name": "Silver Watering Can",
+    "type": "tool",
+    "icon_id": 464,
+    "price": 0,
+    "desc": "Silver Watering Can\nWater crops."
+  },
+  "gold_watering_can": {
+    "id": "gold_watering_can",
+    "name": "Gold Watering Can",
+    "type": "tool",
+    "icon_id": 465,
+    "price": 0,
+    "desc": "Gold Watering Can\nWater crops."
+  },
+  "mystrile_watering_can": {
+    "id": "mystrile_watering_can",
+    "name": "Mystrile Watering Can",
+    "type": "tool",
+    "icon_id": 466,
+    "price": 0,
+    "desc": "Mystrile Watering Can\nWater crops."
+  },
+  "cursed_watering_can": {
+    "id": "cursed_watering_can",
+    "name": "Cursed Watering Can",
+    "type": "tool",
+    "icon_id": 468,
+    "price": 0,
+    "desc": "Cursed Watering Can\nOnce equipped, go to Church\nto remove it."
+  },
+  "blessed_watering_can": {
+    "id": "blessed_watering_can",
+    "name": "Blessed Watering Can",
+    "type": "tool",
+    "icon_id": 467,
+    "price": 0,
+    "desc": "Blessed Watering Can\nCurse has been removed!"
+  },
+  "mythic_watering_can": {
+    "id": "mythic_watering_can",
+    "name": "Mythic Watering Can",
+    "type": "tool",
+    "icon_id": 469,
+    "price": 0,
+    "desc": "Mythic Watering Can\nWater crops."
+  },
+  "fishing_rod": {
+    "id": "fishing_rod",
+    "name": "Fishing Rod",
+    "type": "tool",
+    "icon_id": 148,
+    "price": 0,
+    "desc": "Fishing RodFor fishing."
+  },
+  "copper_fishing_rod": {
+    "id": "copper_fishing_rod",
+    "name": "Copper Fishing Rod",
+    "type": "tool",
+    "icon_id": 149,
+    "price": 0,
+    "desc": "Copper Fishing Rod\nFor fishing."
+  },
+  "silver_fishing_rod": {
+    "id": "silver_fishing_rod",
+    "name": "Silver Fishing Rod",
+    "type": "tool",
+    "icon_id": 150,
+    "price": 0,
+    "desc": "Silver Fishing Rod\nFor fishing."
+  },
+  "gold_fishing_rod": {
+    "id": "gold_fishing_rod",
+    "name": "Gold Fishing Rod",
+    "type": "tool",
+    "icon_id": 151,
+    "price": 0,
+    "desc": "Gold Fishing Rod\nFor fishing."
+  },
+  "mystrile_fishing_rod": {
+    "id": "mystrile_fishing_rod",
+    "name": "Mystrile Fishing Rod",
+    "type": "tool",
+    "icon_id": 152,
+    "price": 0,
+    "desc": "Mystrile Fishing Rod\nFor fishing."
+  },
+  "cursed_fishing_rod": {
+    "id": "cursed_fishing_rod",
+    "name": "Cursed Fishing Rod",
+    "type": "tool",
+    "icon_id": 154,
+    "price": 0,
+    "desc": "Cursed Fishing Rod\nOnce equipped, go to Church\nto remove it."
+  },
+  "blessed_fishing_rod": {
+    "id": "blessed_fishing_rod",
+    "name": "Blessed Fishing Rod",
+    "type": "tool",
+    "icon_id": 153,
+    "price": 0,
+    "desc": "Blessed Fishing Rod\nA Fishing Rod whose curse \nhas been removed!"
+  },
+  "mythic_fishing_rod": {
+    "id": "mythic_fishing_rod",
+    "name": "Mythic Fishing Rod",
+    "type": "tool",
+    "icon_id": 155,
+    "price": 0,
+    "desc": "Mythic Fishing Rod\nFor fishing."
+  },
+  "cow_miracle_potion": {
+    "id": "cow_miracle_potion",
+    "name": "Cow Miracle Potion",
+    "type": "tool",
+    "icon_id": 91,
+    "price": 0,
+    "desc": "Cow Miracle Potion\nUse to impregnate adult \nCows."
+  },
+  "sheep_miracle_potion": {
+    "id": "sheep_miracle_potion",
+    "name": "Sheep Miracle Potion",
+    "type": "tool",
+    "icon_id": 402,
+    "price": 0,
+    "desc": "Sheep Miracle Potion\nUse to impregnate adult \nSheep."
+  },
+  "turnip_seeds": {
+    "id": "turnip_seeds",
+    "name": "Turnip Seeds",
+    "type": "seed",
+    "icon_id": 458,
+    "price": 0,
+    "desc": "Turnip Seeds\nPlant in Spring."
+  },
+  "potato_seeds": {
+    "id": "potato_seeds",
+    "name": "Potato Seeds",
+    "type": "seed",
+    "icon_id": 348,
+    "price": 0,
+    "desc": "Potato Seeds\nPlant in Spring."
+  },
+  "cucumber_seeds": {
+    "id": "cucumber_seeds",
+    "name": "Cucumber Seeds",
+    "type": "seed",
+    "icon_id": 114,
+    "price": 0,
+    "desc": "Cucumber Seeds\nPlant in Spring."
+  },
+  "strawberry_seeds": {
+    "id": "strawberry_seeds",
+    "name": "Strawberry Seeds",
+    "type": "seed",
+    "icon_id": 433,
+    "price": 0,
+    "desc": "Strawberry Seeds\nPlant in Spring."
+  },
+  "cabbage_seeds": {
+    "id": "cabbage_seeds",
+    "name": "Cabbage Seeds",
+    "type": "seed",
+    "icon_id": 85,
+    "price": 0,
+    "desc": "Cabbage Seeds\nPlant in Spring."
+  },
+  "tomato_seeds": {
+    "id": "tomato_seeds",
+    "name": "Tomato Seeds",
+    "type": "seed",
+    "icon_id": 450,
+    "price": 0,
+    "desc": "Tomato Seeds\nPlant in Summer."
+  },
+  "corn_seeds": {
+    "id": "corn_seeds",
+    "name": "Corn Seeds",
+    "type": "seed",
+    "icon_id": 111,
+    "price": 0,
+    "desc": "Corn Seeds\nPlant in Summer."
+  },
+  "onion_seeds": {
+    "id": "onion_seeds",
+    "name": "Onion Seeds",
+    "type": "seed",
+    "icon_id": 320,
+    "price": 0,
+    "desc": "Onion Seeds\nPlant in Summer."
+  },
+  "pumpkin_seeds": {
+    "id": "pumpkin_seeds",
+    "name": "Pumpkin Seeds",
+    "type": "seed",
+    "icon_id": 356,
+    "price": 0,
+    "desc": "Pumpkin Seeds\nPlant in Summer."
+  },
+  "pineapple_seeds": {
+    "id": "pineapple_seeds",
+    "name": "Pineapple Seeds",
+    "type": "seed",
+    "icon_id": 335,
+    "price": 0,
+    "desc": "Pineapple Seeds\nPlant in Summer."
+  },
+  "eggplant_seeds": {
+    "id": "eggplant_seeds",
+    "name": "Eggplant Seeds",
+    "type": "seed",
+    "icon_id": 134,
+    "price": 0,
+    "desc": "Eggplant Seeds\nPlant in Fall."
+  },
+  "carrot_seeds": {
+    "id": "carrot_seeds",
+    "name": "Carrot Seeds",
+    "type": "seed",
+    "icon_id": 90,
+    "price": 0,
+    "desc": "Carrot Seeds\nPlant in Fall."
+  },
+  "sweet_potato_seeds": {
+    "id": "sweet_potato_seeds",
+    "name": "Sweet Potato Seeds",
+    "type": "seed",
+    "icon_id": 440,
+    "price": 0,
+    "desc": "Sweet Potato Seeds\nPlant in Fall."
+  },
+  "spinach_seeds": {
+    "id": "spinach_seeds",
+    "name": "Spinach Seeds",
+    "type": "seed",
+    "icon_id": 424,
+    "price": 0,
+    "desc": "Spinach Seeds\nPlant in Fall."
+  },
+  "green_pepper_seeds": {
+    "id": "green_pepper_seeds",
+    "name": "Green Pepper Seeds",
+    "type": "seed",
+    "icon_id": 219,
+    "price": 0,
+    "desc": "Green Pepper Seeds\nPlant in Fall."
+  },
+  "grass_seeds": {
+    "id": "grass_seeds",
+    "name": "Grass Seeds",
+    "type": "seed",
+    "icon_id": 215,
+    "price": 0,
+    "desc": "Grass Seeds\nPlant any season but Winter."
+  },
+  "moon_drop_seeds": {
+    "id": "moon_drop_seeds",
+    "name": "Moon Drop Seeds",
+    "type": "seed",
+    "icon_id": 305,
+    "price": 0,
+    "desc": "Moon Drop Seeds\nPlant in Spring or Fall"
+  },
+  "pink_cat_seeds": {
+    "id": "pink_cat_seeds",
+    "name": "Pink Cat Seeds",
+    "type": "seed",
+    "icon_id": 339,
+    "price": 0,
+    "desc": "Pink Cat Seeds\nPlant in Summer or Fall."
+  },
+  "magic_seeds": {
+    "id": "magic_seeds",
+    "name": "Magic Seeds",
+    "type": "seed",
+    "icon_id": 276,
+    "price": 0,
+    "desc": "Magic Seeds\nPlant in Fall."
+  },
+  "toy_flower_seeds": {
+    "id": "toy_flower_seeds",
+    "name": "Toy Flower Seeds",
+    "type": "seed",
+    "icon_id": 454,
+    "price": 0,
+    "desc": "Toy Flower Seeds\nPlant in Spring."
+  },
+  "brush": {
+    "id": "brush",
+    "name": "Brush",
+    "type": "tool",
+    "icon_id": 80,
+    "price": 0,
+    "desc": "Brush\nA Tool for brushing Cows, \nSheep, or Horses."
+  },
+  "milker": {
+    "id": "milker",
+    "name": "Milker",
+    "type": "tool",
+    "icon_id": 294,
+    "price": 0,
+    "desc": "Milker\nA Tool for milking adult\nfemale cows."
+  },
+  "clipper": {
+    "id": "clipper",
+    "name": "Clipper",
+    "type": "tool",
+    "icon_id": 222,
+    "price": 0,
+    "desc": "A Tool for shearing Wool\nfrom adult Sheep."
+  },
+  "bell": {
+    "id": "bell",
+    "name": "Bell",
+    "type": "tool",
+    "icon_id": 59,
+    "price": 0,
+    "desc": "Bell\nRing the Bell to call Cows\nand Sheep to you."
+  },
+  "animal_medicine": {
+    "id": "animal_medicine",
+    "name": "Animal Medicine",
+    "type": "tool",
+    "icon_id": 6,
+    "price": 0,
+    "desc": "Animal Medicine\nUse to cure sick livestock."
+  },
+  "blue_feather": {
+    "id": "blue_feather",
+    "name": "Blue Feather",
+    "type": "tool",
+    "icon_id": 67,
+    "price": 0,
+    "desc": "Blue Feather\nUse it to propose to that\nspecial girl."
+  },
+  "pedometer": {
+    "id": "pedometer",
+    "name": "Pedometer",
+    "type": "tool",
+    "icon_id": 328,
+    "price": 0,
+    "desc": "Pedometer"
+  },
+  "teleport_stone": {
+    "id": "teleport_stone",
+    "name": "Teleport Stone",
+    "type": "tool",
+    "icon_id": 165,
+    "price": 0,
+    "desc": "Teleport Stone\nTeleport to a location of\nyour choice."
+  },
+  "gem_of_the_goddess": {
+    "id": "gem_of_the_goddess",
+    "name": "Gem of the Goddess",
+    "type": "tool",
+    "icon_id": 208,
+    "price": 0,
+    "desc": "Gem of the Goddess\nRecuperate Stamina \nover time."
+  },
+  "gem_of_the_kappa": {
+    "id": "gem_of_the_kappa",
+    "name": "Gem of the Kappa",
+    "type": "tool",
+    "icon_id": 262,
+    "price": 0,
+    "desc": "Gem of the Kappa\nRecuperate Fatigue \nover time."
+  },
+  "gem_of_truth": {
+    "id": "gem_of_truth",
+    "name": "Gem of Truth",
+    "type": "tool",
+    "icon_id": 456,
+    "price": 0,
+    "desc": "Gem of Truth\nDisplays your Stamina\nand Fatigue."
+  },
+  "weed": {
+    "id": "weed",
+    "name": "Weeds",
+    "type": "debris",
+    "icon_id": 471,
+    "price": 0,
+    "desc": "Weeds\nGrow in Spring and Fall.\nShould be removed."
+  },
+  "stone": {
+    "id": "stone",
+    "name": "Stones",
+    "type": "debris",
+    "icon_id": 428,
+    "price": 0,
+    "desc": "Stones\nCan be smashed with Hammer.\nor placed on tillable land."
+  },
+  "branch": {
+    "id": "branch",
+    "name": "Branches",
+    "type": "debris",
+    "icon_id": 76,
+    "price": 0,
+    "desc": "Branches\nMaterial for Lumber. Can be\nplaced on tillable land."
+  },
+  "Hoe": {
+    "id": "Hoe",
+    "name": "Iron Hoe",
+    "type": "tool",
+    "icon_id": 234,
+    "price": 0,
+    "desc": "Hoe\nTill earth, sown fields,\nor grass right after mown."
+  },
+  "WateringCan": {
+    "id": "WateringCan",
+    "name": "Watering Can",
+    "type": "tool",
+    "icon_id": 462,
+    "price": 0,
+    "desc": "Watering Can\nWater crops."
+  },
+  "Sickle": {
+    "id": "Sickle",
+    "name": "Iron Sickle",
+    "type": "tool",
+    "icon_id": 403,
+    "price": 0,
+    "desc": "Sickle\nGood for cutting grass or\nweeds. Also cuts crops!"
+  },
+  "Axe": {
+    "id": "Axe",
+    "name": "Iron Axe",
+    "type": "tool",
+    "icon_id": 13,
+    "price": 0,
+    "desc": "Axe\nChop Branches into Lumber.\nCan't break apart Stumps."
+  },
+  "Hammer": {
+    "id": "Hammer",
+    "name": "Iron Hammer",
+    "type": "tool",
+    "icon_id": 223,
+    "price": 0,
+    "desc": "Hammer\nSmash Stones or fences.\nPrepare fields for tilling."
+  },
+  "FishingRod": {
+    "id": "FishingRod",
+    "name": "Fishing Rod",
+    "type": "tool",
+    "icon_id": 148,
+    "price": 0,
+    "desc": "Fishing RodFor fishing."
+  },
+  "Brush": {
+    "id": "Brush",
+    "name": "Brush",
+    "type": "tool",
+    "icon_id": 80,
+    "price": 0,
+    "desc": "Brush\nA Tool for brushing Cows, \nSheep, or Horses."
+  },
+  "moondrop_flower": {
+    "id": "moondrop_flower",
+    "name": "Moon Drop Grass",
+    "type": "flower",
+    "icon_id": 303,
+    "price": 0,
+    "desc": "Moon Drop Grass\nFlowers in Spring.\nCannot be shipped."
+  },
+  "pink_cat_flower": {
+    "id": "pink_cat_flower",
+    "name": "Pink Cat Grass",
+    "type": "flower",
+    "icon_id": 337,
+    "price": 0,
+    "desc": "Pink Cat Grass\nFlowers in Summer.\nCannot be shipped."
+  }
+}

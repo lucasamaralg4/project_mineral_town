@@ -1,0 +1,37 @@
+{
+  "sunny": {
+    "id": 0,
+    "name": "sunny",
+    "file": "weather_sunny.png",
+    "width": 16,
+    "height": 16
+  },
+  "rainy": {
+    "id": 1,
+    "name": "rainy",
+    "file": "weather_rainy.png",
+    "width": 16,
+    "height": 16
+  },
+  "snowy": {
+    "id": 2,
+    "name": "snowy",
+    "file": "weather_snowy.png",
+    "width": 16,
+    "height": 16
+  },
+  "typhoon": {
+    "id": 3,
+    "name": "typhoon",
+    "file": "weather_typhoon.png",
+    "width": 16,
+    "height": 16
+  },
+  "blizzard": {
+    "id": 4,
+    "name": "blizzard",
+    "file": "weather_blizzard.png",
+    "width": 16,
+    "height": 16
+  }
+}

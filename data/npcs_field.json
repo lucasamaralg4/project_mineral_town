@@ -1,0 +1,55 @@
+{
+  "_note": "O ROM nao traz atribuicao de falante por linha, entao estas falas foram escolhidas do corpus limpo (data/dialogues_clean.json) e atribuidas aos NPCs para a demonstracao. Cada entrada guarda o script de origem em source_script. O sistema de fala por personagem de verdade depende das tabelas de ator/rotina do ROM.",
+  "npcs": [
+    {
+      "id": "popuri",
+      "name": "Popuri",
+      "x": 424,
+      "y": 140,
+      "wander": true,
+      "lines": [
+        {
+          "text": "Good luck on the farm!",
+          "source_script": "16"
+        },
+        {
+          "text": "Oh, hello, {player_name}.",
+          "source_script": "1013"
+        },
+        {
+          "text": "Is the farm fun for you?",
+          "source_script": "1013"
+        },
+        {
+          "text": "I'll make the farm clean!",
+          "source_script": "1003"
+        }
+      ]
+    },
+    {
+      "id": "karen",
+      "name": "Karen",
+      "x": 280,
+      "y": 140,
+      "wander": true,
+      "lines": [
+        {
+          "text": "How goes life on the farm?",
+          "source_script": "1006"
+        },
+        {
+          "text": "Hello, {player_name}.",
+          "source_script": "708"
+        },
+        {
+          "text": "Sorry, I'm busy.",
+          "source_script": "23"
+        },
+        {
+          "text": "Take your time now.",
+          "source_script": "15"
+        }
+      ]
+    }
+  ]
+}

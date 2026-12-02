@@ -1,0 +1,75 @@
+[gd_scene load_steps=4 format=3 uid="uid://w3ath3r3ff3cts01"]
+
+[ext_resource type="Script" path="res://scripts/weather_effects.gd" id="1_weather"]
+[ext_resource type="Texture2D" path="res://assets/effects/weather/rain_drop.png" id="2_rain"]
+[ext_resource type="Texture2D" path="res://assets/effects/weather/snow_flake.png" id="3_snow"]
+
+[node name="WeatherEffects" type="CanvasLayer"]
+layer = 2
+script = ExtResource("1_weather")
+
+[node name="RainParticles" type="CPUParticles2D" parent="."]
+position = Vector2(120, -10)
+emitting = false
+amount = 110
+lifetime = 0.55
+texture = ExtResource("2_rain")
+emission_shape = 3
+emission_rect_extents = Vector2(160, 5)
+direction = Vector2(-0.4, 1)
+spread = 1.5
+gravity = Vector2(0, 90)
+initial_velocity_min = 320.0
+initial_velocity_max = 380.0
+color = Color(0.9, 0.95, 1, 0.8)
+
+[node name="StormParticles" type="CPUParticles2D" parent="."]
+position = Vector2(140, -10)
+emitting = false
+amount = 220
+lifetime = 0.45
+texture = ExtResource("2_rain")
+emission_shape = 3
+emission_rect_extents = Vector2(180, 5)
+direction = Vector2(-0.75, 1)
+spread = 3.0
+gravity = Vector2(-150, 140)
+initial_velocity_min = 460.0
+initial_velocity_max = 560.0
+color = Color(0.85, 0.92, 1, 0.88)
+
+[node name="SnowParticles" type="CPUParticles2D" parent="."]
+position = Vector2(120, -10)
+emitting = false
+amount = 60
+lifetime = 3.5
+texture = ExtResource("3_snow")
+emission_shape = 3
+emission_rect_extents = Vector2(150, 5)
+direction = Vector2(-0.2, 1)
+spread = 15.0
+gravity = Vector2(0, 15)
+initial_velocity_min = 35.0
+initial_velocity_max = 60.0
+color = Color(1, 1, 1, 0.85)
+
+[node name="BlizzardParticles" type="CPUParticles2D" parent="."]
+position = Vector2(160, -10)
+emitting = false
+amount = 160
+lifetime = 0.8
+texture = ExtResource("3_snow")
+emission_shape = 3
+emission_rect_extents = Vector2(180, 5)
+direction = Vector2(-0.9, 0.35)
+spread = 8.0
+gravity = Vector2(-120, 20)
+initial_velocity_min = 300.0
+initial_velocity_max = 440.0
+color = Color(1, 1, 1, 0.9)
+
+[node name="LightningFlash" type="ColorRect" parent="."]
+offset_right = 240.0
+offset_bottom = 160.0
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
